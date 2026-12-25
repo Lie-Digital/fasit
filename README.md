@@ -1,0 +1,68 @@
+# Fasit – handover
+
+Norsk quiz- og selskapsspill med rettssal som tema. Mobil først, pluss TV-modus. Laget for Emilian, første store bruk er 3. juledag 2026.
+
+- **Spillet:** https://claude.ai/artifact/PAD1PiJz3UYi6Lsc79tire (privat, må deles før andre kan bli med)
+- **Kode:** ren HTML, CSS og JavaScript. Ingen rammeverk, ingen byggesteg.
+
+## Kjøre lokalt
+Pakk ut zip-filen, gå inn i mappa og kjør `python3 -m http.server 8123`. Åpne `http://localhost:8123`.
+Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagring på konto trenger Claude sine tjenester (`claude.use('room')`, `'db'`, `'user'`). Skal spillet ligge på et eget nettsted, må de to byttes ut, for eksempel med Supabase eller Firebase.
+
+## Regler Emilian har satt
+- Lett å forstå. Rød tråd. Det samme skal ikke vises flere steder.
+- Luksuriøs og realistisk rettssal. TV-en skal være et show (Kahoot møter That's You), ikke PowerPoint.
+- På én telefon spiller alle. Trykk på profilen din, så på svaret, så «Vis svaret». Poeng gis automatisk.
+- Fasit skal aldri vises når man blar i eller lager quizer.
+- Spillrundene bryter opp quizen ujevnt: Litt, Passe eller Mye.
+- Ingen logojobbing. Ikke bilder av kjente personer.
+- Spørsmålene skal være varierte og morsomme, ikke bare «hvilket land»-maler.
+- Når noen velger 15 spørsmål i et tema, skal de få 15 nye neste gang.
+- Vanskelighetsgraden skal passe runden. Sabotør trenger litt vanskeligere spørsmål.
+
+## Filene
+| Fil | Innhold |
+|---|---|
+| `index.html` | Laster filene. Rekkefølgen er viktig: alle spørsmålsfiler må ligge før `bank.js` |
+| `app.js` | Alt av skjermer, regler, rom og TV |
+| `stil.css` | Utseende |
+| `innhold, tabeller, land, sosialt, mer, fakta, moro, flere, enda1, enda2 .js` | Spørsmål og kort |
+| `ulik.js` | Tar ut spørsmål som gjentar et eldre. Lastes rett etter `bank.js` |
+| `bank.js` | Bygger hele spørsmålsbanken `QUIZ` |
+| `slik.js`, `poeng.js` | Forklaring og poeng for hver runde |
+| `sakene.js` | Hvilket lovbrudd og hvilken scene hver spillrunde har |
+| `bilder.js`, `bildemotor.js` | Bildespørsmål, kreditering og avsløring litt etter litt |
+| `show.js` | Lyd og scener for TV-showet |
+| `bilder/` | Scener og klubbe (3D), `bilder/q/` er 117 bilder til bildespørsmål |
+
+### Spørsmålsformater
+- `QUIZ`: `[tema, nivå 1–4, spørsmål, fasit, forklaring, [3 gale svar], flaggkode]`
+- `TABELLER`: `['Tema', nivå, 'mal med {}', 'venstre=fasit;…', omvendt, 'apen']`
+- `TALL`: `[spørsmål, tall, enhet, forklaring, tema]`
+- `PASTAND`: `[påstand, true/false, forklaring]`
+- `enda1.js` og `enda2.js`: én linje per spørsmål, `nivå|spørsmål|fasit|gale;gale;gale|forklaring`, under `#Tema`
+
+### Viktige deler i `app.js`
+- `R`: alle rundene (navn, regel, minste antall spillere, start, vis, poeng)
+- `A`: alle knapper (`data-a`). `SKJERM`: skjermene. `ARK`: arkene som glir opp
+- `V`: varige valg (`localStorage` `fasit.v1.valg`). `S`: spillet som pågår. `K`: rommet
+- `plukkSp`, `plukkBland`, `spmSett`, `trekkQuiz`, `trekk`: velger spørsmål
+- `skyStart`, `skyLagre`: lagrer profil, historikk og egne quizer på kontoen
+
+## TV
+TV-bildet er en egen visning av nettsiden. Bruk PC med HDMI, skjermdeling fra PC eller nettbrett (Google Cast eller AirPlay), eller nettleseren på TV-en. Det er ingen innebygd Chromecast- eller AirPlay-knapp. Ikke testet på ekte TV.
+
+## Status 25. desember 2026
+**Ferdig:**
+- Profilbilder overalt, 117 bilder, åstedsscener og sakstitler på TV
+- Over 5300 quizspørsmål i 60 temaer, pluss påstander, tallspørsmål, hint og sosiale kort
+- Hukommelse: brukte spørsmål lagres i `V.minne` (nøkkel og tidspunkt) og på kontoen i `data/users/<id>/minne`. Nye kommer alltid først. Er temaet tomt, kommer de som er lengst siden. Se `husk`, `ubrukt`, `nyeForst`, `plukkSp`
+- Hovedtemaene kan hukes av samlet (`temavelger`, `PAKKER`)
+- Nivå per runde (`RNIVA`, `nivFor`): raske runder er lette, Sabotøren er vanskeligere og viser fire svar
+- Avisforside med ansikt og en liten straff i «Hvem av oss?» (`domKort`, `SMAADOM`)
+- Alle 38 spillrunder er spilt gjennom på én telefon, i lag og hver for seg, uten feil
+
+**Gjenstår:**
+- Prøve med ekte mobil og TV
+- Dele spillet
+- Se gjennom spørsmålene. Fasitsvarene er ikke slått opp ett for ett

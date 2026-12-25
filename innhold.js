@@ -1,0 +1,270 @@
+// Alt innhold i Fasit. Legg til nye linjer i samme form.
+// QUIZ: [tema, nivå 1–4, spørsmål, fasit, forklaring, [tre gale svar]]  (gale svar gjør at spørsmålet kan brukes i Løp for svaret)
+const QUIZ = [
+['Geografi',1,'Hva er hovedstaden i Island?','Reykjavik','',['Akureyri','Nuuk','Tórshavn']],
+['Geografi',1,'Hvilket land har form som en støvel?','Italia','',['Hellas','Portugal','Kroatia']],
+['Geografi',1,'Hvilket hav ligger mellom Europa og Amerika?','Atlanterhavet',''],
+['Geografi',2,'Hva er hovedstaden i Australia?','Canberra','Ikke Sydney, som mange tror',['Sydney','Melbourne','Perth']],
+['Geografi',2,'Hva er hovedstaden i Canada?','Ottawa','',['Toronto','Montreal','Vancouver']],
+['Geografi',2,'Hvilken elv renner gjennom både Wien og Budapest?','Donau','',['Rhinen','Seinen','Elben']],
+['Geografi',2,'Hva er verdens minste land?','Vatikanstaten','Under en halv kvadratkilometer',['Monaco','San Marino','Liechtenstein']],
+['Geografi',2,'Hvilken storby ligger i to verdensdeler?','Istanbul','Både i Europa og Asia',['Kairo','Moskva','Athen']],
+['Geografi',3,'Hvilket land har flest tidssoner?','Frankrike','Tolv, på grunn av områdene utenfor Europa',['Russland','USA','Storbritannia']],
+['Geografi',3,'Hva er hovedstaden i New Zealand?','Wellington','',['Auckland','Christchurch','Hamilton']],
+['Geografi',3,'Hva heter verdens dypeste innsjø?','Bajkalsjøen','Den ligger i Sibir',['Victoriasjøen','Lake Superior','Tanganyikasjøen']],
+['Geografi',4,'Hvilket land er helt omringet av Sør-Afrika?','Lesotho','',['Eswatini','Botswana','Namibia']],
+['Geografi',4,'Hva er hovedstaden i Kasakhstan?','Astana','Byen het Nur-Sultan fra 2019 til 2022',['Almaty','Tasjkent','Bisjkek']],
+
+['Dyr',1,'Hva er verdens høyeste dyr?','Sjiraffen',''],
+['Dyr',1,'Hvor mange bein har en edderkopp?','Åtte','',['Seks','Ti','Tolv']],
+['Dyr',1,'Hvilket pattedyr kan fly på ordentlig?','Flaggermusa','Flygeekornet svever bare'],
+['Dyr',1,'Hva kalles ungen til en hest?','Føll',''],
+['Dyr',2,'Hvilken farge har huden til en isbjørn?','Svart','Pelsen ser hvit ut, men huden under er svart',['Hvit','Rosa','Grå']],
+['Dyr',2,'Hvor mange hjerter har en blekksprut?','Tre','',['Ett','To','Åtte']],
+['Dyr',2,'Hva heter verdens største øgle?','Komodovaranen','Den kan bli omtrent tre meter lang'],
+['Dyr',2,'Hvem føder ungene hos sjøhester?','Hannen',''],
+['Dyr',2,'Hva spiser koalaen nesten bare?','Eukalyptusblader','',['Bambus','Gress','Termitter']],
+['Dyr',2,'Hvor mange kamre har magen til ei ku?','Fire','',['Ett','To','Seks']],
+['Dyr',3,'Hvilket dyr har avføring formet som terninger?','Vombaten','',['Kenguruen','Pungdjevelen','Beltedyret']],
+['Dyr',4,'Hvilket stripete dyr er sjiraffens nærmeste slektning?','Okapien','',['Sebraen','Bongoen','Tapiren']],
+
+['Mat og drikke',1,'Hva er hovedingrediensen i guacamole?','Avokado',''],
+['Mat og drikke',1,'Hvilken frukt lages rosiner av?','Druer','',['Plommer','Fiken','Blåbær']],
+['Mat og drikke',1,'Hvilken nøtt brukes i marsipan?','Mandel','',['Hasselnøtt','Cashew','Valnøtt']],
+['Mat og drikke',1,'Hvilket land forbinder vi med kimchi?','Korea','',['Japan','Thailand','Vietnam']],
+['Mat og drikke',2,'Hvilket land kommer fetaosten fra?','Hellas','',['Italia','Tyrkia','Spania']],
+['Mat og drikke',2,'Hva er hummus laget av?','Kikerter','',['Linser','Bønner','Nøtter']],
+['Mat og drikke',2,'Hva er tofu laget av?','Soyabønner',''],
+['Mat og drikke',2,'Hva regnes som verdens dyreste krydder?','Safran','Det plukkes for hånd fra krokus',['Vanilje','Kardemomme','Kanel']],
+['Mat og drikke',3,'Hva gjør at tonic smaker bittert?','Kinin','Det samme stoffet er brukt mot malaria'],
+['Mat og drikke',3,'Hvilken frukt lukter så sterkt at mange hoteller i Asia forbyr den?','Durian','',['Rambutan','Litchi','Papaya']],
+['Mat og drikke',4,'Hvilken plantefamilie kommer vanilje fra?','Orkideer','',['Liljer','Roser','Palmer']],
+
+['Film og serier',1,'Hva heter løveungen i Løvenes konge?','Simba',''],
+['Film og serier',1,'Hva heter skolen til Harry Potter på norsk?','Galtvort',''],
+['Film og serier',1,'Hvem er lederen for Olsenbanden?','Egon Olsen',''],
+['Film og serier',1,'Hva heter sykkelreparatøren i Flåklypa Grand Prix?','Reodor Felgen',''],
+['Film og serier',2,'Hva heter racerbilen i Flåklypa Grand Prix?','Il Tempo Gigante',''],
+['Film og serier',2,'Hvem regisserte både Titanic og Avatar?','James Cameron','',['Steven Spielberg','Ridley Scott','Peter Jackson']],
+['Film og serier',2,'Hva heter Frodos trofaste følgesvenn i Ringenes herre?','Sam','Samvis Gamgod',['Merry','Pippin','Boromir']],
+['Film og serier',2,'På hvilken skole foregår serien Skam?','Hartvig Nissens skole','I Oslo'],
+['Film og serier',3,'Hvem spilte Jokeren i The Dark Knight?','Heath Ledger','',['Joaquin Phoenix','Jared Leto','Jack Nicholson']],
+['Film og serier',3,'Hvilken norsk dokumentarfilm vant Oscar på 1950-tallet?','Kon-Tiki','Thor Heyerdahls film om flåteferden'],
+['Film og serier',4,'Hvilken film med et berømt vognløp vant elleve Oscar?','Ben-Hur','Titanic og den tredje Ringenes herre-filmen har like mange',['Gladiator','Spartacus','Cleopatra']],
+
+['Musikk',1,'Hvor mange strenger har en vanlig gitar?','Seks','',['Fire','Fem','Åtte']],
+['Musikk',1,'Hvilket band står bak Take On Me?','a-ha',''],
+['Musikk',1,'Hvilket band sang Dancing Queen?','ABBA','',['Roxette','Boney M.','Bee Gees']],
+['Musikk',1,'Hvor mange linjer har et notesystem?','Fem','',['Fire','Seks','Sju']],
+['Musikk',2,'Hvem komponerte I Dovregubbens hall?','Edvard Grieg','',['Johan Svendsen','Johan Halvorsen','Ole Bull']],
+['Musikk',2,'Hvem vant Eurovision for Norge i 2009?','Alexander Rybak','Med Fairytale'],
+['Musikk',2,'Hvem vant Eurovision for Norge i 1985?','Bobbysocks','Med La det swinge',['Secret Garden','Wenche Myhre','Jahn Teigen']],
+['Musikk',2,'Hvilken by kom The Beatles fra?','Liverpool','',['London','Manchester','Birmingham']],
+['Musikk',2,'Hvor mange tangenter har et vanlig piano?','88','',['64','76','102']],
+['Musikk',3,'Hvilket instrument var Ole Bull kjent for?','Fiolin','',['Piano','Cello','Fløyte']],
+['Musikk',3,'Hvilken komponist var nesten helt døv da han skrev sin niende symfoni?','Beethoven','',['Mozart','Bach','Brahms']],
+['Musikk',4,'Hvilken norsk duo står bak låta Eple?','Röyksopp','',['Ylvis','Kings of Convenience','Nico & Vinz']],
+
+['Sport',1,'Hvor mange spillere har et fotballag på banen?','Elleve',''],
+['Sport',1,'Hvilken farge har ledertrøya i Tour de France?','Gul','',['Grønn','Rosa','Hvit']],
+['Sport',1,'Hvilken norsk by arrangerte vinter-OL i 1994?','Lillehammer',''],
+['Sport',1,'Hvor mange hull har en full golfbane?','Atten','',['Ni','Tolv','Tjuefire']],
+['Sport',2,'Hvor mange spillere har et håndballag på banen, med keeper?','Sju','',['Fem','Seks','Åtte']],
+['Sport',2,'Hvem scoret målet kjent som Guds hånd?','Diego Maradona','I VM i 1986',['Pelé','Zinedine Zidane','Romário']],
+['Sport',2,'Hvilket land vant fotball-VM for menn i 2018?','Frankrike','',['Kroatia','Tyskland','Brasil']],
+['Sport',2,'I hvilken by ble de første moderne olympiske leker holdt?','Athen','I 1896',['Paris','London','Roma']],
+['Sport',3,'Hvilket land arrangerte det første fotball-VM i 1930?','Uruguay','De vant det også',['Brasil','Italia','Argentina']],
+['Sport',3,'Hva kalles tre strike på rad i bowling?','Turkey','',['Eagle','Hat trick','Triple']],
+['Sport',3,'I hvilket land ble bordtennis oppfunnet?','England','',['Kina','Japan','Sverige']],
+
+['Historie',1,'Hvilket år fikk Norge sin egen grunnlov?','1814','',['1807','1905','1884']],
+['Historie',1,'Hvem var det første mennesket på månen?','Neil Armstrong','',['Buzz Aldrin','Jurij Gagarin','Michael Collins']],
+['Historie',1,'Hvem ble Norges første kvinnelige statsminister?','Gro Harlem Brundtland','I 1981'],
+['Historie',2,'Hvilket år falt Berlinmuren?','1989','',['1985','1987','1991']],
+['Historie',2,'Hvilket land var Norge i union med fram til 1905?','Sverige',''],
+['Historie',2,'Hvem ledet den første ekspedisjonen som nådde Sørpolen?','Roald Amundsen','I desember 1911',['Robert Scott','Fridtjof Nansen','Ernest Shackleton']],
+['Historie',2,'Hvilket folk bygde Machu Picchu?','Inkaene','',['Aztekerne','Mayaene','Olmekerne']],
+['Historie',2,'Hvilken romersk by ble begravet av Vesuv i år 79?','Pompeii',''],
+['Historie',2,'Hva het skuta Nansen lot fryse fast i polisen?','Fram','',['Gjøa','Maud','Norge']],
+['Historie',3,'Hvilket land kjøpte USA Alaska av?','Russland','I 1867',['Canada','Storbritannia','Spania']],
+['Historie',4,'Hvilket land ga kvinner stemmerett ved nasjonale valg først, i 1893?','New Zealand','',['Finland','Norge','Australia']],
+
+['Teknologi',1,'Hvilket spill med en slange var fast på gamle Nokia-mobiler?','Snake',''],
+['Teknologi',1,'Hva står www for?','World Wide Web',''],
+['Teknologi',1,'Hvilke seks bokstaver har gitt navn til det vanligste tastaturet?','QWERTY',''],
+['Teknologi',2,'Hvilken nettleser ble utviklet i Norge på 1990-tallet?','Opera','',['Firefox','Safari','Netscape']],
+['Teknologi',2,'Hvor mange bit er det i en byte?','Åtte','',['Fire','Ti','Seksten']],
+['Teknologi',2,'Hvilket selskap lagde Walkman?','Sony','',['Philips','Panasonic','JVC']],
+['Teknologi',2,'Hvem oppfant dynamitten?','Alfred Nobel','',['Thomas Edison','James Watt','Nikola Tesla']],
+['Teknologi',3,'Hvilken konge er Bluetooth oppkalt etter?','Harald Blåtann','Dansk konge på 900-tallet',['Harald Hårfagre','Knut den mektige','Svein Tjugeskjegg']],
+['Teknologi',3,'Hva het den norske datamaskinen som ble laget for skolen på 1980-tallet?','Tiki-100',''],
+['Teknologi',3,'Hvilket språk kommer ordet robot fra?','Tsjekkisk','Fra et skuespill av Karel Čapek',['Tysk','Russisk','Engelsk']],
+
+['Kroppen',1,'Hvilket vitamin lager huden når sola skinner?','Vitamin D','',['Vitamin A','Vitamin C','Vitamin B12']],
+['Kroppen',2,'Hva regnes som kroppens største organ?','Huden','',['Leveren','Lungene','Hjernen']],
+['Kroppen',2,'Hvor sitter kroppens lengste knokkel?','I låret','',['I leggen','I overarmen','I ryggen']],
+['Kroppen',2,'Hvor mange kamre har hjertet?','Fire','To forkamre og to hjertekamre',['To','Tre','Seks']],
+['Kroppen',2,'Hvilke blodceller frakter oksygen?','De røde',''],
+['Kroppen',3,'Hva heter kroppens minste knokkel?','Stigbøylen','Den sitter i øret',['Ambolten','Halebeinet','Hammeren']],
+['Kroppen',3,'Hvilket organ lager insulin?','Bukspyttkjertelen','',['Leveren','Nyrene','Milten']],
+['Kroppen',3,'Hvor mange melketenner får et barn vanligvis?','20','',['16','24','28']],
+['Kroppen',4,'Hva heter kneskåla på latin?','Patella','',['Tibia','Femur','Scapula']],
+
+['Språk',1,'Hvor mange bokstaver har det norske alfabetet?','29','',['26','28','30']],
+['Språk',1,'Hva betyr det svenske ordet rolig?','Morsomt','',['Stille','Trist','Trygt']],
+['Språk',1,'Hvilket språk snakkes mest i Brasil?','Portugisisk','',['Spansk','Fransk','Italiensk']],
+['Språk',2,'Hvilket tall er det danske halvtreds?','Femti','',['Tretti','Seksti','Sytti']],
+['Språk',2,'Hva betyr obrigado?','Takk','På portugisisk',['Unnskyld','God dag','Skål']],
+['Språk',2,'Hva kalles et ord som er likt forlengs og baklengs?','Palindrom','Som regninger'],
+['Språk',2,'Hvilket språk har flest morsmålsbrukere i verden?','Mandarin','',['Engelsk','Spansk','Hindi']],
+['Språk',2,'Hvilket språk kommer ordet slalåm fra?','Norsk','',['Tysk','Fransk','Finsk']],
+['Språk',3,'Hvilket språk kommer ordet ombudsman i engelsk fra?','Svensk','',['Tysk','Nederlandsk','Latin']],
+['Språk',4,'Hva betyr det islandske ordet tölva?','Datamaskin','Satt sammen av ordene for tall og volve',['Tallerken','Tolv','Trollkvinne']],
+
+['Norge',1,'Hva heter Norges høyeste fjell?','Galdhøpiggen','',['Glittertind','Snøhetta','Store Skagastølstind']],
+['Norge',1,'Hva heter Norges lengste elv?','Glomma','',['Drammenselva','Numedalslågen','Tana']],
+['Norge',1,'Hva heter Norges lengste fjord?','Sognefjorden','',['Hardangerfjorden','Trondheimsfjorden','Geirangerfjorden']],
+['Norge',1,'Hva heter tettstedet i Lofoten med bare én bokstav?','Å',''],
+['Norge',1,'Hvilken farge har skiltene til turistmål?','Brun','',['Blå','Grønn','Gul']],
+['Norge',1,'Raspeball, komle, klubb og kompe er samme rett. Hva er den laget av?','Potet',''],
+['Norge',1,'Hvor mange staver har en Kvikk Lunsj?','Fire',''],
+['Norge',2,'Hvilken fugl er Norges nasjonalfugl?','Fossekallen','',['Rypa','Havørna','Lundefuglen']],
+['Norge',2,'Hvem la grunnlaget for det som ble nynorsk?','Ivar Aasen','',['Knud Knudsen','Aasmund Olavsson Vinje','Henrik Wergeland']],
+['Norge',2,'Hva het Oslo rett før byen byttet navn i 1925?','Kristiania','',['Bjørgvin','Akershus','Viken']],
+['Norge',3,'Hva heter Norges dypeste innsjø?','Hornindalsvatnet','514 meter',['Mjøsa','Femunden','Tyrifjorden']],
+['Norge',4,'Hva heter det nordligste punktet på Norges fastland?','Kinnarodden','Nordkapp ligger på en øy',['Nordkapp','Knivskjellodden','Hamningberg']],
+
+['Rart',2,'Hva slags dyr er Nils Olav, som har høy rang i Kongens garde?','En pingvin','Han bor i dyrehagen i Edinburgh',['En hund','En hest','Et reinsdyr']],
+['Rart',2,'Hvilken farge har den svarte boksen i et fly?','Oransje','Så den er lett å finne',['Svart','Rød','Gul']],
+['Rart',2,'Hva er araknofobi frykt for?','Edderkopper','',['Høyder','Slanger','Trange rom']],
+['Rart',3,'Hva er Skottlands nasjonaldyr?','Enhjørningen','',['Kronhjorten','Reven','Kongeørna']],
+['Rart',3,'Hvilken av disse er et ekte bær for en botaniker?','Banan','',['Jordbær','Bringebær','Kirsebær']],
+['Rart',3,'Hva ble ketsjup solgt som i USA på 1830-tallet?','Medisin','',['Maling','Sminke','Hestefôr']],
+['Rart',3,'Hvilken planet ligger nesten på siden når den snurrer?','Uranus','',['Saturn','Neptun','Mars']],
+['Rart',3,'Hva ble gamle fiolinstrenger laget av?','Tarmer fra sau','Selv om det heter kattetarm',['Hestehår','Silke','Edderkoppspinn']],
+];
+
+// TALL: [spørsmål, tall, enhet, forklaring]
+const TALL = [
+['Hvor mange minutter varte verdens korteste krig?',38,'minutter','Storbritannia mot Zanzibar, 1896. Kildene sier 38 til 45.'],
+['Hvor mange kilometer lang er Lærdalstunnelen?',24.5,'km','Verdens lengste veitunnel'],
+['Hvor mange knokler har et voksent menneske?',206,'knokler',''],
+['Hvor mange meter høyt er Galdhøpiggen?',2469,'meter',''],
+['Hvor mange meter rett ned er det fra Preikestolen til Lysefjorden?',604,'meter',''],
+['Hvor mange trinn har trappa i Flørli, verdens lengste tretrapp?',4444,'trinn',''],
+['Hvor mange land er medlem av FN?',193,'land',''],
+['Hvor mange bokstaver har det greske alfabetet?',24,'bokstaver',''],
+['Hvor mange dager brukte Kon-Tiki over Stillehavet?',101,'dager','I 1947'],
+['Hvor mange år varte hundreårskrigen?',116,'år','Fra 1337 til 1453, med pauser'],
+['Hvor mange måneder er en elefant gravid?',22,'måneder','Omtrent'],
+['Hvor gammel var Magnus Carlsen da han ble stormester?',13,'år','I 2004'],
+['Hvor mange meter høyt er Eiffeltårnet, med antenner?',330,'meter',''],
+['Hvor mange meter høyt er Mount Everest?',8849,'meter','Målt på nytt i 2020'],
+['Hvor mange kilometer lang er Sognefjorden?',205,'km',''],
+['Hvor mange kilometer er det rundt ekvator?',40075,'km',''],
+['Hvor mange minutter er det i et døgn?',1440,'minutter',''],
+['Hvor mange øyne er det til sammen på en terning?',21,'øyne',''],
+['Hvor mange ruter har et sjakkbrett?',64,'ruter',''],
+['Hvor mange tenner har en voksen med alle visdomstennene?',32,'tenner',''],
+['Hvilket år åpnet Bergensbanen?',1909,'',''],
+['Hvor mange minutter bruker lyset fra sola til jorda?',8,'minutter','Litt over åtte'],
+['Hvor mange meter dypt er Hornindalsvatnet?',514,'meter','Norges dypeste innsjø'],
+['Hvor mange kilometer er et maraton?',42.2,'km','Helt nøyaktig 42,195'],
+];
+
+// PASTAND: [påstand, sant?, forklaring]
+const PASTAND = [
+['Et døgn på Venus varer lenger enn et år på Venus',true,'Når døgnet er én runde rundt egen akse'],
+['Banan er et bær, men jordbær er det ikke',true,'I hvert fall for en botaniker'],
+['Den kinesiske mur kan ses fra månen uten hjelpemidler',false,'Den er altfor smal'],
+['I Sveits er det ulovlig å holde bare ett marsvin',true,'De regnes som sosiale dyr'],
+['Kleopatra levde nærmere månelandingen enn byggingen av Keopspyramiden',true,'Pyramiden var rundt 2500 år gammel da hun levde'],
+['Universitetet i Oxford er eldre enn aztekernes hovedstad',true,'Undervisningen var i gang før år 1100, byen kom i 1325'],
+['Vikingene brukte hjelmer med horn i kamp',false,'Bildet kommer fra 1800-tallet'],
+['Vi bruker bare ti prosent av hjernen',false,'Vi bruker hele'],
+['Gullfisker husker bare i tre sekunder',false,'De kan huske i flere måneder'],
+['Strutser stikker hodet i sanden når de blir redde',false,'De legger seg flatt eller løper'],
+['Flamingoer blir rosa av det de spiser',true,'Fargen kommer fra alger og krepsdyr'],
+['Lyn er varmere enn overflaten på sola',true,'Flere ganger så varmt'],
+['Lynet slår aldri ned samme sted to ganger',false,'Høye bygg treffes mange ganger i året'],
+['Nintendo ble startet på 1800-tallet',true,'I 1889, som produsent av spillkort'],
+['Okser blir sinte av rødfargen på kappa',false,'De reagerer på bevegelsen'],
+['Einstein strøk i matematikk på skolen',false,'Han var svært god'],
+['Flaggermus er blinde',false,'Alle arter kan se'],
+['Isbjørner jakter på pingviner',false,'De lever på hver sin ende av kloden'],
+['Laks på sushi ble vanlig i Japan etter norsk markedsføring',true,'Fra 1980-tallet av'],
+['Et sted i Trøndelag heter Hell',true,'Med egen jernbanestasjon'],
+['Negler vokser videre etter at man er død',false,'Huden trekker seg tilbake, så det ser slik ut'],
+['Saturn er så lett for størrelsen at den har lavere tetthet enn vann',true,''],
+['Et døgn på Mars er litt lenger enn et døgn på jorda',true,'Omtrent 40 minutter lenger'],
+['Tomat er en frukt for en botaniker',true,'Nærmere bestemt et bær'],
+['Vannet i vasken snurrer alltid motsatt vei på den sørlige halvkule',false,'Vasken og kranen bestemmer, ikke jorda'],
+['Sukker gjør barn hyperaktive',false,'Forsøk har ikke funnet noen slik virkning'],
+['Kameler lagrer vann i puklene',false,'Der ligger det fett'],
+['En blekksprut har tre hjerter',true,''],
+['Hai har ingen knokler',true,'Skjelettet er av brusk'],
+['Napoleon var uvanlig lav for sin tid',false,'Han var omtrent gjennomsnittlig'],
+['Honning kan holde seg i svært mange år uten å bli dårlig',true,'Den har lite vann og er sur'],
+['Kameleoner skifter farge først og fremst for å gå i ett med bakgrunnen',false,'Mest for å vise humør og styre temperaturen'],
+];
+
+const TIDSLINJE = [[1066,'Slaget ved Stamford Bridge'],[1349,'Svartedauden kommer til Norge'],[1492,'Columbus når Amerika'],[1814,'Norge får grunnlov'],[1854,'Norges første jernbane åpner'],[1876,'Bell får patent på telefonen'],[1889,'Eiffeltårnet står ferdig'],[1896,'De første moderne olympiske leker'],[1905,'Unionen med Sverige oppløses'],[1911,'Amundsen når Sørpolen'],[1912,'Titanic synker'],[1913,'Norske kvinner får allmenn stemmerett'],[1928,'Penicillinet oppdages'],[1930,'Det første fotball-VM'],[1945,'Andre verdenskrig slutter'],[1947,'Kon-Tiki krysser Stillehavet'],[1953,'Everest bestiges for første gang'],[1955,'Disneyland åpner'],[1961,'Gagarin blir første menneske i rommet'],[1969,'Første månelanding'],[1981,'Norge får sin første kvinnelige statsminister'],[1985,'Bobbysocks vinner Eurovision'],[1989,'Berlinmuren faller'],[1994,'OL på Lillehammer'],[1995,'Toy Story kommer på kino'],[1997,'Første Harry Potter-bok i England'],[2000,'Lærdalstunnelen åpner'],[2001,'Wikipedia starter'],[2004,'Facebook starter'],[2005,'YouTube starter'],[2007,'Den første iPhonen'],[2009,'Rybak vinner Eurovision'],[2010,'Instagram starter'],[2015,'Første sesong av Skam'],[2016,'Pokémon Go slippes']];
+
+const HINT = [
+['Blekksprut',['Jeg har tre hjerter','Blodet mitt er blått','Jeg kan skifte farge','Jeg spruter blekk','Jeg har åtte armer']],
+['Paris',['Jeg er en by med en elv midt i','Jeg har arrangert sommer-OL tre ganger','Kjærester henger hengelåser her','Louvre ligger her','Eiffeltårnet ligger her']],
+['Mikrobølgeovn',['Jeg ble oppdaget ved en tilfeldighet','En sjokolade i en lomme satte noen på sporet','Jeg snurrer på jobb','Metall gjør meg sint','Jeg varmer restene dine']],
+['Ibsen',['Jeg jobbet på apotek som ung','Jeg bodde i utlandet i 27 år','Jeg hadde bakkenbarter','Jeg skrev om en villand','Jeg skrev Et dukkehjem']],
+['Månen',['Jeg beveger meg noen centimeter unna hvert år','Jeg viser alltid samme side','Jeg flytter på havet','Tolv mennesker har gått på meg','Jeg er full omtrent én gang i måneden']],
+['Brunost',['Jeg er egentlig ikke helt det navnet sier','Jeg lages av myse','Jeg stengte en tunnel da jeg brant i 2013','Jeg smaker karamell','Du bruker en norsk oppfinnelse på meg']],
+['Sjiraff',['Jeg sover svært lite','Tunga mi er mørk og nesten en halv meter','Jeg har like mange nakkevirvler som deg','Jeg spiser av trærne','Jeg er verdens høyeste dyr']],
+['Island',['Jeg har ingen skoger å skryte av','Jeg har ingen egen hær','Jeg ligger på to jordplater','Jeg har varme kilder og vulkaner','Hovedstaden min er Reykjavik']],
+['Binders',['Jeg er liten og av metall','En nordmann får ofte litt for mye av æren for meg','Under krigen ble jeg båret på jakka som protest','Microsoft ga meg øyne','Jeg holder ark sammen']],
+['Sola',['Jeg er rundt 4,6 milliarder år gammel','Jeg består mest av hydrogen','Jeg er en stjerne','Jeg er borte hele vinteren i Tromsø','Du bør ikke se rett på meg']],
+['Lego',['Navnet mitt kommer fra to danske ord','Jeg begynte som treleker','Jeg er vond å tråkke på','Jeg har egne parker','Jeg er klosser fra Billund']],
+['Sjakk',['Jeg kom trolig fra India','Jeg har 32 brikker','Damen er den sterkeste','Jeg slutter ofte med håndtrykk','Magnus Carlsen er god i meg']],
+['Pingvin',['Noen av mine frier med steiner','Jeg er en fugl','Jeg svømmer bedre enn jeg går','Jeg lever ikke på Nordpolen','Jeg ser ut som jeg har på dress']],
+['Pizza',['Jeg er brettet, delt eller spist med kniv og gaffel','En variant av meg er oppkalt etter en dronning','Ananas på meg skaper krangel','Jeg kommer fra Napoli','Grandiosa er min norske fetter']],
+];
+
+const FELLES = [
+[['Merkur','Mars','Jupiter','Venus'],'Planeter oppkalt etter romerske guder'],
+[['Kåre','Erna','Jens','Gro'],'Fornavn på norske statsministre'],
+[['Piano','Gitar','Harpe','Fiolin'],'Instrumenter med strenger','Ja, pianoet også'],
+[['Nøkkel','Fiolin','Bass','Note'],'Ord som hører til musikk'],
+[['Kryssord','Sudoku','Rebus','Puslespill'],'Hjernetrim du løser'],
+[['Fram','Gjøa','Maud','Norge'],'Fartøy brukt av norske polfarere','Norge var et luftskip'],
+[['Rosa','Lilla','Oransje','Brun'],'Farger som mangler i flagget til Norge'],
+[['Bergen','Trondheim','Oslo','Tønsberg'],'Norske byer fra middelalderen'],
+[['Sjakk','Ludo','Dam','Yatzy'],'Spill du finner i en spillsamling'],
+[['Pizza','Sirkel','Kake','Klokke'],'Runde ting'],
+[['Rudolf','Sven','Blitzen','Dasher'],'Kjente reinsdyr','Sven er fra Frost'],
+[['Ballong','Dekk','Lunger','Fotball'],'Ting du fyller med luft'],
+[['Elg','Rein','Hjort','Rådyr'],'Norske hjortedyr'],
+[['Potet','Gulrot','Rødbete','Løk'],'Mat som vokser under jorda'],
+[['Snø','Regn','Hagl','Sludd'],'Nedbør'],
+[['Konge','Dronning','Løper','Bonde'],'Sjakkbrikker'],
+[['Donald','Dolly','Ole','Skrue'],'Ender fra Andeby'],
+];
+
+const HVEM = ['Hvem ville overlevd kortest alene på en øy?','Hvem svarer «på vei» når de fortsatt ligger i senga?','Hvem ville blitt lurt av en åpenbar svindelmelding?','Hvem kommer til å bli kjent for noe helt unødvendig?','Hvem har flest uleste meldinger?','Hvem ville gått seg vill med kart i hånda?','Hvem ler først når det er meningen å være alvorlig?','Hvem ville snakket seg ut av en fartsbot?','Hvem googler svaret i smug?','Hvem ville blitt en grusom statsminister?','Hvem kommer først til matbordet?','Hvem har flest faner oppe på mobilen?','Hvem ville grått av en reklamefilm?','Hvem ville vunnet en krangel med en vegg?','Hvem har kjøpt noe de aldri har brukt?','Hvem ville meldt seg frivillig til å reise til Mars?','Hvem er best til å holde på en hemmelighet?','Hvem ville blitt med i en realityserie?','Hvem lager mest styr når de er syke?','Hvem sovner først på filmkveld?','Hvem ville startet et band uten å kunne spille?','Hvem har rarest smak i musikk?','Hvem ville klart seg lengst uten mobil?','Hvem snakker mest med dyr?','Hvem ville glemt sin egen bursdag?','Hvem pakker for mye til en helgetur?','Hvem ville lest bruksanvisningen først?','Hvem kommer til å ha sin egen statue?','Hvem ville lurt alle i Sabotøren?','Hvem tar flest bilder av maten?','Hvem ville tapt mot en tiåring i sjakk?','Hvem er mest sannsynlig å protestere på fasiten?'];
+
+const OPPDRAG = ['Si alfabetet baklengs fra J til A uten feil.','Stå på ett bein mens du nevner ti norske byer.','Fortell en vits som får minst én til å le innen 30 sekunder.','Tegn dommeren med øynene igjen, godt nok til at laget ser hvem det er.','Kommenter det personen ved siden av deg gjør, som om det var en VM-finale.','Snakk i 30 sekunder om brunost uten å si «øh» eller stoppe.','Nevn sju dyr på bokstaven S på 30 sekunder.','Få alle rundt bordet til å gjespe innen ett minutt.','Hold en alvorlig nyhetssending om det som ligger på bordet.','Klapp rytmen til en kjent sang så noen kjenner den igjen.','Si «Ibsens ripsbusker og andre buskvekster» fem ganger uten feil.','Balanser en skje på nesa i ti sekunder.','Selg en vanlig gaffel til dommeren på 30 sekunder.','Nevn alle nabolandene til Norge og hovedstedene deres.','Gå som tre forskjellige dyr. Laget må kjenne igjen alle.','Tell ned fra 50 til 0 med tre i slengen, uten feil.','Hold deg helt alvorlig i 30 sekunder mens de andre prøver å få deg til å le.','Finn på et rim om alle på laget ditt.','Gjenta en setning på åtte ord som dommeren finner på, baklengs.','Bygg et tårn av fem ting som står i ti sekunder.'];
+
+const FORKLAR = ['Titanic','Frost','Harry Potter','Ringenes herre','Flåklypa Grand Prix','Løvenes konge','Jurassic Park','Olsenbanden','Star Wars','Hjemme alene','Pippi Langstrømpe','Shrek','Askepott','Tre nøtter til Askepott','Sofies verden','Spider-Man','Mumitrollet','Trolljegeren','Oppdrag Nemo','Take On Me','Bjelleklang','Happy Birthday','Ja, vi elsker','Dancing Queen','Magnus Carlsen','Erling Haaland','Roald Amundsen','Julenissen','Kong Harald','Batman','Rødhette','Donald Duck','Napoleon','Kleopatra','Bukkene Bruse','Reisen til julestjernen','Minecraft','FIFA','Sirkus','Tannlegen'];
+
+const TABLA = ['Titanic','Månelandingen','Nattverden','17. mai-toget','Straffespark i VM-finalen','Bukkene Bruse','Hjemme alene','Et bryllup der noe går galt','Julaften hos besteforeldrene','Passasjerer på et fly med turbulens','Askepott prøver skoen','Et familiebilde fra 1890','Skihopp på Holmenkollen','Første skoledag','Amundsen på Sørpolen'];
+
+const LYD = ['Kaffetrakter','Måke','Motorsag','Vekkerklokke','Ku','Tog','Popkorn','Støvsuger','Hest','Snorking','Helikopter','Dørklokke','Katt som slåss','Regn','Fyrverkeri','Traktor','Baby','Hårføner','Ugle','Racerbil','Spøkelse','Skrivemaskin','Tyggegummi','Gris','Sykkel','Heis','Trommesett','Mygg','Sag','Bobler','Sau','Tannlegebor'];
+
+const HENT = [['Finn noe som kan vise deg baklengs','Et speil'],['Finn noe med fire tenner som aldri tygger','En gaffel'],['Finn noe som har ører, men ikke hører','En kopp eller gryte'],['Finn noe som blir kortere jo eldre det blir','Et stearinlys eller en blyant'],['Finn noe som har rygg, men ingen mage','En bok eller en stol'],['Finn noe som er fullt av hull, men holder på vann','En svamp'],['Finn noe som har fire hjørner og er til hodet','En pute'],['Finn noe som var et tre før','Papir, en blyant eller noe av tre'],['Finn noe som kan åpne tusen dører, men passer bare i én','En nøkkel'],['Finn noe som er laget i Kina','Se etter merket'],['Finn noe som er eldre enn alle i rommet','Laget må forklare hvorfor'],['Finn noe som måler, men ikke er en klokke','Linjal, termometer eller vekt'],['Finn noe som har tunge, men ikke snakker','En sko'],['Finn noe som er blått, rundt og ikke spiselig','Dommeren avgjør'],['Finn noe som begynner på Q, X eller W','Merkenavn er lov'],['Finn noe med akkurat tolv av noe på','For eksempel en klokke']];
+
+const OMVENDT = ['Bare på tirsdager','Fire, men bare hvis det regner','Fordi naboen har sett det','Under sofaen','Nei, det var en geit','Omtrent 700 kroner','Spør mamma','Det står i Grunnloven','Med litt sennep','I 1814','Bare baklengs','Den til venstre','Aldri i badekar','To ganger om dagen','Kong Harald','Det er helt normalt i Sverige'];
+
+const KJENNER = ['Hva er det rareste du er redd for?','Hvilken mat ville du spist hver dag i et år?','Hva ville du kjøpt først hvis du vant en million?','Hvilken superkraft ville du valgt?','Hva er den mest brukte appen din?','Hvor ville du reist hvis du dro i morgen?','Hvilken lyd irriterer deg mest?','Hva drømte du om å bli da du var liten?','Hvilken sang kan du hele teksten til?','Hvilket dyr ligner du mest på?','Hva er du mest stolt av i år?','Hva ville du reddet først hvis huset brant?','Hvilken årstid liker du best?','Hva er ditt beste triks for å slippe unna oppvasken?','Hvilken kjent person ville du spist middag med?','Hva er det siste du lo skikkelig av?'];
+
+const HVISKE = [['Hvor mange hjørner har tre firkanter og en trekant til sammen?','15'],['Hvilken bokstav kommer tre plasser etter K i alfabetet?','N'],['Hvor mange bein har to katter og en høne til sammen?','Ti'],['Hva får du hvis du blander blått og gult?','Grønt'],['Hvilken måned kommer fire måneder etter mars?','Juli'],['Hvor mange minutter er det i halvannen time?','90'],['Hvilket dyr sier gakk og bor i Andeby?','En and'],['Hvilken ukedag er det tre dager etter lørdag?','Tirsdag'],['Hvor mange hjul har to biler og en trehjulssykkel?','Elleve'],['Hva heter hovedstaden i landet øst for Norge med blågult flagg?','Stockholm']];
+
+const SKATT = ['en sokk som ikke er i bruk','noe gult','en teskje','en bok med et tall i tittelen','en ladekabel','noe som lukter godt','en kjøleskapsmagnet','noe med hjul'];
+const FORBUDT = ['ja','nei','jeg','poeng','hva','ok'];
+const STRAFF = ['å ta oppvasken.','å holde en takketale for vinneren.','å snakke som en sportskommentator i fem minutter.','å la vinneren velge profilbildet i ett døgn.','å hente snacks til alle resten av kvelden.','å synge refrenget på en sang vinneren velger.','å gi alle i rommet et ekte kompliment.','å si «ærede dommer» foran hver setning i ti minutter.'];

@@ -1,4 +1,4 @@
-// Hver spillrunde er en rettssak. [hva saken gjelder, scene på TV]
+// Hver spesialrunde er en rettssak. [hva saken gjelder, scene på TV]
 const LOVBRUDD = {
   bilde: ['Uskarpt bevis fra åstedet', 'bevis'], sats: ['Ulovlig gambling på åpen gate', 'sal'], stjel: ['Grovt tyveri av poeng', 'vegg'], jury: ['Juryen skal ta stilling', 'sal'],
   lop: ['Flukt fra politiet', 'sal'], sant: ['Falsk forklaring i avhør', 'avhor'], naermest: ['Skattesnusk med tall', 'pult'], mermindre: ['Grov overprising', 'bevis'],

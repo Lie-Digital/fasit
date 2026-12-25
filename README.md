@@ -14,7 +14,8 @@ Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagrin
 - Luksuriøs og realistisk rettssal. TV-en skal være et show (Kahoot møter That's You), ikke PowerPoint.
 - På én telefon spiller alle. Trykk på profilen din, så på svaret, så «Vis svaret». Poeng gis automatisk.
 - Fasit skal aldri vises når man blar i eller lager quizer.
-- Spillrundene bryter opp quizen ujevnt: Litt, Passe eller Mye.
+- Rundene mellom spørsmålene heter **spesialrunder**. Velg svar, sant/usant, tall, skriv og klubba er bare svarmåter, ikke spesialrunder
+- Spesialrundene bryter opp quizen ujevnt: Litt, Passe eller Mye.
 - Ingen logojobbing. Ikke bilder av kjente personer.
 - Spørsmålene skal være varierte og morsomme, ikke bare «hvilket land»-maler.
 - Når noen velger 15 spørsmål i et tema, skal de få 15 nye neste gang.
@@ -30,7 +31,7 @@ Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagrin
 | `ulik.js` | Tar ut spørsmål som gjentar et eldre. Lastes rett etter `bank.js` |
 | `bank.js` | Bygger hele spørsmålsbanken `QUIZ` |
 | `slik.js`, `poeng.js` | Forklaring og poeng for hver runde |
-| `sakene.js` | Hvilket lovbrudd og hvilken scene hver spillrunde har |
+| `sakene.js` | Hvilket lovbrudd og hvilken scene hver spesialrunde har |
 | `bilder.js`, `bildemotor.js` | Bildespørsmål, kreditering og avsløring litt etter litt |
 | `show.js` | Lyd og scener for TV-showet |
 | `bilder/` | Scener og klubbe (3D), `bilder/q/` er 117 bilder til bildespørsmål |
@@ -60,7 +61,9 @@ TV-bildet er en egen visning av nettsiden. Bruk PC med HDMI, skjermdeling fra PC
 - Hovedtemaene kan hukes av samlet (`temavelger`, `PAKKER`)
 - Nivå per runde (`RNIVA`, `nivFor`): raske runder er lette, Sabotøren er vanskeligere og viser fire svar
 - Avisforside med ansikt og en liten straff i «Hvem av oss?» (`domKort`, `SMAADOM`)
-- Alle 38 spillrunder er spilt gjennom på én telefon, i lag og hver for seg, uten feil
+- Den som ligger sist, velger mellom tre spesialrunder (`lagValg`, `tilSak`, skjermen `velgrunde`, valget `V.velger`)
+- TV: løype øverst (`lope`), ansikter lander på svarene (`hv`), duell-visning i Mer eller mindre, store kort når noen velger
+- Alle 38 runder er spilt gjennom på én telefon, i lag og hver for seg, uten feil
 
 **Gjenstår:**
 - Prøve med ekte mobil og TV

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>nb</string>
+	<key>CFBundleDisplayName</key><string>Fasit</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>LSRequiresIPhoneOS</key><true/>
+	<key>NSBonjourServices</key><array><string>_fasit._tcp</string></array>
+	<key>NSCameraUsageDescription</key><string>Fasit bruker kameraet når dere tar profilbilder og fangebilder i spillet.</string>
+	<key>NSLocalNetworkUsageDescription</key><string>Fasit finner mobilene som er med i samme rom.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key><string>Fasit lagrer bildet av dommen når du ber om det.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key><true/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array><dict>
+				<key>UISceneConfigurationName</key><string>Mobil</string>
+				<key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).MobilScene</string>
+			</dict></array>
+			<key>UIWindowSceneSessionRoleExternalDisplayNonInteractive</key>
+			<array><dict>
+				<key>UISceneConfigurationName</key><string>TV</string>
+				<key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).TVScene</string>
+			</dict></array>
+		</dict>
+	</dict>
+	<key>UILaunchScreen</key><dict><key>UIColorName</key><string>Bakgrunn</string></dict>
+	<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+</dict>
+</plist>

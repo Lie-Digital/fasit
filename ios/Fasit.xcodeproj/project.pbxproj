@@ -1,0 +1,50 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		B3F07AB93C133D643391DF8E = {isa = PBXBuildFile; fileRef = 2BA31642599CE2FD89D10A1F; };
+		C7C7445FA78D3EBF00A3FF69 = {isa = PBXBuildFile; fileRef = 5E725A52875E8792D021B92A; };
+		92BD27EEFD8E8B17905318D6 = {isa = PBXBuildFile; fileRef = ADDC7B11B4420569C0985B13; };
+		1DDA00A5C9A02B0F70744EAC = {isa = PBXBuildFile; fileRef = AF1F7768512630C61EA1AD8E; };
+		6D7870304315F725367C26C6 = {isa = PBXBuildFile; fileRef = BADAB5F1190EB9AA290AD7F7; };
+		85D958DABF91B44FFB6FACCC = {isa = PBXBuildFile; fileRef = FA1B4CB1223373CAD6576DA7; };
+		431387EB7262E1CFC79B125E = {isa = PBXContainerItemProxy; containerPortal = 4DC844ABCCFC0D132D087C1C; proxyType = 1; remoteGlobalIDString = 299779D61F7384D22E5DC156; remoteInfo = Fasit; };
+		233540935F08000BB4D55A07 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fasit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		600EAC35F22A69CC9F54A819 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FasitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDC7B11B4420569C0985B13 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C9268EA44E5BE1C7D1963C37 = {isa = PBXFileReference; lastKnownFileType = folder; path = web; sourceTree = "<group>"; };
+		FA1B4CB1223373CAD6576DA7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AF1F7768512630C61EA1AD8E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FasitTests.swift; sourceTree = "<group>"; };
+		5E725A52875E8792D021B92A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nettside.swift; sourceTree = "<group>"; };
+		2BA31642599CE2FD89D10A1F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rom.swift; sourceTree = "<group>"; };
+		BADAB5F1190EB9AA290AD7F7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Skjermer.swift; sourceTree = "<group>"; };
+		3DFB6693FEA2F6F4BD6311B5 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		02FB5D710B13AA7B2534BE88 = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "kopier-web.sh"; sourceTree = "<group>"; };
+		FA6BB2E26A0CCFEF79A2DF42 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		9DEE4F9C482F4461D6BCA8EA = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B19911C44BD755AB4F173858 = {isa = PBXGroup; children = (107135D82C0898ACC5295C33, F1FD54621085BE62D63D2283, C9268EA44E5BE1C7D1963C37, 02FB5D710B13AA7B2534BE88, 3936A56E033FE156B0D38F79, ); sourceTree = "<group>"; };
+		3936A56E033FE156B0D38F79 = {isa = PBXGroup; children = (233540935F08000BB4D55A07, 600EAC35F22A69CC9F54A819, ); name = Products; sourceTree = "<group>"; };
+		F1FD54621085BE62D63D2283 = {isa = PBXGroup; children = (AF1F7768512630C61EA1AD8E, ); path = FasitTests; sourceTree = "<group>"; };
+		107135D82C0898ACC5295C33 = {isa = PBXGroup; children = (FA1B4CB1223373CAD6576DA7, BADAB5F1190EB9AA290AD7F7, 5E725A52875E8792D021B92A, 2BA31642599CE2FD89D10A1F, ADDC7B11B4420569C0985B13, 3DFB6693FEA2F6F4BD6311B5, ); path = Fasit; sourceTree = "<group>"; };
+		299779D61F7384D22E5DC156 = {isa = PBXNativeTarget; buildConfigurationList = 84FEC0B07485F71EE12277B4; buildPhases = (F37F801ADEA753D69F245CAA, FA6BB2E26A0CCFEF79A2DF42, 33F142212957EABBFDC6831F, 1D5BD9438595DF463CCDD4F6, ); buildRules = (); dependencies = (); name = Fasit; productName = Fasit; productReference = 233540935F08000BB4D55A07; productType = "com.apple.product-type.application"; };
+		E88A254CE4248CCA0A7A84EB = {isa = PBXNativeTarget; buildConfigurationList = AAC18E2C0A288AAE2F7737C9; buildPhases = (68F46A97E4AE897A3F91C11E, 9DEE4F9C482F4461D6BCA8EA, ); buildRules = (); dependencies = (2254342BECCEAFBD04538E0A, ); name = FasitTests; productName = FasitTests; productReference = 600EAC35F22A69CC9F54A819; productType = "com.apple.product-type.bundle.unit-test"; };
+		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; }; buildConfigurationList = 2D6CADEF21B99EA5E890ABE8; compatibilityVersion = "Xcode 14.0"; developmentRegion = nb; hasScannedForEncodings = 0; knownRegions = (nb, Base, ); mainGroup = B19911C44BD755AB4F173858; productRefGroup = 3936A56E033FE156B0D38F79; projectDirPath = ""; projectRoot = ""; targets = (299779D61F7384D22E5DC156, E88A254CE4248CCA0A7A84EB, ); };
+		33F142212957EABBFDC6831F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (92BD27EEFD8E8B17905318D6, ); runOnlyForDeploymentPostprocessing = 0; };
+		1D5BD9438595DF463CCDD4F6 = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); alwaysOutOfDate = 1; name = "Kopier nettspillet"; inputPaths = (); outputPaths = (); shellPath = /bin/sh; shellScript = "\"$SRCROOT/kopier-web.sh\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/Web\"\n"; runOnlyForDeploymentPostprocessing = 0; };
+		68F46A97E4AE897A3F91C11E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (1DDA00A5C9A02B0F70744EAC, ); runOnlyForDeploymentPostprocessing = 0; };
+		F37F801ADEA753D69F245CAA = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (85D958DABF91B44FFB6FACCC, 6D7870304315F725367C26C6, C7C7445FA78D3EBF00A3FF69, B3F07AB93C133D643391DF8E, ); runOnlyForDeploymentPostprocessing = 0; };
+		2254342BECCEAFBD04538E0A = {isa = PBXTargetDependency; target = 299779D61F7384D22E5DC156; targetProxy = 431387EB7262E1CFC79B125E; };
+		FFE2104CCFAB79205AC64460 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = NO; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		FA9139DD8B03E3F922556BF8 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = NO; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; GCC_OPTIMIZATION_LEVEL = 0; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		7581458507BED5B85C84FC4E = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Fasit/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.liedigital.fasit; PRODUCT_NAME = Fasit; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		8077315DF0453EAD92AECC3F = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Fasit/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.liedigital.fasit; PRODUCT_NAME = Fasit; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		4909B6500E36C19B88E03368 = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.liedigital.fasit.tests; PRODUCT_NAME = FasitTests; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fasit.app/Fasit"; }; name = Debug; };
+		1001F857852FBE863779C5CC = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.liedigital.fasit.tests; PRODUCT_NAME = FasitTests; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fasit.app/Fasit"; }; name = Release; };
+		AAC18E2C0A288AAE2F7737C9 = {isa = XCConfigurationList; buildConfigurations = (4909B6500E36C19B88E03368, 1001F857852FBE863779C5CC, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		84FEC0B07485F71EE12277B4 = {isa = XCConfigurationList; buildConfigurations = (7581458507BED5B85C84FC4E, 8077315DF0453EAD92AECC3F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		2D6CADEF21B99EA5E890ABE8 = {isa = XCConfigurationList; buildConfigurations = (FA9139DD8B03E3F922556BF8, FFE2104CCFAB79205AC64460, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C;
+}

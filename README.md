@@ -69,3 +69,10 @@ TV-bildet er en egen visning av nettsiden. Bruk PC med HDMI, skjermdeling fra PC
 - Prøve med ekte mobil og TV
 - Dele spillet
 - Se gjennom spørsmålene. Fasitsvarene er ikke slått opp ett for ett
+
+## Bildene av spillerne
+- `brett.js`: 16 tittebrett (`Brett`), spørsmålene til Hvem av oss? (`ROLLER`), oppdragene til Forfalskeren (`PYNT`) og klistremerkene (`KLISTRE`)
+- Hvem av oss? (`hvem`): den som får flest stemmer, titter fram i brettet. Forfalskeren (`pynt`): flere tegner på samme bilde, den avbildede velger. Fangebildet (`fange`): ekte selfier, én spiller velger
+- I rom tegner og fotograferer alle på egen mobil. På én telefon går mobilen rundt, og tre tegner i Forfalskeren
+- Bildene som lages, ligger bare i minnet (`K.bilder`, nøkkel `x...:navn`) og forsvinner når siden lastes på nytt. De beste samles i `S.album` og vises på dommen som Kveldens album
+- `lagValg` har alltid med minst én bilderunde når den kan

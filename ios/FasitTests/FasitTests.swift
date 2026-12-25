@@ -42,6 +42,21 @@ final class FasitTests: XCTestCase {
         try await bilde(web, "1-forsiden")
     }
 
+    /// Alle bildene skal kunne vises på iOS, og ikke bare bli en ensfarget flate.
+    func test1bAlleBilder() async throws {
+        let web = mobil.web!
+        try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
+        let rot = Bundle.main.resourceURL!.appendingPathComponent("Web")
+        let filer = FileManager.default.enumerator(atPath: rot.path)!.compactMap { $0 as? String }.filter { $0.hasSuffix(".webp") }
+        XCTAssertGreaterThan(filer.count, 150)
+        let liste = String(data: try JSONSerialization.data(withJSONObject: filer), encoding: .utf8)!
+        let feil = try await js(web, """
+        const ut = []; for (const f of \(liste)) { try { const i = new Image(); i.src = f; await i.decode(); const c = document.createElement('canvas'); c.width = c.height = 16; const x = c.getContext('2d'); x.drawImage(i, 0, 0, 16, 16);
+        const d = x.getImageData(0, 0, 16, 16).data; if (new Set(Array.from({ length: 256 }, (_, n) => d.slice(n * 4, n * 4 + 4).join())).size < 5) ut.push(f + ' er tom'); } catch (e) { ut.push(f + ' ' + e.name); } } return ut.join(', ');
+        """)
+        XCTAssertEqual(feil, "")
+    }
+
     func test2LagringenKopieres() async throws {
         let web = mobil.web!
         _ = try await js(web, "localStorage.setItem('fasit.test', 'hei æøå'); return 1")

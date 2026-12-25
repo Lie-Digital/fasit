@@ -29,7 +29,9 @@ Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.
 |---|---|
 | `index.html` | Laster filene. Rekkefølgen er viktig: alle spørsmålsfiler må ligge før `bank.js` |
 | `app.js` | Alt av skjermer, regler, rom og TV |
-| `stil.css` | Utseende |
+| `stil.css` | Plassering og grunnstil |
+| `rett.css` | Utseendet «Retten, bygd på nytt»: farger, treverk, messing, skilt. Lastes etter `stil.css` og vinner over den |
+| `grafikk/` | Kilden til 3D-bildene, se egen README. Trengs ikke for å kjøre spillet |
 | `innhold, tabeller, land, sosialt, mer, fakta, moro, flere, enda1, enda2 .js` | Spørsmål og kort |
 | `ulik.js` | Tar ut spørsmål som gjentar et eldre. Lastes rett etter `bank.js` |
 | `bank.js` | Bygger hele spørsmålsbanken `QUIZ` |
@@ -37,7 +39,7 @@ Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.
 | `sakene.js` | Hvilket lovbrudd og hvilken scene hver spesialrunde har |
 | `bilder.js`, `bildemotor.js` | Bildespørsmål, kreditering og avsløring litt etter litt |
 | `show.js` | Lyd og scener for TV-showet |
-| `bilder/` | Scener og klubbe (3D), `bilder/q/` er 117 bilder til bildespørsmål |
+| `bilder/` | Scener og klubbe (3D), `bilder/flate/` er knapper og rammer som strekkes, `bilder/q/` er 117 bilder til bildespørsmål |
 
 ### Spørsmålsformater
 - `QUIZ`: `[tema, nivå 1–4, spørsmål, fasit, forklaring, [3 gale svar], flaggkode]`

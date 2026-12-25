@@ -22,8 +22,8 @@ main:not(.tvs)::before{content:'';position:absolute;left:0;right:0;top:0;height:
 main:not(.tvs)::after{content:'';position:absolute;left:0;right:0;top:calc(var(--topp) - 3px);height:27px;background:url(bilder/kappe.webp) center top/136px 30px repeat-x;filter:drop-shadow(0 4px 3px rgba(20,0,4,.42));pointer-events:none;z-index:0}
 .topp{z-index:2!important;color:#FFF0D6;text-shadow:0 1px 2px rgba(0,0,0,.7);margin-bottom:26px}
 .papir .topp,.papir .slettk{color:#FFF0D6}
-.logo{font-size:28px;color:#FCE3B4;text-shadow:0 1px 0 #B0762A,0 2px 0 #7D4A12,0 5px 8px rgba(20,0,4,.6)}
-.dok .logo{font-size:22px;color:var(--blekk);text-shadow:none}
+.logo{display:block;height:38px;width:auto;border-radius:7px;border:1.5px solid #FFE0A0;box-shadow:0 0 0 1.5px #7D4A12,0 4px 8px rgba(20,0,4,.55)}
+.dok .logo{height:32px;box-shadow:0 0 0 1px #7D4A12}
 .fot{background:linear-gradient(180deg,rgba(255,214,150,.2),rgba(20,0,4,.42)) 0 25px/100% 100% no-repeat,url(bilder/gesims.webp) center top/100% 25px no-repeat,url(bilder/flate/panel.webp) center/300px 150px;padding-top:36px;margin-top:4px;box-shadow:0 -10px 18px rgba(20,0,4,.28)}
 .fot .fot{background:none;padding:0;margin:0;box-shadow:none}
 .fot .dus,.fot .lenke{color:#FFE9CB;text-shadow:0 1px 2px rgba(0,0,0,.8)}
@@ -134,7 +134,7 @@ main.s-hjem::before{height:auto;aspect-ratio:1000/382;background:url(bilder/kapp
 [data-n=klubbe] .scm{background:linear-gradient(90deg,transparent 40%,rgba(40,0,8,.35) 80%)!important}
 [data-k=still] .sc{filter:none}[data-k=slutt] .sc{filter:brightness(.85)}
 .tvs h1,.tvs .tvo,.tvs .tvu,.tvtopp{text-shadow:0 2px 0 rgba(80,20,10,.6),0 calc(var(--vh)*.4) calc(var(--vh)*1.2) rgba(40,0,6,.8)}
-.tvs .tvo{color:#FFE2A0}.tvs .logo{font-size:clamp(28px,calc(var(--vh)*5.6),60px)}
+.tvs .tvo{color:#FFE2A0}.tvs .logo{height:clamp(36px,calc(var(--vh)*7),84px);border-width:2px;border-radius:calc(var(--vh)*1.1)}
 .tvtopp{z-index:3;margin-bottom:0}.tvs .topp{margin-bottom:0}
 .tvs .skilt{--s:calc(var(--vh)*3);position:relative;align-self:center;text-align:center;border-image-width:var(--s);padding:calc(var(--vh)*3) calc(var(--vw)*4) calc(var(--vh)*3.4);max-width:calc(var(--vw)*78);filter:drop-shadow(0 calc(var(--vh)*1.6) calc(var(--vh)*1.4) rgba(30,0,5,.5))}
 .tvs .skilt::before,.tvs .skilt::after{content:'';position:absolute;bottom:calc(100% - var(--vh)*.6);width:calc(var(--vh)*.55);height:calc(var(--vh)*60);border-radius:9px;background:repeating-linear-gradient(155deg,#FBDD9C 0 calc(var(--vh)*.35),#B0762A calc(var(--vh)*.35) calc(var(--vh)*.6),#7D4A12 calc(var(--vh)*.6) calc(var(--vh)*.8));left:14%}

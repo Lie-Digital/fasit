@@ -9,6 +9,9 @@ Norsk quiz- og selskapsspill med rettssal som tema. Mobil først, pluss TV-modus
 Pakk ut zip-filen, gå inn i mappa og kjør `python3 -m http.server 8123`. Åpne `http://localhost:8123`.
 Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagring på konto trenger Claude sine tjenester (`claude.use('room')`, `'db'`, `'user'`). Skal spillet ligge på et eget nettsted, må de to byttes ut, for eksempel med Supabase eller Firebase.
 
+## iPhone og iPad
+Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.md`.
+
 ## Regler Emilian har satt
 - Lett å forstå. Rød tråd. Det samme skal ikke vises flere steder.
 - Luksuriøs og realistisk rettssal. TV-en skal være et show (Kahoot møter That's You), ikke PowerPoint.

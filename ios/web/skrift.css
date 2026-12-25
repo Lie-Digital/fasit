@@ -1,0 +1,6 @@
+/* Skriftene ligger i appen, så spillet virker uten nett. Lisens i OFL.txt */
+@font-face{font-family:Gloock;src:url(Gloock.woff2) format('woff2');font-display:block}
+@font-face{font-family:'Instrument Sans';src:url(InstrumentSans.woff2) format('woff2');font-weight:400 700;font-display:block}
+/* Knapper og tekst skal ikke markeres når noen holder fingeren nede */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}

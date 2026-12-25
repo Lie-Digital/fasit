@@ -76,3 +76,12 @@ TV-bildet er en egen visning av nettsiden. Bruk PC med HDMI, skjermdeling fra PC
 - I rom tegner og fotograferer alle på egen mobil. På én telefon går mobilen rundt, og tre tegner i Forfalskeren
 - Bildene som lages, ligger bare i minnet (`K.bilder`, nøkkel `x...:navn`) og forsvinner når siden lastes på nytt. De beste samles i `S.album` og vises på dommen som Kveldens album
 - `lagValg` har alltid med minst én bilderunde når den kan
+
+## Siste endringer
+- Tatt ut: Frys, Kjeden, Kryssforhøret, Aktor og forsvarer og Tablået (`UTGATT` rydder dem ut av gamle quizer)
+- **Svar høyt** går likt i Stjel, Fellesnevneren, Bildebeviset og Først til klubba: `hoytV`, `hoA`, `hoRett`, `hoIngen`, `godt`. Hvem svarte, hva sa de, rett eller feil, og så kan andre prøve
+- **Hemmelig stemming** i appen: `stemV`, `stKo`, `stTell` (Hvem av oss? og Sabotøren). Ingen peking lenger
+- **Hintstigen**: alle skriver, fire forsøk (`HFORS`), andre ord som godtas ligger i `HINTVAR` i `hint.js`
+- **Lynrunden** og **Ekspertstolen** går av seg selv, og alle får like mange spørsmål. **Siste som står** har tilfeldig oppleser og rund tommelknapp (`tommel`)
+- Alle får like mange turer i rundene som går på tur (`HVER`)
+- `enda3.js`: påfyll til de tynneste temaene. `bilder/i/`: 31 3D-gjenstander, laget i Blender

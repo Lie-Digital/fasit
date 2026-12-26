@@ -5,11 +5,12 @@ const tv = new URLSearchParams(location.search).has('tv');
 window.FASIT_APP = true;
 
 // Kopi av valg og spill i appens egen mappe, i tilfelle iOS rydder i nettlagringen. FASIT_KOPI settes av appen.
+let tom = () => {};
 if (!tv) {
   const mine = k => k.startsWith('fasit.');
   try { for (const [k, v] of Object.entries(window.FASIT_KOPI || {})) if (mine(k) && localStorage.getItem(k) === null) localStorage.setItem(k, v); } catch { /* spillet virker uten */ }
   const vent = {}, sett = Storage.prototype.setItem; let tid;
-  const tom = () => { clearTimeout(tid); tid = 0; for (const k in vent) { send('lagre', { k, v: vent[k] }); delete vent[k]; } };
+  tom = () => { clearTimeout(tid); tid = 0; for (const k in vent) { send('lagre', { k, v: vent[k] }); delete vent[k]; } };
   Storage.prototype.setItem = function (k, v) { if (mine(k)) { vent[k] = String(v); tid ||= setTimeout(tom, 1500); } sett.call(this, k, v); };
   document.addEventListener('visibilitychange', () => { if (document.hidden) tom(); });
 }
@@ -24,6 +25,13 @@ window.BroadcastChannel = class {
     send('ut', { kanal: this.name, data: JSON.stringify(d) });
   }
   close() { if (aapne.delete(this)) send('lukk', { kanal: this.name }); }
+};
+// Bytter språk: stenger rommet, lagrer valget i appen og åpner den andre siden. Hvert språk har sine egne valg og spill.
+window.FASIT_SPRAK = s => {
+  for (const k of [...aapne]) k.close();
+  try { localStorage.setItem('fasit.sprak', s); } catch { /* appen har sin egen kopi */ }
+  tom(); send('lagre', { k: 'fasit.sprak', v: s });
+  location.replace(s === 'en' ? 'en.html' : 'index.html');
 };
 window.FASIT_INN = (kanal, json) => { let data; try { data = JSON.parse(json); } catch { return; } for (const k of [...aapne]) if (k.name === kanal) k.onmessage?.({ data }); };
 

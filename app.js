@@ -913,7 +913,8 @@ const SKJERM = {
     const bryter = (t, u, pa, navn) => rad(t, u, '<i class="bryter"></i>', navn, undefined, `role="switch" aria-checked="${!!pa}"`);
     const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = spBilder().length;
     return { bg: 'papir', topp: topp('Profil', { tilb: ['ga', V.profil ? 'profil' : 'nyProfil'] }), midt: H('Innstillinger') +
-      del('I spillet', bryter('Lyd', 'Klubbe, nedtelling og fanfarer', V.lyd, 'lyd') + (navigator.vibrate && matchMedia('(pointer:coarse)').matches ? bryter('Vibrering', 'Når klubba slår og dere trykker', V.vib !== false, 'vib') : '')) +
+      del('I spillet', bryter('Lyd', 'Klubbe, nedtelling og fanfarer', V.lyd, 'lyd') + (navigator.vibrate && matchMedia('(pointer:coarse)').matches ? bryter('Vibrering', 'Når klubba slår og dere trykker', V.vib !== false, 'vib') : '') +
+        (window.FASIT_SPRAK ? rad('Språk', 'Norsk', '<span class="innh" lang="en">English</span>', 'sprak', 'en') : '')) +
       del('Lagret', rad('Brukte spørsmål', `${tall(brukt)} av ${tall(antallInnhold())} er brukt. De kommer ikke igjen før du har fått resten.${skyD ? ' Huskes på kontoen din.' : ''}`, '<span class="innh">Nullstill</span>', 'ark', 'nullstill', brukt ? '' : 'disabled') +
         rad('Bilder av spillerne', bilder ? `${bilder} ${bilder === 1 ? 'bilde' : 'bilder'}, bare på denne enheten.` : 'Ingen bilder er lagret.', '<span class="innh">Slett</span>', 'ark', 'slettBilder', bilder ? '' : 'disabled')) +
       del('Om Fasit', rad('Kilder og lisenser', '', I.pil, 'ark', 'kilder') + `${window.FASIT_APP ? `<a class="innr personvern" href="https://liedigital.com/fasit/personvern" target="_blank" rel="noopener"><span class="f"><b>Personvern</b></span>${I.pil}</a>` : ''}<a class="innr kontakt" href="mailto:fasit@liedigital.com"><span class="f"><b>Kontakt</b><small>fasit@liedigital.com</small></span>${I.pil}</a>`) + LAGETAV };
@@ -1183,6 +1184,7 @@ const A = {
   snylt(v) { S.snylt = v; },
   straff() { let x; do x = tilf(STRAFF); while (x === S.straff); S.straff = x; S.scr = 'straff'; klubbe(); },
   omigjen() { U.scr = 'spillere'; U.kveld = S.kveld; U.modus = S.modus; if (S.modus === 'lag') U.ant = S.sider.length; if (S.kveld !== 'over') { U.tone = S.tone; U.temaer = [...S.temaer]; } S = null; },
+  sprak(v) { lagre(); window.FASIT_SPRAK(v); }, // finnes bare i appen, se ios/web/skall.js
   lyd() { V.lyd = !V.lyd; if (V.lyd) klubbe(); }, vib() { V.vib = V.vib === false; vibrer(60); }, nullstill() { O = null; V.minne = {}; V.minneT = naaM(); skyMinne(); },
   juryVis() { const r = S.r; delete r.slutt; r.steg = 1; const sv = svarene(r); r.pek = Object.keys(sv).filter(n => r.alt[sv[n]] === r.q.a); r.rask = (r.svO || []).find(n => r.pek.includes(n)); klubbe(); },
   jok(n) { S.r.jok = vip(S.r.jok, n); },

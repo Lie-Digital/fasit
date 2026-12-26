@@ -61,7 +61,8 @@ final class FasitTests: XCTestCase {
     func test1cLagetAv() async throws {
         let web = mobil.web!
         var ute: [URL] = []
-        mobil.aapneUte = { ute.append($0) }
+        mobil.aapneUte = { ute.append($0); return $0.scheme != "mailto" }
+        defer { mobil.aapneUte = { await UIApplication.shared.open($0) } }
         try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
         _ = try await js(web, "const b = document.createElement('button'); b.dataset.a = 'ga'; b.dataset.v = 'innst'; document.getElementById('app').append(b); b.click(); return 1")
         try await vent("logoen", web, "document.querySelector('.lagetav img')?.naturalWidth > 0")
@@ -74,6 +75,12 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(ute.map(\.host), ["liedigital.com"])
         let fortsatt = try await js(web, "return location.protocol")
         XCTAssertEqual(fortsatt, "fasit:")
+        // Kontaktlenken, på en telefon uten e-postapp
+        _ = try await js(web, "document.querySelector('.kontakt').click(); return 1")
+        for _ in 0..<50 where mobil.presentedViewController == nil { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.last?.absoluteString, "mailto:fasit@liedigital.com")
+        XCTAssertEqual((mobil.presentedViewController as? UIAlertController)?.message, "Skriv til fasit@liedigital.com")
+        mobil.dismiss(animated: false)
     }
 
     func test2LagringenKopieres() async throws {

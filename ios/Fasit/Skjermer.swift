@@ -5,7 +5,7 @@ import WebKit
 final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
     private(set) var web: WKWebView!
     /// Åpner lenker ut av appen. Testene bytter den ut.
-    var aapneUte: (URL) -> Void = { UIApplication.shared.open($0) }
+    var aapneUte: @MainActor (URL) async -> Bool = { await UIApplication.shared.open($0) }
     private let slag = UIImpactFeedbackGenerator(style: .heavy)
     private let tikk = UIImpactFeedbackGenerator(style: .light)
 
@@ -61,11 +61,23 @@ final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationD
         present(boks, animated: true)
     }
 
-    // Spillet ligger på fasit://. Alt på https er lenker ut, og åpnes i nettleseren.
+    // Spillet ligger på fasit://. Lenker ut åpnes i nettleseren eller e-postappen.
     func webView(_ webView: WKWebView, decidePolicyFor handling: WKNavigationAction) async -> WKNavigationActionPolicy {
-        guard let url = handling.request.url, url.scheme == "https" else { return .allow }
-        if handling.targetFrame?.isMainFrame ?? true { aapneUte(url) }
+        guard let url = handling.request.url, ["https", "mailto"].contains(url.scheme) else { return .allow }
+        if handling.targetFrame?.isMainFrame ?? true {
+            Task { if !(await aapneUte(url)), url.scheme == "mailto" { manglerPost(url) } }
+        }
         return .cancel
+    }
+
+    // Uten e-postapp får spilleren adressen, og kan kopiere den.
+    private func manglerPost(_ url: URL) {
+        guard presentedViewController == nil else { return }
+        let adresse = String(url.absoluteString.dropFirst("mailto:".count))
+        let boks = UIAlertController(title: "Fant ingen e-postapp", message: "Skriv til \(adresse)", preferredStyle: .alert)
+        boks.addAction(UIAlertAction(title: "Kopier adressen", style: .default) { _ in UIPasteboard.general.string = adresse })
+        boks.addAction(UIAlertAction(title: "Lukk", style: .cancel))
+        present(boks, animated: true)
     }
 
     // Går websiden ned for minne, lastes den på nytt. Spillet som pågår, er lagret.

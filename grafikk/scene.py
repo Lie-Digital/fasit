@@ -96,3 +96,30 @@ if __name__=='__main__':
         if save:
             s.render.engine='CYCLES';s.view_settings.view_transform='Khronos PBR Neutral';bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=f'{HERE}/out/{v}.blend');print('OK blend',v,flush=True)
         if smp:render(f'{HERE}/out/{v}.png',smp,exp={'icon':-.55,'logo':.2}.get(v,-.1));print('OK',v,round(time.time()-t,1),flush=True)
+
+# ============ lyspærene fra «Skiltet», på retten
+def mm():
+    M=m11();M.update(on=mat('bulbon','#FFE9A8',.3,emit=9,ecol='#FFC062'),off=mat('buloff','#6E4A2A',.12,coat=1),pan=mat('panel','#FFF0CB',.5,emit=.95,ecol='#FFDFA0'),rd=mat('redgav','#C4122C',.22,coat=.9),rt=mat('redtxt','#A00A20',.8,spec=.1),rim=mat('rimdk','#2B0A0C',.28,coat=.8),en=mat('enamel','#42040E',.5,coat=.15),b=brass('brassw','#EBA440',.2),bd=mat('turnw','#F2B654',.32,1,kind='rings',scale=2.2));return M
+def sign(M,x,y,z,w,h,n,m,r=.085,d=.4,b=.28,lit=True,panel=True,hul=False):
+    F=y-d/2
+    if hul:[box(x+q*(w-b)/2,y,z,b,d,h,M['rim'],.06) or box(x,y,z+q*(h-b)/2,w,d,b,M['rim'],.06) for q in(-1,1)]
+    else:box(x,y,z,w,d,h,M['rim'],.12)
+    tube([(x+p[0],F-.01,z+p[1]) for p in rrect(w-.05,h-.05,.13)],.035,M['b'],closed=True)
+    if panel:box(x,F,z,w-b*2,.12,h-b*2,M['pan'],.04);tube([(x+p[0],F-.05,z+p[1]) for p in rrect(w-b*2+.03,h-b*2+.03,.08)],.03,M['b'],closed=True)
+    bulbs(rectpts(x,z,w-b,h-b,n,m,F-.02),r,M['on'] if lit else M['off'],M['b'])
+def plate(M,c,R,n,r,tilt=86):
+    x,y,z=c;disc(R,M['bd'],M['en'],M['b'],c,(tilt,0,0))
+    a=math.radians(90-tilt);q=R*.855
+    P=[(x+q*cos(t),y-.09+q*sin(t)*sin(a),z+q*sin(t)*cos(a)) for t in [2*pi*(i+.5)/n for i in range(n)]];bulbs(P,r,M['on'],M['b'])
+def foot(M,x0,x1,n,y,z,r): bulbs([(x0+(x1-x0)*i/(n-1),y,z) for i in range(n)],r,M['on'],M['b'])
+def bloom(p,k=1):   # mykt skjær rundt pærene, uten å røre det gjennomsiktige
+    from PIL import Image,ImageFilter
+    import numpy as np
+    i=Image.open(p);al=i.getchannel('A') if i.mode=='RGBA' else None
+    if al:t=Image.new('RGB',i.size);t.paste(i,(0,0),al);full=np.asarray(i.convert('RGB')).astype(float)/255;src=np.asarray(t).astype(float)/255
+    else:full=src=np.asarray(i.convert('RGB')).astype(float)/255
+    L=src.min(2)*.4+src[...,0]*.6;m=np.clip((L-.90)/.1,0,1)[...,None]*np.array([1,.72,.36]);g=Image.fromarray((m*src*255).astype('uint8'));out=full
+    for f,s in((.006,.45),(.02,.30)):b=np.asarray(g.filter(ImageFilter.GaussianBlur(i.width*f*k))).astype(float)/255*s;out=1-(1-out)*(1-b)
+    o=Image.fromarray((out.clip(0,1)*255).round().astype('uint8'))
+    if al:o.putalpha(al)
+    o.save(p)

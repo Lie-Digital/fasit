@@ -41,12 +41,15 @@ def ramme_scene(M,sw=1.15):   # kappen øverst og sideteppene, likt på alle TV-
     for s in(-1,1):cloth(-7.6 if s<0 else 5.9,-5.9 if s<0 else 7.6,.5,8,M['v2'],.9,8,.15,seed=9+s)
 
 # ---------- vekta: bjelken vippes, skålene henger rett ned ----------
+def rund(p,n=3):    # runder av knekkene i en dreid form, uten å skyte over
+    for _ in range(n):p=[p[0]]+[q for a,b in zip(p,p[1:]) for q in((a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25),(a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75))]+[p[-1]]
+    return p
 def vekta(M,gr):
-    m=M['b'];lathe([(0,0),(1.0,0),(1.06,.05),(1.06,.14),(.95,.2),(.72,.26),(.4,.42),(.2,.62),(.14,.8),(.18,1.0),(.11,1.15),(.1,2.6),(.16,2.8),(.11,3.0),(.1,4.3),(.2,4.45),(.2,4.7),(.1,4.82),(.2,4.95),(.23,5.08),(.17,5.24),(0,5.32)],m)
+    m=M['b'];lathe(rund([(0,0),(1.0,0),(1.06,.05),(1.06,.14),(.95,.2),(.72,.26),(.4,.42),(.2,.62),(.14,.8),(.18,1.0),(.11,1.15),(.1,2.6),(.16,2.8),(.11,3.0),(.1,4.3),(.2,4.45),(.2,4.7),(.1,4.82),(.2,4.95),(.23,5.08),(.17,5.24),(0,5.32)]),m)
     a=math.radians(gr);P=lambda x,z:(x*cos(a)+z*sin(a),0,4.58-x*sin(a)+z*cos(a)) ;tube([P(x,z) for x,z in((-2.05,-.12),(-1.6,.06),(-1,.13),(-.5,.05),(0,.02),(.5,.05),(1,.13),(1.6,.06),(2.05,-.12))],.08,m,smoothc=True);ball(0,-.06,4.58,.2,m)
     ut=[]
     for s in(-1,1):
-        x,_,z=P(s*2.05,-.12);ball(x,0,z,.11,m);zs=z-1.95;lathe([(0,-.34),(.35,-.31),(.65,-.19),(.86,0),(.9,.03),(.86,.05),(.6,-.11),(.3,-.22),(0,-.25)],m,(x,0,zs))
+        x,_,z=P(s*2.05,-.12);ball(x,0,z,.11,m);zs=z-1.95;lathe(rund([(0,-.34),(.35,-.31),(.65,-.19),(.86,0),(.9,.03),(.86,.05),(.6,-.11),(.3,-.22),(0,-.25)]),m,(x,0,zs))
         for b in(90,210,330):tube([(x,0,z),(x+.84*cos(math.radians(b+90)),.84*sin(math.radians(b+90)),zs+.02)],.016,m)
         ut.append((x,zs))
     return ut
@@ -58,17 +61,17 @@ def matt(M):
     for k in('w','wh'):
         b=M[k].node_tree.nodes['Principled BSDF'].inputs;b['Coat Weight'].default_value=0;b['Specular IOR Level'].default_value=.12
 def lag(v):
-    M=m11();s=bpy.context.scene;gj=True;world('#6a3a26',.6)
+    M=mm();s=bpy.context.scene;gj=True;world('#6a3a26',.6)
     if v=='vegg':          # spørsmålene: teppe, kappe og en lav disk der spillerne står
-        cloth(-8,8,.4,8,M['v'],3.2,34,.2);ramme_scene(M);bench11(M,-7.4,7.4,.84,.6,1.6,8);lys_tv();spot((0,-7,10),(0,0,4.2),52,1900,'#ffd9a0',.6,.9);cam(12.8,7.2,4.3,17);gj=False
+        cloth(-8,8,.4,8,M['v'],3.2,34,.2);ramme_scene(M);bench11(M,-7.4,7.4,.84,.6,1.6,8);foot(M,-6.3,6.3,31,-.27,.57,.055);lys_tv(.85);spot((0,-7,10),(0,0,4.2),52,1900,'#ffd9a0',.6,.9);cam(12.8,7.2,4.3,17);gj=False
     elif v=='sal':
-        cloth(-8,8,.6,8,M['v'],4,34,.2);gulv(M)
-        for q in(-1,1):cloth(-7.4 if q<0 else 3.9,-3.9 if q<0 else 7.4,.5,8,M['v2'],2,9,.17,tie=(2.9,.36,.44),side=q,seed=5+q);ring(.66,.09,M['b'],(q*6.7,1.9,2.9));col11(M,q*5.75,.8)
-        swags(-7.2,7.2,7.7,6,1.25,M['v2'],M['b'],1.4,folds=5);bench11(M,-4.7,4.7,1.75,.8,1.8,5);gavel(M['w'],M['b'],(5.0,-.6,2.05),(0,80,-25),.42)
-        lys_tv(1.05);spotter();spot((0,-7,10),(0,0,3.6),46,3600,'#ffd9a0',.6,.8);cam(12.8,7.2,4.3,17);gj=False
+        world('#5a2420',.38);cloth(-8,8,.6,8,M['v'],4,34,.2);gulv(M)
+        for q in(-1,1):cloth(-7.4 if q<0 else 3.9,-3.9 if q<0 else 7.4,.5,8,M['v2'],2,9,.17,tie=(2.9,.36,.44),side=q,seed=5+q);ring(.66,.09,M['b'],(q*6.7,1.9,2.9));col11(M,q*5.85,.8)
+        swags(-7.2,7.2,7.8,6,1.15,M['v2'],M['b'],1.4,folds=5);bench11(M,-4.9,4.9,1.72,.8,1.8,5);foot(M,-4.75,4.75,26,-.20,1.45,.06);gavel(M['rd'],M['b'],(4.78,-.75,2.0),(0,80,-62),.38)
+        std(0,4,2.3);area((0,-13,6),(0,0,4),6,620,'#fff0d8');spot((0,-7,10),(0,0,3.6),46,2400,'#ffd9a0',.6,.8);area((0,1.4,4.4),(0,4,6),7,420,'#ffb870',sy=1.5);cam(12.8,7.2,4.3,17);gj=False
     elif v=='pult':        # dommerbordet ovenfra
         box(0,.5,4,14,.4,9,M['wh'],0);slab(10.6,6.3,.18,[(0,0),(0,.08),(.04,.12),(.10,.12),(.13,.10)],M['b'],True,(0,.28,3.6));slab(10.3,6.0,.12,[(0,0),(0,.1),(.06,.14)],mat('laer','#6E0E20',.62,bump=.5,bscale=26,spec=.25),True,(0,.24,3.6))
-        g=grp((5.55,-.25,1.7),(0,0,0));gavel(M['w'],M['b'],(5.35,-.2,2.2),(0,58,0),.62)
+        g=grp((5.55,-.25,1.7),(0,0,0));gavel(M['rd'],M['b'],(5.35,-.2,2.2),(0,58,0),.62)
         disc(.72,M['bd'],M['em'],M['b'],(-5.75,.1,6.25),(90,0,0));lathe([(0,0),(.5,0),(.52,.05),(.52,.12),(.3,.2),(0,.2)],M['b'],(5.75,.3,6.3),(90,0,0))
         for i,c in enumerate(('#5A0B18','#1F5C4C')):box(-5.95+i*.12,.1-i*.22,1.0+i*.1,1.5,.2,2.1,mat('bok'+str(i),c,.5,coat=.2),.05,rot=(0,(-6,8)[i],0));box(-5.95+i*.12,-.02-i*.22,1.0+i*.1,1.2,.02,1.7,M['b'],.005,rot=(0,(-6,8)[i],0))
         area((-6,-8,9),(0,0,3.6),4,900,'#ffe2b8');area((5,-9,4),(0,0,3.6),6,320,'#c9dcff');spot((0,-9,6),(0,0,3.6),44,1500,'#ffd9a0',.8,.9);cam(12.8,7.2,3.6,17);gj=False
@@ -76,11 +79,11 @@ def lag(v):
         i=int(v[6:] or 0);cloth(-9,9,-1,9,M['v'],5,30,.24);cloth(-9,-4.6,-1,9,M['v2'],3.4,10,.2,seed=3);box(0,.5,.9,18,5,.5,M['wh'],.08);box(0,-1.9,.62,18,.3,.12,M['b'],.03)
         P=(-3.35,-.5,1.15);lathe([(0,0),(1.5,0),(1.56,.05),(1.56,.16),(1.45,.24),(1.3,.27),(1.2,.36),(0,.36)],M['w'],P);ring(1.44,.05,M['b'],(P[0],P[1],P[2]+.25));lathe([(0,.36),(1.0,.36),(1.0,.42),(.94,.46),(0,.46)],M['bd'],P)
         # klubba svinger om enden av skaftet, som ligger utenfor bildet til venstre
-        A=[17,29,38,41,24,9,0,6,2][i];k=1.0;g=grp((P[0]-3.35,P[1]-.1,P[2]+1.02),(0,-A,0));q=gavel(M['w'],M['b'],(3.35,0,0),(90,0,0),k);q.rotation_euler=(0,math.radians(90),0);q.parent=g
+        A=[17,29,38,41,24,9,0,6,2][i];k=1.0;g=grp((P[0]-3.35,P[1]-.1,P[2]+1.02),(0,-A,0));q=gavel(M['rd'],M['b'],(3.35,0,0),(90,0,0),k);q.rotation_euler=(0,math.radians(90),0);q.parent=g
         area((-6,-7,9),(-2,0,2),4,1500,'#ffe2b8');area((7,-7,5),(0,0,2),5,420,'#c9dcff');area((-1,3.5,8),(-2,0,2),2,700,'#ffd9a0');spot((-2,-6,10),(-3,0,1.6),34,3000,'#ffd9a0',.5,.9);cam(12.8,7.2,3.3,15,2.2,foc=.4);gj=False
     elif v=='avhor':       # avhørsrommet som kulisse
         mur(M,3,-8,8,.5,8);gulv(M,.5);ramme_scene(M,1.0)
-        slab(5.6,2.5,.1,[(a*1.4,b*1.4) for a,b in RAND],M['b'],False,(0,2.6,4.55));box(0,2.75,4.55,5.4,.1,2.3,mat('speil','#1A0B12',.08,.6),0)
+        box(0,2.75,4.55,5.4,.1,2.3,mat('speil','#1A0B12',.08,.6),0);sign(M,0,2.55,4.55,5.9,2.85,13,6,.085,.3,.3,panel=False,hul=True)
         box(0,-.2,2.0,5.2,1.7,.18,M['wh'],.05);box(0,-.2,1.86,5.0,1.6,.1,M['b'],.02)
         for x in(-2.2,2.2):box(x,-.2,1.2,.2,1.2,1.3,M['w'],.04)
         cb=mat('floyelstol','#A8152E',.8,sheen=1,col2='#F0586A',bump=.2,bscale=45)
@@ -122,16 +125,23 @@ def lag(v):
         matt(M);box(0,.3,1.2,6,.5,2.0,M['wh'],.03);box(0,.0,.2,6,.34,.12,M['b'],.05);box(0,.05,.36,6,.26,.1,M['wh'],.04);box(0,.02,.09,6,.2,.06,M['b'],.03);std(0,1,.8);area((0,-9,1),(0,0,.6),4,300,'#fff0d8');cam(3.93,1.6,.7,13)
     elif v=='disk':        # benken nederst på telefonen
         matt(M);bench11(M,-3.0,3.0,2.1,.4,1.5,3);std(0,1.4,1.1);area((0,-9,4),(0,0,1.4),4,420,'#fff0d8');cam(3.93,2.15,2.3,13)
-    elif v in('segl','seglt'):
+    elif v=='segl':       # skiva med pærer rundt
+        plate(M,(0,.1,1.5),1.42,24,.082);std(0,1.5,1.0);area((0,-12,2.5),(0,0,1.5),8,520,'#fff0d8');cam(2.96,2.96,1.5,20)
+    elif v=='seglt':
         e=M['em'].node_tree.nodes['Principled BSDF'].inputs;e['Coat Weight'].default_value=0;e['Specular IOR Level'].default_value=.1;e['Roughness'].default_value=.7
         disc(1.42,M['bd'],M['em'],M['b'],(0,.1,1.5),(84,0,0));std(0,1.5,1.3);area((0,-12,2.5),(0,0,1.5),8,650,'#fff0d8');cam(2.96,2.96,1.5,20)
-        if v=='segl':ringtext(M['b'],'FASIT  ✦  RETTEN HAR ALLTID RETT  ✦  INGEN ANKE ETTER MIDNATT  ✦  ',1.2,(0,.1,1.5),84,.135)
     elif v=='hammer':
-        gavel(M['w'],M['b'],(0,0,2.85),(6,0,0),.86);std(0,1.6,1.1);area((0,-12,2.6),(0,0,1.6),8,600,'#fff0d8');cam(2.0,3.5,1.75,20)
+        gavel(M['rd'],M['b'],(0,0,2.85),(6,0,0),.86);std(0,1.6,1.1);area((0,-12,2.6),(0,0,1.6),8,600,'#fff0d8');cam(2.0,3.5,1.75,20)
     elif v.startswith('vekt'):
+        world('#D2A884',.8)
         ut=vekta(M,VINK[int(v[4:])]);std(0,3,1.7);area((0,-12,4),(0,0,2.8),8,900,'#fff0d8');area((0,-7,-2),(0,0,2.5),5,260,'#ffd9a0');cam(7,5.6,2.8,24,z0=-.16)
         print('VEKT',v,[(round((x+3.5)/7,4),round((z+.02+.16)/5.6,4)) for x,z in ut],flush=True)
+    elif v=='logo':        # lysskiltet med navnet. Få og store pærer, så de synes når logoen er 40 punkter høy
+        sign(M,0,.3,1.6,7.0,3.0,11,4,.15,.45,.46);text('Fasit','Gloock',2.3,M['rt'],(0,-.02,.82),ext=.05,bev=.02,wmax=5.4);std(0,1.6,.5);area((0,-12,3),(0,0,1.6),14,600);cam(7.2,3.2,1.6,60)
     # ----- deler som strekkes med border-image -----
+    elif v in('lys','av'): # rammen med pærer, tent og slukket. pakk.py klipper ut hjørnene og én pære per side
+        q=M['rim'].node_tree.nodes['Principled BSDF'].inputs;q['Coat Weight'].default_value=0;q['Specular IOR Level'].default_value=.12;q['Roughness'].default_value=.8;W=PB+7*PP;sign(M,0,0,2,W,W,7,7,.098,.4,PB,lit=v=='lys',panel=False);tube([(p[0],-.2,2+p[1]) for p in rrect(W-PB*2+.03,W-PB*2+.03,.06)],.03,M['b'],closed=True)
+        world('#7a4a30',.9);area((0,-14,5),(0,0,2),14,900,'#fff0d8');area((0,-3,9),(0,0,2),9,260,'#ffe2b8');c=cam(W+.1,W+.1,2,30,z0=2-W/2-.05);c.data.type='ORTHO';c.data.ortho_scale=W+.1;c.data.shift_y=0
     elif v=='ramme': list_(3,3,.1,M['b'],1.9,(0,0,1.6));plate_lys(3.2);cam(3.2,3.2,1.6,20)
     elif v=='skilt':
         slab(5,2.4,.12,[(a*1.5,b*1.5) for a,b in RAND],M['b'],False,(0,0,1.3));slab(4.8,2.2,.05,[(0,0),(.0,.03),(.05,.05)],enamel('skilt','#780C1E'),True,(0,.02,1.3));plate_lys(2.6);cam(5.2,2.6,1.3,20)
@@ -144,10 +154,14 @@ def lag(v):
     else: raise SystemExit('ukjent: '+v)
     s.render.film_transparent=gj
     if gj:s.render.image_settings.color_mode='RGBA'
-TV=['sal','vegg','pult','avhor','celle','bevis','oppstilling'];KL=['klubbe%d'%i for i in range(9)];VE=['vekt%d'%i for i in range(7)];TLF=['panel','teppe','kappe','gesims','disk','segl','seglt','hammer'];DEL=['ramme','skilt','knapp','tre']+[a for a,_ in C4]
+PB,PP=.30,.4267   # bredden på lysrammen og avstanden mellom pærene
+TV=['sal','vegg','pult','avhor','celle','bevis','oppstilling'];KL=['klubbe%d'%i for i in range(9)];VE=['vekt%d'%i for i in range(7)];TLF=['panel','teppe','kappe','gesims','disk','segl','seglt','hammer','logo'];DEL=['lys','av','ramme','skilt','knapp','tre']+[a for a,_ in C4]
+GLO=dict(sal=1,vegg=1,segl=1.6,logo=1.6,lys=1)
 if __name__=='__main__':
     import time
     if len(sys.argv)<4:print(__doc__,*TV,*KL,*VE,*TLF,*DEL);sys.exit()
     res=float(sys.argv[1]);smp=int(sys.argv[2]);os.makedirs(HERE+'/ut',exist_ok=True)
     for v in sys.argv[3:]:
-        t=time.time();s=reset();s.render.threads_mode='FIXED';s.render.threads=int(os.environ.get('TRAADER','4'));lag(v);s.render.resolution_x=round(s.render.resolution_x*res);s.render.resolution_y=round(s.render.resolution_y*res);render(f'{HERE}/ut/{v}.png',smp,exp=-.1);print('OK',v,round(time.time()-t,1),flush=True)
+        t=time.time();s=reset();s.render.threads_mode='FIXED';s.render.threads=int(os.environ.get('TRAADER','4'));lag(v);s.render.resolution_x=round(s.render.resolution_x*res);s.render.resolution_y=round(s.render.resolution_y*res);render(f'{HERE}/ut/{v}.png',smp,exp=-.1)
+        if v in GLO:bloom(f'{HERE}/ut/{v}.png',GLO[v])
+        print('OK',v,round(time.time()-t,1),flush=True)

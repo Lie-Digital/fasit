@@ -10,7 +10,10 @@ mkdir -p "$ut"
 cp "$rot"/*.js "$rot"/*.css "$rot"/*.webp "$ut/"
 cp -R "$rot/bilder" "$ut/bilder"
 cp "$ios"/web/* "$ut/"
-# Skriftene hentes fra appen, ikke fra nettet, og broen lastes først.
-sed -e 's|<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>|<link rel="stylesheet" href="skrift.css"><script src="skall.js"></script>|' "$rot/index.html" > "$ut/index.html"
-grep -q 'skall.js' "$ut/index.html" || { echo "error: fant ikke skriftlenken i index.html, så broen ble ikke lagt inn"; exit 1; }
-if grep -q 'https\{0,1\}://' "$ut/index.html"; then echo "warning: index.html henter noe fra nettet, og det virker ikke uten dekning"; fi
+cp -R "$rot/en" "$ut/en"
+# Skriftene hentes fra appen, ikke fra nettet, og broen lastes først. en.html er den engelske utgaven.
+for side in index.html en.html; do
+  sed -e 's|<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>|<link rel="stylesheet" href="skrift.css"><script src="skall.js"></script>|' "$rot/$side" > "$ut/$side"
+  grep -q 'skall.js' "$ut/$side" || { echo "error: fant ikke skriftlenken i $side, så broen ble ikke lagt inn"; exit 1; }
+  if grep -q 'https\{0,1\}://' "$ut/$side"; then echo "warning: $side henter noe fra nettet, og det virker ikke uten dekning"; fi
+done

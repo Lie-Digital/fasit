@@ -131,7 +131,9 @@ def lag(v):
         e=M['em'].node_tree.nodes['Principled BSDF'].inputs;e['Coat Weight'].default_value=0;e['Specular IOR Level'].default_value=.1;e['Roughness'].default_value=.7
         disc(1.42,M['bd'],M['em'],M['b'],(0,.1,1.5),(84,0,0));std(0,1.5,1.3);area((0,-12,2.5),(0,0,1.5),8,650,'#fff0d8');cam(2.96,2.96,1.5,20)
     elif v=='hammer':
-        gavel(M['rd'],M['b'],(0,0,2.85),(6,0,0),.86);std(0,1.6,1.1);area((0,-12,2.6),(0,0,1.6),8,600,'#fff0d8');cam(2.0,3.5,1.75,20)
+# rolig glans: én lang lysstripe øverst, ikke ruter fra firkantede lamper
+        gavel(M['rd'],M['b'],(0,0,3.02),(6,0,0),.86,myk=lambda p:rund(p,2));world('#D9B8B0',.4)
+        area((0,-8,9),(0,0,2.6),14,2200,'#fff0d8',sy=1.6);area((-9,-7,2),(0,0,1.6),7,420,'#ffd9b0',sy=9);area((0,-14,-3),(0,0,1.6),16,260,'#ffd9b0');cam(2.0,3.5,1.75,20)
     elif v.startswith('vekt'):
         world('#D2A884',.8)
         ut=vekta(M,VINK[int(v[4:])]);std(0,3,1.7);area((0,-12,4),(0,0,2.8),8,900,'#fff0d8');area((0,-7,-2),(0,0,2.5),5,260,'#ffd9a0');cam(7,5.6,2.8,24,z0=-.16)

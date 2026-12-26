@@ -230,9 +230,9 @@ main:not(.tvs) .topp{margin-top:max(4px,env(safe-area-inset-top,0px));min-height
 .v-fire .medlem .portrett{width:calc(var(--vh)*var(--f,12.5)*.96)}
 .tvbr .skilt{justify-self:start;max-width:100%;padding-inline:calc(var(--vw)*3)}.tvbr .skilt h1{font-size:clamp(calc(var(--vh)*5.2),calc(var(--vw)*92/var(--n)),calc(var(--vh)*10))}.tvs .skilt .sagt h1{color:var(--blekk);text-shadow:none}
 .lagetav{margin-top:auto;padding:16px 0 4px;display:flex;flex-direction:column;align-items:center;gap:15px;font-size:14px;line-height:1.2;color:var(--dempet)}.lagetav a{position:relative;display:block}.lagetav a::after{content:'';position:absolute;inset:-11px -12px}.lagetav img{display:block;width:96px;height:auto}
-.inng{display:grid;gap:8px}.inng h2{font-size:14px;font-weight:600;color:var(--dempet);padding:0 4px}
+.midt:has(>.inng){gap:13px}.inng{display:grid;gap:6px}.inng h2{font-size:14px;font-weight:600;color:var(--dempet);padding:0 4px}
 .inng>div{background:var(--ark2);border:1.5px solid var(--kant);border-radius:12px;padding:0 16px;box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(90,50,10,.18)}
-.innr{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;padding:10px 0;text-align:left;color:var(--blekk);text-decoration:none}.innr+.innr{border-top:1px solid var(--linje)}
+.innr{display:flex;align-items:center;gap:14px;width:100%;min-height:50px;padding:10px 0;text-align:left;color:var(--blekk);text-decoration:none}.innr+.innr{border-top:1px solid var(--linje)}
 .innr .f{flex:1}.innr b{display:block;font-size:17px;font-weight:600;line-height:1.25}.innr small{display:block;margin-top:3px;font-size:14px;line-height:1.35;color:var(--dempet)}
 .innr>svg{flex:none;width:20px;height:20px;color:var(--dempet)}.innh{flex:none;font-size:16px;font-weight:600;color:var(--karmin)}.innr:disabled{opacity:1}.innr:disabled .innh{color:var(--dempet);opacity:.6}
 .bryter{flex:none;position:relative;width:52px;height:31px;border-radius:16px;background:#CDB78F;box-shadow:inset 0 1px 3px rgba(70,35,5,.5);transition:background .16s}.bryter::after{content:'';position:absolute;left:3px;top:3px;width:25px;height:25px;border-radius:50%;background:linear-gradient(#FFF9EC,#EBD6AC);box-shadow:0 2px 4px rgba(50,20,0,.45);transition:transform .16s}.innr[aria-checked=true] .bryter{background:var(--karmin)}.innr[aria-checked=true] .bryter::after{transform:translateX(21px)}

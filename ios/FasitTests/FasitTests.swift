@@ -85,6 +85,9 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(ute.map(\.host), ["liedigital.com"])
         let fortsatt = try await js(web, "return location.protocol")
         XCTAssertEqual(fortsatt, "fasit:")
+        _ = try await js(web, "document.querySelector('.personvern').click(); return 1")
+        for _ in 0..<50 where ute.count < 2 { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.last?.absoluteString, "https://liedigital.com/fasit/personvern")
         // Kontaktlenken, på en telefon uten e-postapp
         _ = try await js(web, "document.querySelector('.kontakt').click(); return 1")
         for _ in 0..<50 where mobil.presentedViewController == nil { try await Task.sleep(nanoseconds: 100_000_000) }

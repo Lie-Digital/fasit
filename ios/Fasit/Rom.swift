@@ -98,7 +98,7 @@ struct Las {
     mutating func lukk(_ d: Data) throws -> Data {
         let b = try ChaChaPoly.seal(d, using: ut, nonce: Self.nonce(sendt))
         sendt += 1
-        return b.ciphertext + b.tag
+        return Data(b.combined.dropFirst(12)) // uten nummeret, som begge sider teller selv
     }
 
     mutating func aapne(_ d: Data) throws -> Data {

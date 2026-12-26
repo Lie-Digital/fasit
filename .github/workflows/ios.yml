@@ -20,7 +20,7 @@ jobs:
           set -o pipefail
           mkdir -p "$RUNNER_TEMP/bilder"
           id=$(xcrun simctl list devices available -j | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone 1"))] | last | .udid')
-          TEST_RUNNER_FASIT_BILDER="$RUNNER_TEMP/bilder" xcodebuild test -project ios/Fasit.xcodeproj -scheme Fasit -destination "id=$id" CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/Fasit.xcresult" 2>&1 | tee "$RUNNER_TEMP/logg.txt" | grep -E "error:|warning: |Test Case|Forsiden var|\*\* |Executed" || { grep -E "error|Fatal|crash" "$RUNNER_TEMP/logg.txt" | head -20 | sed 's/^/::error::/'; exit 1; }
+          TEST_RUNNER_FASIT_BILDER="$RUNNER_TEMP/bilder" xcodebuild test -project ios/Fasit.xcodeproj -scheme Fasit -destination "id=$id" CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/Fasit.xcresult" 2>&1 | tee "$RUNNER_TEMP/logg.txt" | grep -E "error:|warning: |Test Case|Forsiden var|\*\* |Executed" || { grep -aE "Fatal error|crashed|EXC_" "$RUNNER_TEMP/logg.txt" | head -5 | sed 's/^/::error::/'; grep -E "error|Fatal|crash" "$RUNNER_TEMP/logg.txt" | head -20 | sed 's/^/::error::/'; exit 1; }
       - name: Små skjermbilder i loggen
         if: always()
         run: |

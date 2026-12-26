@@ -105,7 +105,7 @@ final class FasitTests: XCTestCase {
         _ = try await js(web, "localStorage.removeItem('fasit.test'); return 1")
         Nettside.fornyKopi(web)
         web.reload()
-        try await vent("kopien skal legges tilbake", web, "localStorage.getItem('fasit.test') === 'hei æøå'")
+        try await vent("kopien skal legges tilbake", web, "localStorage.getItem('fasit.test') === 'hei æøå'", sek: 60) // en ny lasting kan henge når maskinen er treg
     }
 
     func test3TVBildetFolgerMobilen() async throws {

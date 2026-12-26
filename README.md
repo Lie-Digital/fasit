@@ -29,7 +29,9 @@ Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.
 |---|---|
 | `index.html` | Laster filene. Rekkefølgen er viktig: alle spørsmålsfiler må ligge før `bank.js` |
 | `app.js` | Alt av skjermer, regler, rom og TV |
-| `stil.css` | Utseende |
+| `stil.css` | Plassering og grunnstil |
+| `rett.css` | Utseendet «Retten, bygd på nytt»: farger, treverk, messing, skilt. Lastes etter `stil.css` og vinner over den |
+| `grafikk/` | Kilden til 3D-bildene, se egen README. Trengs ikke for å kjøre spillet |
 | `innhold, tabeller, land, sosialt, mer, fakta, moro, flere, enda1, enda2 .js` | Spørsmål og kort |
 | `ulik.js` | Tar ut spørsmål som gjentar et eldre. Lastes rett etter `bank.js` |
 | `bank.js` | Bygger hele spørsmålsbanken `QUIZ` |
@@ -37,7 +39,7 @@ Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.
 | `sakene.js` | Hvilket lovbrudd og hvilken scene hver spesialrunde har |
 | `bilder.js`, `bildemotor.js` | Bildespørsmål, kreditering og avsløring litt etter litt |
 | `show.js` | Lyd og scener for TV-showet |
-| `bilder/` | Scener og klubbe (3D), `bilder/q/` er 117 bilder til bildespørsmål |
+| `bilder/` | Scener og klubbe (3D), `bilder/flate/` er knapper og rammer som strekkes, `bilder/q/` er 117 bilder til bildespørsmål |
 
 ### Spørsmålsformater
 - `QUIZ`: `[tema, nivå 1–4, spørsmål, fasit, forklaring, [3 gale svar], flaggkode]`
@@ -82,6 +84,10 @@ TV-bildet er en egen visning av nettsiden. Bruk PC med HDMI, skjermdeling fra PC
 
 ## Siste endringer
 - Tatt ut: Frys, Kjeden, Kryssforhøret, Aktor og forsvarer og Tablået (`UTGATT` rydder dem ut av gamle quizer)
+- **Spesialrunder ligger ikke i egne quizer.** Quizen lagrer bare hvor ofte de kommer i `m.sr`: 0, `litt` (1 per 5 spørsmål), `passe` (1 per 3) eller `mye` (1 per 2). `settSaker` legger dem inn når spillet starter. Gamle quizer med runder i ryddes av `minKv`. Ferdige quizer bruker samme valg gjennom `V.takt` og `planFor`
+- **Skjulte poeng**: `S.hemP` og `hemP()`. TV og mobiler får aldri de ekte tallene før dommen (`sd` er 0). Ingen finale, ingen avis, og en tilfeldig spiller velger spesialrunden
+- **Hvem avgjør**: `AVGJOR` og `avgjor(id)`. Appen når det finnes en fasit, dommeren når dere svarer høyt, personen når det handler om én, flertallet når det handler om alle. Den som styrer, heter alltid dommeren, aldri verten eller quizmasteren
+- **Tiltalen** er skriftlig: alle unntatt den tiltalte skriver (`tiSkriv`), svarene stokkes og vises uten navn (`tiVis`), den tiltalte velger (`tiVelg`), og først da kommer navnene. På én mobil trykker man på profilen sin og skriver
 - **Svar høyt** går likt i Stjel, Fellesnevneren, Bildebeviset og Først til klubba: `hoytV`, `hoA`, `hoRett`, `hoIngen`, `godt`. Hvem svarte, hva sa de, rett eller feil, og så kan andre prøve
 - **Hemmelig stemming** i appen: `stemV`, `stKo`, `stTell` (Hvem av oss? og Sabotøren). Ingen peking lenger
 - **Hintstigen**: alle skriver, fire forsøk (`HFORS`), andre ord som godtas ligger i `HINTVAR` i `hint.js`

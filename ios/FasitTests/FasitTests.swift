@@ -25,6 +25,16 @@ final class FasitTests: XCTestCase {
         XCTFail("Ventet for lenge på: \(hva). Skjermen viser: \((try? await js(web, "return document.body.innerText.slice(0, 300)")) ?? "ingenting")")
     }
 
+    /// Første lasting kan ta lang tid på en kald maskin. Kommer forsiden aldri, stopper testen her, så feilen ikke ser ut som noe annet.
+    private func forsiden(_ web: WKWebView) async throws {
+        let start = Date()
+        while Date().timeIntervalSince(start) < 90 {
+            if (try? await js(web, "return !!document.querySelector('[data-a]')")) == "true" { print("Forsiden var klar etter \(Int(Date().timeIntervalSince(start))) s"); return }
+            try await Task.sleep(nanoseconds: 200_000_000)
+        }
+        throw NSError(domain: "Forsiden kom ikke på 90 sekunder", code: 1)
+    }
+
     private func bilde(_ web: WKWebView, _ navn: String) async throws {
         let b = try await web.takeSnapshot(configuration: nil)
         let v = XCTAttachment(image: b); v.name = navn; v.lifetime = .keepAlways; add(v)
@@ -33,7 +43,7 @@ final class FasitTests: XCTestCase {
 
     func test1ForsidenOgFilene() async throws {
         let web = mobil.web!
-        try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
+        try await forsiden(web)
         let skrift = try await js(web, "await document.fonts.load('20px Gloock'); await document.fonts.ready; return document.fonts.check('20px Gloock') && [...document.fonts].some(f => f.family.includes('Gloock') && f.status === 'loaded')")
         XCTAssertEqual(skrift, "true", "skriftene skal ligge i appen")
         // Bilder må kunne leses tilbake fra et lerret, ellers virker ikke bilderundene
@@ -45,7 +55,7 @@ final class FasitTests: XCTestCase {
     /// Alle bildene skal kunne vises på iOS, og ikke bare bli en ensfarget flate.
     func test1bAlleBilder() async throws {
         let web = mobil.web!
-        try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
+        try await forsiden(web)
         let rot = Bundle.main.resourceURL!.appendingPathComponent("Web")
         let filer = FileManager.default.enumerator(atPath: rot.path)!.compactMap { $0 as? String }.filter { $0.hasSuffix(".webp") }
         XCTAssertGreaterThan(filer.count, 150)
@@ -55,6 +65,35 @@ final class FasitTests: XCTestCase {
         const d = x.getImageData(0, 0, 16, 16).data; if (new Set(Array.from({ length: 256 }, (_, n) => d.slice(n * 4, n * 4 + 4).join())).size < 5) ut.push(f + ' er tom'); } catch (e) { ut.push(f + ' ' + e.name); } } return ut.join(', ');
         """)
         XCTAssertEqual(feil, "")
+    }
+
+    /// Merket nederst i Innstillinger: logoen ligger i appen, versjonen er appens, og lenken åpnes utenfor appen.
+    func test1cLagetAv() async throws {
+        let web = mobil.web!
+        var ute: [URL] = []
+        mobil.aapneUte = { ute.append($0); return $0.scheme != "mailto" }
+        defer { mobil.aapneUte = { await UIApplication.shared.open($0) } }
+        try await forsiden(web)
+        _ = try await js(web, "const b = document.createElement('button'); b.dataset.a = 'ga'; b.dataset.v = 'innst'; document.getElementById('app').append(b); b.click(); return 1")
+        try await vent("logoen", web, "document.querySelector('.lagetav img')?.naturalWidth > 0")
+        let versjon = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as! String
+        let tekst = try await js(web, "document.querySelector('.lagetav').scrollIntoView(); return document.querySelector('.lagetav').innerText")
+        XCTAssertTrue(tekst.contains("Version " + versjon), tekst)
+        try await bilde(web, "1c-innstillinger")
+        _ = try await js(web, "document.querySelector('.lagetav a').click(); return 1")
+        for _ in 0..<50 where ute.isEmpty { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.map(\.host), ["liedigital.com"])
+        let fortsatt = try await js(web, "return location.protocol")
+        XCTAssertEqual(fortsatt, "fasit:")
+        _ = try await js(web, "document.querySelector('.personvern').click(); return 1")
+        for _ in 0..<50 where ute.count < 2 { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.last?.absoluteString, "https://liedigital.com/fasit/personvern")
+        // Kontaktlenken, på en telefon uten e-postapp
+        _ = try await js(web, "document.querySelector('.kontakt').click(); return 1")
+        for _ in 0..<50 where mobil.presentedViewController == nil { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.last?.absoluteString, "mailto:fasit@liedigital.com")
+        XCTAssertEqual((mobil.presentedViewController as? UIAlertController)?.message, "Skriv til fasit@liedigital.com")
+        mobil.dismiss(animated: false)
     }
 
     func test2LagringenKopieres() async throws {
@@ -70,7 +109,7 @@ final class FasitTests: XCTestCase {
 
     func test3TVBildetFolgerMobilen() async throws {
         let web = mobil.web!
-        try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
+        try await forsiden(web)
         let tv = TVSkjerm()
         let vindu = UIWindow(windowScene: mobil.view.window!.windowScene!)
         vindu.rootViewController = tv

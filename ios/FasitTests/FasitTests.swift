@@ -57,6 +57,25 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(feil, "")
     }
 
+    /// Merket nederst i Innstillinger: logoen ligger i appen, versjonen er appens, og lenken åpnes utenfor appen.
+    func test1cLagetAv() async throws {
+        let web = mobil.web!
+        var ute: [URL] = []
+        mobil.aapneUte = { ute.append($0) }
+        try await vent("forsiden", web, "!!document.querySelector('[data-a]')")
+        _ = try await js(web, "const b = document.createElement('button'); b.dataset.a = 'ga'; b.dataset.v = 'innst'; document.getElementById('app').append(b); b.click(); return 1")
+        try await vent("logoen", web, "document.querySelector('.lagetav img')?.naturalWidth > 0")
+        let versjon = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as! String
+        let tekst = try await js(web, "document.querySelector('.lagetav').scrollIntoView(); return document.querySelector('.lagetav').innerText")
+        XCTAssertTrue(tekst.contains("Version " + versjon), tekst)
+        try await bilde(web, "1c-innstillinger")
+        _ = try await js(web, "document.querySelector('.lagetav a').click(); return 1")
+        for _ in 0..<50 where ute.isEmpty { try await Task.sleep(nanoseconds: 100_000_000) }
+        XCTAssertEqual(ute.map(\.host), ["liedigital.com"])
+        let fortsatt = try await js(web, "return location.protocol")
+        XCTAssertEqual(fortsatt, "fasit:")
+    }
+
     func test2LagringenKopieres() async throws {
         let web = mobil.web!
         _ = try await js(web, "localStorage.setItem('fasit.test', 'hei æøå'); return 1")

@@ -4,6 +4,8 @@ import WebKit
 /// Nettsiden på mobilen, med det spillet trenger av telefonen.
 final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationDelegate {
     private(set) var web: WKWebView!
+    /// Åpner lenker ut av appen. Testene bytter den ut.
+    var aapneUte: (URL) -> Void = { UIApplication.shared.open($0) }
     private let slag = UIImpactFeedbackGenerator(style: .heavy)
     private let tikk = UIImpactFeedbackGenerator(style: .light)
 
@@ -57,6 +59,13 @@ final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationD
         boks.addAction(UIAlertAction(title: "Åpne Innstillinger", style: .default) { _ in UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) })
         boks.addAction(UIAlertAction(title: "Ikke nå", style: .cancel))
         present(boks, animated: true)
+    }
+
+    // Spillet ligger på fasit://. Alt på https er lenker ut, og åpnes i nettleseren.
+    func webView(_ webView: WKWebView, decidePolicyFor handling: WKNavigationAction) async -> WKNavigationActionPolicy {
+        guard let url = handling.request.url, url.scheme == "https" else { return .allow }
+        if handling.targetFrame?.isMainFrame ?? true { aapneUte(url) }
+        return .cancel
     }
 
     // Går websiden ned for minne, lastes den på nytt. Spillet som pågår, er lagret.

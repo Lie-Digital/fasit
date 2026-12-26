@@ -229,3 +229,4 @@ main:not(.tvs) .topp{margin-top:max(4px,env(safe-area-inset-top,0px));min-height
 .storskjerm .fat b{font-size:calc(var(--vh)*9)}.fat b,.fat span{color:#FFF3DF;text-shadow:0 2px 3px rgba(40,0,6,.9),0 0 12px rgba(40,0,6,.7)}
 .v-fire .medlem .portrett{width:calc(var(--vh)*var(--f,12.5)*.96)}
 .tvbr .skilt{justify-self:start;max-width:100%;padding-inline:calc(var(--vw)*3)}.tvbr .skilt h1{font-size:clamp(calc(var(--vh)*5.2),calc(var(--vw)*92/var(--n)),calc(var(--vh)*10))}.tvs .skilt .sagt h1{color:var(--blekk);text-shadow:none}
+.lagetav{margin-top:auto;padding:28px 0 6px;display:flex;flex-direction:column;align-items:center;gap:15px;font-size:14px;line-height:1.2;color:var(--dempet)}.lagetav a{position:relative;display:block}.lagetav a::after{content:'';position:absolute;inset:-11px -12px}.lagetav img{display:block;width:96px;height:auto}

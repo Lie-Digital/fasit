@@ -40,6 +40,9 @@ enum Nettside {
     static func fornyKopi(_ web: WKWebView) {
         let c = web.configuration.userContentController
         c.removeAllUserScripts()
+        if let v = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String {
+            c.addUserScript(WKUserScript(source: "window.FASIT_VERSJON = '\(v)';", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        }
         guard let data = try? JSONSerialization.data(withJSONObject: Lager.alt()), let json = String(data: data, encoding: .utf8) else { return }
         c.addUserScript(WKUserScript(source: "window.FASIT_KOPI = \(json);", injectionTime: .atDocumentStart, forMainFrameOnly: true))
     }
@@ -55,7 +58,7 @@ private final class Svak: NSObject, WKScriptMessageHandler {
 /// Leverer filene i mappa Web.
 final class Filer: NSObject, WKURLSchemeHandler {
     private static let typer = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8",
-                                "webp": "image/webp", "woff2": "font/woff2"]
+                                "webp": "image/webp", "svg": "image/svg+xml", "woff2": "font/woff2"]
     private let mappe = Bundle.main.resourceURL!.appendingPathComponent("Web").standardizedFileURL
 
     func webView(_ webView: WKWebView, start oppgave: WKURLSchemeTask) {

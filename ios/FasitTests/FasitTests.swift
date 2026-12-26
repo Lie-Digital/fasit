@@ -1,3 +1,4 @@
+import CryptoKit
 import Network
 import WebKit
 import XCTest
@@ -104,7 +105,7 @@ final class FasitTests: XCTestCase {
         _ = try await js(web, "localStorage.removeItem('fasit.test'); return 1")
         Nettside.fornyKopi(web)
         web.reload()
-        try await vent("kopien skal legges tilbake", web, "localStorage.getItem('fasit.test') === 'hei æøå'")
+        try await vent("kopien skal legges tilbake", web, "localStorage.getItem('fasit.test') === 'hei æøå'", sek: 60) // en ny lasting kan henge når maskinen er treg
     }
 
     func test3TVBildetFolgerMobilen() async throws {
@@ -123,19 +124,86 @@ final class FasitTests: XCTestCase {
         try await bilde(web, "2-mobil-med-kode")
         try await bilde(tv.web, "3-tv")
 
-        // En ekte spiller over nettet, slik en annen iPhone gjør det
-        let spiller = Nett(kanal: "fasit-" + kode, vert: false)
-        var fikk = false
-        spiller.motta = { if $0.contains("\"r\":\"vert\"") { fikk = true } }
-        spiller.start()
-        for i in 0..<60 where !fikk {
-            spiller.send("{\"fra\":\"test\",\"hei\":true,\"p\":{\"r\":\"sp\",\"navn\":\"Testine\"}}")
-            try await Task.sleep(nanoseconds: 250_000_000)
-            if i == 59 { XCTFail("spilleren fikk aldri svar fra verten") }
+        // To ekte spillere og en TV over nettet, slik andre iPhoner og en iPad gjør det
+        var fikk: [String: [String]] = [:]
+        func deltaker(_ navn: String) -> Nett {
+            let n = Nett(kanal: "fasit-" + kode, vert: false)
+            n.motta = { fikk[navn, default: []].append($0) }
+            n.start()
+            return n
         }
-        try await vent("mobilen ser spilleren", web, "document.body.innerText.includes('Testine')")
-        spiller.stopp()
+        let spiller = deltaker("spiller"), nabo = deltaker("nabo"), skjerm = deltaker("skjerm")
+        defer { [spiller, nabo, skjerm].forEach { $0.stopp() } }
+        for i in 0..<60 {
+            skjerm.send(#"{"fra":"tv2","p":{"r":"tv"}}"#)
+            nabo.send(#"{"fra":"nabo","hei":true,"p":{"r":"sp","navn":"Nabo"}}"#)
+            spiller.send(#"{"fra":"test","hei":true,"p":{"r":"sp","navn":"Testine","sv":{"id":"x","v":"hemmelig-svar","n":"Testine"},"rop":{"id":1,"k":"haha"}}}"#)
+            try await Task.sleep(nanoseconds: 250_000_000)
+            if ["spiller", "nabo", "skjerm"].allSatisfy({ (fikk[$0] ?? []).contains { $0.contains("\"r\":\"vert\"") } }), fikk["skjerm"]!.contains(where: { $0.contains("haha") }) { break }
+            if i == 59 { XCTFail("ikke alle fikk det de skulle fra verten: \(fikk.mapValues(\.count))") }
+        }
+        try await vent("mobilen ser spillerne", web, "document.body.innerText.includes('Testine') && document.body.innerText.includes('Nabo')")
+        let svar = "{\"fra\":\"test\",\"bilde\":{\"n\":\"x:testine\",\"d\":\"hemmelig-bilde\"}}"
+        spiller.send(svar)
+        spiller.send(#"{"fra":"falsk","p":{"r":"vert","t":{"o":"hemmelig-vert"}}}"#)
+        try await Task.sleep(nanoseconds: 1_500_000_000)
+        // Det en spiller svarer, skal ikke nå noen andre enn verten. TV-en får bare tilropet.
+        for (navn, alt) in fikk { XCTAssertFalse(alt.contains { $0.contains("hemmelig-") }, "\(navn) fikk noe den ikke skulle ha") }
+        XCTAssertFalse(fikk["nabo"]!.contains { $0.contains("haha") })
+
+        try await ukryptert(kode)
         vindu.isHidden = true
         tv.steng()
     }
+
+    /// En telefon som ikke låser meldingene, skal bare se vertens nøkkel og så bli koblet fra.
+    private func ukryptert(_ kode: String) async throws {
+        let p = NWParameters.tcp
+        p.includePeerToPeer = true
+        p.defaultProtocolStack.applicationProtocols.insert(NWProtocolWebSocket.Options(), at: 0)
+        let k = NWConnection(to: .service(name: "fasit-" + kode, type: Nett.type, domain: "local.", interface: nil), using: p)
+        let o = Ore(k)
+        k.start(queue: .main); o.les()
+        for _ in 0..<40 where o.fikk.isEmpty { try await Task.sleep(nanoseconds: 250_000_000) }
+        XCTAssertEqual(o.fikk.map(\.count), [Las.lengde], "det første verten sender, er bare nøkkelen")
+        let c = NWConnection.ContentContext(identifier: "m", metadata: [NWProtocolWebSocket.Metadata(opcode: .text)])
+        k.send(content: Data(#"{"fra":"gammel","hei":true,"p":{"r":"sp","navn":"Gammel"}}"#.utf8), contentContext: c, isComplete: true, completion: .idempotent)
+        for _ in 0..<20 where !o.slutt { try await Task.sleep(nanoseconds: 250_000_000) }
+        XCTAssertTrue(o.slutt, "verten skal koble fra")
+        XCTAssertEqual(o.fikk.count, 1)
+        k.cancel()
+    }
+
+    func test4Lasen() throws {
+        let a = Curve25519.KeyAgreement.PrivateKey(), b = Curve25519.KeyAgreement.PrivateKey()
+        var vert = try XCTUnwrap(Las(min: a, hilsen: Las.hilsen(b), vert: true, kanal: "fasit-ABCD"))
+        var sp = try XCTUnwrap(Las(min: b, hilsen: Las.hilsen(a), vert: false, kanal: "fasit-ABCD"))
+        let hei = Data("Skyldig æøå".utf8), en = try vert.lukk(hei), to = try vert.lukk(hei)
+        XCTAssertNil(en.range(of: Data("Skyldig".utf8)))
+        XCTAssertNotEqual(en, to, "like meldinger skal ikke se like ut")
+        XCTAssertThrowsError(try sp.aapne(to), "feil rekkefølge")
+        XCTAssertEqual(try sp.aapne(en), hei)
+        XCTAssertThrowsError(try sp.aapne(en), "avspilling på nytt")
+        var endret = to; endret[0] ^= 1
+        XCTAssertThrowsError(try sp.aapne(endret))
+        XCTAssertEqual(try sp.aapne(to), hei)
+        XCTAssertThrowsError(try vert.aapne(vert.lukk(hei)), "egen melding sendt tilbake")
+        XCTAssertEqual(try vert.aapne(sp.lukk(hei)), hei)
+        var tyv = try XCTUnwrap(Las(min: Curve25519.KeyAgreement.PrivateKey(), hilsen: Las.hilsen(a), vert: false, kanal: "fasit-ABCD"))
+        XCTAssertThrowsError(try tyv.aapne(Las(min: a, hilsen: Las.hilsen(b), vert: true, kanal: "fasit-ABCD")!.lukketForst(hei)))
+        XCTAssertNil(Las(min: a, hilsen: Data("{\"fra\":\"gammel\"}".utf8), vert: true, kanal: "fasit-ABCD"))
+        XCTAssertNil(Las(min: a, hilsen: Data([1]) + Data(count: 32), vert: true, kanal: "fasit-ABCD"), "ugyldig nøkkel")
+    }
+}
+
+/// Tar imot det som kommer på en rå forbindelse, uten nøkler.
+private final class Ore {
+    let k: NWConnection
+    var fikk: [Data] = [], slutt = false
+    init(_ k: NWConnection) { self.k = k }
+    func les() { k.receiveMessage { d, _, _, _ in if let d, !d.isEmpty { self.fikk.append(d); self.les() } else { self.slutt = true } } }
+}
+
+private extension Las {
+    func lukketForst(_ d: Data) throws -> Data { var l = self; return try l.lukk(d) }
 }

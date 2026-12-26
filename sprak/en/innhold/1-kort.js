@@ -29,3 +29,6 @@ const SOSIALT = {
   rolle: [['a Viking','an astronaut','a pizza','a superhero','a baby','a king or queen','a pirate','a cat','a wizard','a robot','a chef','a snowman','a ballet dancer','a dinosaur','a detective','a mermaid','a clown','a vampire'], ['a rock star','an influencer','a hundred years old','wanted on a poster','a villain in a Bond film','a farmer','a strict teacher','a statue in the park'], ['a DJ','the day after the party','a runaway bride or groom','a glitter ball','a nightclub bouncer'], ['on a dating app','modelling for a calendar','the lead in a romantic novel','a lover escaping through the window']]
 };
 const STRAFF = ['do the washing-up.','give a thank-you speech for the winner.','talk like a sports commentator for five minutes.','let the winner choose their profile picture for a day.','fetch snacks for everyone for the rest of the evening.','sing the chorus of a song the winner chooses.','give everyone in the room a genuine compliment.','say “Your Honour” before every sentence for ten minutes.'];
+
+// Tilståelsene står i tredje person, og må bøyes om etter «How many of you»
+const DERE = q => q.replace(/^has /, 'have ').replace(/\bthemselves\b/g, 'yourself').replace(/\btheir\b/g, 'your').replace(/\bthey\b/g, 'you');

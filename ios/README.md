@@ -18,7 +18,21 @@ Første gang må du slå på Utviklermodus på iPhonen (Innstillinger, Personver
 | TV | Egen nettleser på PC | Skjermdeling (AirPlay) eller kabel rett fra telefonen |
 | Dommen som bilde | Nedlasting | Delingsarket |
 
-Appen og nettspillet kan ikke være i samme rom.
+Appen og nettspillet kan ikke være i samme rom. Alle i et rom må ha en utgave av appen med lås på meldingene (se under).
+
+## Hvem ser hva i et rom
+- Meldingene mellom telefonene er kryptert med Apples CryptoKit. Hver forbindelse lager nye nøkler (Curve25519, HKDF og ChaChaPoly) som bare finnes i minnet.
+- Andre på samme nett kan se at det finnes et rom, og koden, men ikke innholdet. Koden er ikke nøkkelen. Den som har den, kan bli med, og en som lager et falskt rom med samme kode, blir ikke avslørt.
+- Svar, stemmer og bilder går bare til vertens telefon. Den vet hvem som svarte hva, fordi den teller. De andre får bare det verten viser.
+- Forfalskeren sender tegningene ut med nummer, og Falskt vitnemål sender løgnene uten navn, til svaret vises for alle.
+- Dette gjelder appen. På nettet går alt gjennom Claude-rommet, der alle i rommet får det mobilene sender.
+
+## Prøve med to iPhoner
+1. Legg samme utgave på begge, og ha dem på samme trådløse nett. Si ja til lokalt nettverk.
+2. Lag en kode på den første, og bli med på den andre. Navnet skal dukke opp på den første i løpet av noen sekunder.
+3. Spill Tilståelsen, Falskt vitnemål og Forfalskeren. Svarene skal telle, og tegningene skal komme fram uten navn før favoritten er valgt.
+4. Lås den andre i ti sekunder og åpne den igjen. Den skal komme tilbake i rommet av seg selv.
+5. Slå av trådløst nett på ruteren, men la Wi-Fi stå på i telefonene. De skal finne hverandre igjen.
 
 ## Filene
 - `Fasit/App.swift`: oppstart, vindu på mobilen og på TV-en
@@ -32,4 +46,4 @@ Appen og nettspillet kan ikke være i samme rom.
 Nye `.js`-, `.css`- og `.webp`-filer i rota og alt i `bilder/` blir med automatisk. Appen bytter ut skriftlenken i `index.html` med broen, så den linja må stå der.
 
 ## Tester
-Cmd+U i Xcode prøver forsiden, lagringen, TV-bildet og en spiller over lokalt nett i simulatoren. GitHub gjør det samme når noe i `ios/` endres.
+Cmd+U i Xcode prøver forsiden, lagringen, TV-bildet, låsen på meldingene og spillere over lokalt nett i simulatoren. GitHub gjør det samme når noe i `ios/` endres.

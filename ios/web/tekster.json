@@ -130,5 +130,16 @@
   "kopier": "Αντιγραφή διεύθυνσης",
   "lukk": "Κλείσιμο",
   "vent": "Πάτησε «Δείξε στην τηλεόραση» στο κινητό"
+ },
+ "tr": {
+  "nettTittel": "Fasit diğer telefonlara ulaşamıyor",
+  "nett": "Ayarlar’da Fasit için Yerel Ağ’ı aç, oda çalışsın.",
+  "aapneInnst": "Ayarlar’ı aç",
+  "ikkeNaa": "Şimdi değil",
+  "postTittel": "E-posta uygulaması bulunamadı",
+  "post": "{0} adresine yaz",
+  "kopier": "Adresi kopyala",
+  "lukk": "Kapat",
+  "vent": "Telefonda “TV’de göster”e dokun"
  }
 }

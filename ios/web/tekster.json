@@ -43,6 +43,17 @@
   "lukk": "Luk",
   "vent": "Tryk på »Vis på tv« på telefonen"
  },
+ "fi": {
+  "nettTittel": "Fasit ei saa yhteyttä muihin puhelimiin",
+  "nett": "Laita Paikallinen verkko päälle Fasitille Asetuksissa, niin huone toimii.",
+  "aapneInnst": "Avaa Asetukset",
+  "ikkeNaa": "Ei nyt",
+  "postTittel": "Sähköpostiappia ei löytynyt",
+  "post": "Kirjoita osoitteeseen {0}",
+  "kopier": "Kopioi osoite",
+  "lukk": "Sulje",
+  "vent": "Napauta puhelimessa ”Näytä TV:ssä”"
+ },
  "nl": {
   "nettTittel": "Fasit kan de andere telefoons niet bereiken",
   "nett": "Zet Lokaal netwerk aan voor Fasit in Instellingen, dan werkt de kamer.",

@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Fasit käyttää kameraa, kun otatte pelissä profiilikuvia ja pidätyskuvia.";
+"NSLocalNetworkUsageDescription" = "Fasit löytää samassa huoneessa olevat puhelimet.";
+"NSPhotoLibraryAddUsageDescription" = "Fasit tallentaa tuomion kuvan, kun pyydätte sitä.";

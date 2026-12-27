@@ -44,6 +44,9 @@ let U = { scr: 'hjem', kveld: 'blandet', tid: 45, stoy: 1, temaer: [], tone: 1, 
 const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
+// Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra begge når noen sletter dem
+const ANNET = (NOKKEL === 'fasit.v1' ? 'fasit.v1.en' : 'fasit.v1') + '.valg';
+const slettAnnet = f => { const v = les(ANNET, null); if (v?.bilder || v?.smaa) { f(v); skriv(ANNET, v); } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
 
 // ---------- lyd ----------
@@ -911,7 +914,7 @@ const SKJERM = {
   innst() { // Personvernsiden gjelder bare iOS-appen, så lenken vises bare der
     const rad = (t, u, h, navn, v, x = '') => `<button class="innr" ${x} ${a(navn, v)}><span class="f"><b>${t}</b>${u ? `<small>${u}</small>` : ''}</span>${h}</button>`;
     const bryter = (t, u, pa, navn) => rad(t, u, '<i class="bryter"></i>', navn, undefined, `role="switch" aria-checked="${!!pa}"`);
-    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = spBilder().length;
+    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = new Set([...spBilder(), ...Object.keys(les(ANNET, null)?.bilder || {}).filter(k => k !== '__ny')]).size;
     return { bg: 'papir', topp: topp('Profil', { tilb: ['ga', V.profil ? 'profil' : 'nyProfil'] }), midt: H('Innstillinger') +
       del('I spillet', bryter('Lyd', 'Klubbe, nedtelling og fanfarer', V.lyd, 'lyd') + (navigator.vibrate && matchMedia('(pointer:coarse)').matches ? bryter('Vibrering', 'Når klubba slår og dere trykker', V.vib !== false, 'vib') : '') +
         (window.FASIT_SPRAK ? rad('Språk', 'Norsk', '<span class="innh" lang="en">English</span>', 'sprak', 'en') : '')) +
@@ -1060,8 +1063,8 @@ const A = {
   },
   settRetten: () => slaa(() => { U.scr = 'sted'; U.feil = ''; }),
   edFerdig: () => slaa(() => { S.scr = 'intro'; const l = stokk(flettet()).slice(0, 8), t = stokk(TILTALT); film('apning', { l: l.map((n, i) => [n, t[i]]) }, 3400 + l.length * 2300 + 3200); }),
-  bildeBort() { const k = O.n.trim().toLowerCase(); delete V.bilder?.[k]; delete V.smaa?.[k]; delete K.bilder?.[k]; O = null; },
-  slettBilder() { O = null; V.bilder = {}; V.smaa = {}; },
+  bildeBort() { const k = O.n.trim().toLowerCase(); delete V.bilder?.[k]; delete V.smaa?.[k]; delete K.bilder?.[k]; slettAnnet(v => { delete v.bilder?.[k]; delete v.smaa?.[k]; }); O = null; },
+  slettBilder() { O = null; V.bilder = {}; V.smaa = {}; slettAnnet(v => { v.bilder = {}; v.smaa = {}; }); },
   byggTema() { U.fraPakker = 'bygg'; U.scr = 'pakker'; },
   protSide(v) { O.s = v; }, protDom(v) { const k = S.k, s = side(O.s), l = S.logg?.at(-1); (S.prot ??= []).push(O.s); if (+v) { for (const [id, x] of Object.entries(k.d)) { const y = side(id); if (y) y.p = Math.max(0, y.p - x); } k.d = {}; k.prot = `Protesten fra ${s.n} ble tatt til følge.`; if (l) l.d = []; } else { s.p = Math.max(0, s.p - 1); k.prot = `Protesten fra ${s.n} ble avvist. Det kostet ett poeng.`; } if (l) l.p = k.prot; O = null; klubbe(); },
   lesSvar() { const r = S.r; delete r.slutt; R[r.id].las(r); },

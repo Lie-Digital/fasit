@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Laittakaa puhelin keskelle pöytää. Napauta nimeäsi, kun näet, mikä se on.', t: 'Lyö nuijalla puhelimessasi, kun näet, mikä se on.' },
   quiz: { m: 'Napauta profiiliasi ja sitten vastaustasi. Sovellus jakaa pisteet.', t: 'Seuraa puhelintasi. Siinä näkyy painikkeita, tekstikenttä tai nuija.' },
-  sats: { m: '‹Jokainen joukkue|Jokainen› päättää panoksen ja vastaa ääneen, kun kysymys on luettu.', t: 'Kysymys on televisiossa. ‹Jokainen joukkue|Jokainen› vastaa ääneen, ja tuomari jakaa pisteet.', k: '‹Jokainen joukkue|Jokainen› sanoo vastauksensa ääneen' },
+  sats: { m: 'Valitkaa helppo, keskitaso tai vaikea. Saman valinneet vastaavat ääneen samaan kysymykseen.', t: 'Kysymys on televisiossa. Tason valinneet vastaavat ääneen, ja tuomari jakaa pisteet.', k: 'Vastatkaa ääneen' },
   stjel: { m: 'Vuorossa oleva vastaa ääneen. Jos vastaus on väärä, kaikki saavat yrittää.', t: 'Vuorossa oleva lyö nuijalla ja vastaa ääneen. Jos vastaus on väärä, kaikki saavat yrittää.', k: 'Vuorossa oleva vastaa ääneen', kt: 'Vuorossa oleva lyö nuijalla' },
   jury: { m: 'Napauta profiiliasi ja sitten vastaustasi.', t: 'Napauta yhtä neljästä vastauksesta puhelimellasi.', k: 'Näyttäkää 1–4 sormea yhtä aikaa', kt: 'Napauta vastausta puhelimellasi' },
   lop: { m: 'Jokainen vastaus on yksi huoneen nurkka. Juoskaa sinne, kun kello käynnistyy.', t: 'Katsokaa televisiosta, mikä nurkka on teidän vastauksenne, ja juoskaa.', k: 'Juokse nurkkaan, johon uskot' },

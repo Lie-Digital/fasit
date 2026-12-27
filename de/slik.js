@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Legt das Handy mitten auf den Tisch. Hau auf dich, wenn du siehst, was es ist.', t: 'Hau auf dem Handy auf den Hammer, wenn du siehst, was es ist.' },
   quiz: { m: 'Tippe auf dein Profil und dann auf deine Antwort. Die App vergibt die Punkte.', t: 'Schau auf dein Handy. Dort sind Knöpfe, ein Textfeld oder der Hammer.' },
-  sats: { m: '‹Jedes Team|Jede Person› wählt einen Einsatz und antwortet laut, sobald die Frage vorgelesen ist.', t: 'Die Frage steht auf dem TV. ‹Jedes Team|Jede Person› antwortet laut, und der Richter vergibt Punkte.', k: '‹Jedes Team|Jede Person› sagt die Antwort laut' },
+  sats: { m: 'Wählt leicht, mittel oder schwer. Wer dasselbe wählt, beantwortet laut dieselbe Frage.', t: 'Die Frage steht auf dem TV. Wer die Stufe gewählt hat, antwortet laut, und der Richter vergibt Punkte.', k: 'Antwortet laut' },
   stjel: { m: 'Wer dran ist, antwortet laut. Ist es falsch, dürfen es alle versuchen.', t: 'Wer dran ist, haut auf den Hammer und antwortet laut. Ist es falsch, dürfen es alle versuchen.', k: 'Wer dran ist, antwortet laut', kt: 'Wer dran ist, haut auf den Hammer' },
   jury: { m: 'Tippe auf dein Profil und dann auf deine Antwort.', t: 'Tippe auf dem Handy auf eine der vier Antworten.', k: 'Zeigt gleichzeitig 1 bis 4 Finger', kt: 'Tippe auf dem Handy auf die Antwort' },
   lop: { m: 'Jede Antwort ist eine Ecke im Raum. Lauf hin, wenn die Zeit startet.', t: 'Schau auf den TV, welche Ecke deine Antwort ist, und lauf.', k: 'Lauf in die Ecke, an die du glaubst' },

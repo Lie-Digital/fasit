@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Telefonu masanın ortasına koyun. Ne olduğunu görünce kendi adınıza dokunun.', t: 'Ne olduğunu görünce telefonunuzdaki tokmağa vurun.' },
   quiz: { m: 'Önce profilinize, sonra cevabınıza dokunun. Puanları uygulama verir.', t: 'Telefonunuzu takip edin. Düğme, yazı kutusu veya tokmak gösterir.' },
-  sats: { m: '‹Her takım|Herkes› ne kadar yatıracağını belirler ve soru okununca sesli cevaplar.', t: 'Soru TV’de. ‹Her takım|Herkes› sesli cevaplar, hâkim puanları verir.', k: '‹Her takım|Herkes› cevabı sesli söyler' },
+  sats: { m: 'Kolay, orta ya da zor seçin. Aynı seçimi yapanlar aynı soruyu sesli cevaplar.', t: 'Soru TV’de. O seviyeyi seçenler sesli cevaplar, hâkim puanları verir.', k: 'Sesli cevaplayın' },
   stjel: { m: 'Sırası gelen sesli cevaplar. Bilemezse herkes deneyebilir.', t: 'Sırası gelen tokmağa vurur ve sesli cevaplar. Bilemezse herkes deneyebilir.', k: 'Sırası gelen sesli cevaplar', kt: 'Sırası gelen tokmağa vurur' },
   jury: { m: 'Önce profilinize, sonra cevabınıza dokunun.', t: 'Telefonunuzda dört cevaptan birine dokunun.', k: 'Aynı anda 1 ile 4 arası parmak kaldırın', kt: 'Telefonunuzda cevaba dokunun' },
   lop: { m: 'Her cevap odanın bir köşesi. Süre başlayınca oraya koşun.', t: 'Cevabınız hangi köşede, TV’ye bakın ve koşun.', k: 'İnandığınız köşeye koşun' },

@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Połóżcie telefon na środku stołu. Dotknij swojego imienia, gdy widzisz, co to jest.', t: 'Uderz młotkiem w telefonie, gdy widzisz, co to jest.' },
   quiz: { m: 'Dotknij swojego profilu, a potem odpowiedzi. Punkty przyznaje aplikacja.', t: 'Patrz na swój telefon. Pokazuje przyciski, pole tekstowe albo młotek.' },
-  sats: { m: '‹Każda drużyna|Każdy› ustala stawkę i odpowiada na głos, gdy pytanie zostanie przeczytane.', t: 'Pytanie jest na TV. ‹Każda drużyna|Każdy› odpowiada na głos, a sędzia przyznaje punkty.', k: '‹Każda drużyna|Każdy› mówi odpowiedź na głos' },
+  sats: { m: 'Wybierzcie łatwe, średnie albo trudne. Kto wybrał to samo, odpowiada na głos na to samo pytanie.', t: 'Pytanie jest na TV. Kto wybrał ten poziom, odpowiada na głos, a sędzia przyznaje punkty.', k: 'Odpowiadajcie na głos' },
   stjel: { m: 'Osoba, której jest kolej, odpowiada na głos. Po błędzie może spróbować każdy.', t: 'Osoba, której jest kolej, uderza młotkiem i odpowiada na głos. Po błędzie mogą spróbować wszyscy.', k: 'Osoba, której jest kolej, odpowiada na głos', kt: 'Osoba, której jest kolej, uderza młotkiem' },
   jury: { m: 'Dotknij swojego profilu, a potem odpowiedzi.', t: 'Dotknij jednej z czterech odpowiedzi na telefonie.', k: 'Pokażcie jednocześnie od 1 do 4 palców', kt: 'Dotknij odpowiedzi na telefonie' },
   lop: { m: 'Każda odpowiedź to jeden kąt pokoju. Biegnijcie tam, gdy ruszy czas.', t: 'Sprawdź na TV, który kąt to twoja odpowiedź, i biegnij.', k: 'Biegnij do kąta, w który wierzysz' },

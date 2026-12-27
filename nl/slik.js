@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Leg de telefoon midden op tafel. Tik op jezelf als je ziet wat het is.', t: 'Sla met de hamer op je telefoon als je ziet wat het is.' },
   quiz: { m: 'Tik op je profiel en dan op je antwoord. De app geeft de punten.', t: 'Volg je telefoon. Die toont knoppen, een tekstvak of een hamer.' },
-  sats: { m: '‹Elk team|Iedereen› kiest een inzet en antwoordt hardop zodra de vraag is voorgelezen.', t: 'De vraag staat op tv. ‹Elk team|Iedereen› antwoordt hardop, en de rechter geeft punten.', k: '‹Elk team|Iedereen› zegt het antwoord hardop' },
+  sats: { m: 'Kies makkelijk, normaal of moeilijk. Wie hetzelfde kiest, beantwoordt hardop dezelfde vraag.', t: 'De vraag staat op tv. Wie dat niveau koos, antwoordt hardop, en de rechter geeft punten.', k: 'Antwoord hardop' },
   stjel: { m: 'Wie aan de beurt is, antwoordt hardop. Fout? Dan mag iedereen het proberen.', t: 'Wie aan de beurt is, slaat met de hamer en antwoordt hardop. Fout? Dan mag iedereen het proberen.', k: 'Wie aan de beurt is, antwoordt hardop', kt: 'Wie aan de beurt is, slaat met de hamer' },
   jury: { m: 'Tik op je profiel en dan op je antwoord.', t: 'Tik op een van de vier antwoorden op je telefoon.', k: 'Steek tegelijk 1 tot 4 vingers op', kt: 'Tik op het antwoord op je telefoon' },
   lop: { m: 'Elk antwoord is een hoek van de kamer. Ren erheen als de tijd begint.', t: 'Kijk op tv welke hoek jouw antwoord is, en ren.', k: 'Ren naar de hoek waar je in gelooft' },

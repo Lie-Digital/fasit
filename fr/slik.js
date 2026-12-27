@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Posez le téléphone au milieu de la table. Touchez votre nom quand vous voyez ce que c’est.', t: 'Frappez avec le marteau sur votre téléphone quand vous voyez ce que c’est.' },
   quiz: { m: 'Touchez votre profil, puis votre réponse. L’appli donne les points.', t: 'Suivez votre téléphone. Il affiche des boutons, un champ de texte ou un marteau.' },
-  sats: { m: '‹Chaque équipe|Chacun› choisit une mise et répond à voix haute dès que la question est lue.', t: 'La question est sur la télé. ‹Chaque équipe|Chacun› répond à voix haute, et le juge donne les points.', k: '‹Chaque équipe|Chacun› dit sa réponse à voix haute' },
+  sats: { m: 'Choisissez facile, normal ou difficile. Ceux qui ont fait le même choix répondent à voix haute à la même question.', t: 'La question est sur la télé. Ceux qui ont choisi ce niveau répondent à voix haute, et le juge donne les points.', k: 'Répondez à voix haute' },
   stjel: { m: 'La personne dont c’est le tour répond à voix haute. Si c’est faux, tout le monde peut essayer.', t: 'La personne dont c’est le tour frappe avec le marteau et répond à voix haute. Si c’est faux, tout le monde peut essayer.', k: 'La personne dont c’est le tour répond à voix haute', kt: 'La personne dont c’est le tour frappe avec le marteau' },
   jury: { m: 'Touchez votre profil, puis votre réponse.', t: 'Touchez l’une des quatre réponses sur votre téléphone.', k: 'Levez 1 à 4 doigts en même temps', kt: 'Touchez la réponse sur votre téléphone' },
   lop: { m: 'Chaque réponse est un coin de la pièce. Courez-y quand le chrono démarre.', t: 'Regardez sur la télé quel coin est votre réponse, et courez.', k: 'Courez vers le coin auquel vous croyez' },

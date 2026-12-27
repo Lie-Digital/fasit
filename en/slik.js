@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Put the phone in the middle of the table. Tap yourself when you see what it is.', t: 'Bang the gavel on your phone when you see what it is.' },
   quiz: { m: 'Tap your profile, then your answer. The app gives out the points.', t: 'Follow your phone. It shows buttons, a text box or a gavel.' },
-  sats: { m: 'Each side agrees on a stake and answers out loud once the question has been read.', t: 'The question is on the TV. Each side answers out loud, and the judge gives out the points.', k: 'Each side says the answer out loud' },
+  sats: { m: 'Choose easy, medium or hard. Everyone who chose the same answers the same question out loud.', t: 'The question is on the TV. Those who chose that level answer out loud, and the judge gives out the points.', k: 'Answer out loud' },
   stjel: { m: 'Whoever’s turn it is answers out loud. If they miss, anyone can try.', t: 'Whoever’s turn it is bangs the gavel and answers out loud. If they miss, everyone can try.', k: 'Whoever’s turn it is answers out loud', kt: 'Whoever’s turn it is bangs the gavel' },
   jury: { m: 'Tap your profile, then your answer.', t: 'Tap one of the four answers on your phone.', k: 'Hold up 1 to 4 fingers at the same time', kt: 'Tap the answer on your phone' },
   lop: { m: 'Each answer is a corner of the room. Run there when the clock starts.', t: 'See on the TV which corner is your answer, and run.', k: 'Run to the corner you believe in' },

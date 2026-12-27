@@ -1,7 +1,7 @@
 // Laget av sprak/bygg.js. Ikke rediger her.
 // Hver spesialrunde er en rettssak. [hva saken gjelder, scene på TV]
 const LOVBRUDD = {
-  bilde: ['Preuve floue de la scène du crime', 'bevis'], sats: ['Jeu d’argent illégal', 'sal'], stjel: ['Vol de points', 'vegg'], jury: ['Le jury doit choisir', 'sal'],
+  bilde: ['Preuve floue de la scène du crime', 'bevis'], sats: ['Surestimation aggravée de ses capacités', 'sal'], stjel: ['Vol de points', 'vegg'], jury: ['Le jury doit choisir', 'sal'],
   lop: ['En fuite devant la police', 'sal'], sant: ['Mensonge pendant l’interrogatoire', 'avhor'], naermest: ['Comptabilité créative', 'pult'], mermindre: ['Prix gonflés', 'bevis'],
   tidslinje: ['Où étiez-vous ce soir-là ?', 'bevis'], rekke: ['Les preuves sont en désordre', 'bevis'], hint: ['Renseignements anonymes', 'bevis'], felles: ['Crime organisé', 'bevis'],
   omvendt: ['Questions orientées au tribunal', 'sal'], lyn: ['Excès de vitesse en zone 30', 'vegg'], ekspert: ['Un expert est appelé', 'sal'], skriv: ['Des aveux écrits', 'pult'],

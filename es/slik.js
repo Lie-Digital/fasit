@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Dejad el móvil en el centro de la mesa. Toca tu nombre cuando veas qué es.', t: 'Da el mazazo en tu móvil cuando veas qué es.' },
   quiz: { m: 'Toca tu perfil y luego tu respuesta. La app reparte los puntos.', t: 'Mira tu móvil. Aparecen botones, un cuadro de texto o un mazo.' },
-  sats: { m: '‹Cada equipo acuerda|Cada uno elige› una apuesta y responde en voz alta en cuanto se lea la pregunta.', t: 'La pregunta está en la tele. ‹Cada equipo|Cada uno› responde en voz alta y el juez reparte los puntos.', k: '‹Cada equipo|Cada uno› dice su respuesta en voz alta' },
+  sats: { m: 'Elegid fácil, normal o difícil. Quienes elijan lo mismo responden en voz alta a la misma pregunta.', t: 'La pregunta está en la tele. Quienes eligieron ese nivel responden en voz alta y el juez reparte los puntos.', k: 'Responded en voz alta' },
   stjel: { m: 'A quien le toca responde en voz alta. Si falla, puede probar cualquiera.', t: 'A quien le toca da el mazazo y responde en voz alta. Si falla, puede probar cualquiera.', k: 'A quien le toca responde en voz alta', kt: 'A quien le toca da el mazazo' },
   jury: { m: 'Toca tu perfil y luego tu respuesta.', t: 'Toca una de las cuatro respuestas en tu móvil.', k: 'Levantad de 1 a 4 dedos a la vez', kt: 'Toca la respuesta en tu móvil' },
   lop: { m: 'Cada respuesta es una esquina de la habitación. Corred allí cuando empiece el reloj.', t: 'Mirad en la tele qué esquina es vuestra respuesta y corred.', k: 'Corred a la esquina que os convenza' },

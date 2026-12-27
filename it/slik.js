@@ -3,7 +3,7 @@
 const SLIK = {
   bilde: { m: 'Mettete il telefono in mezzo al tavolo. Tocca il tuo nome quando capisci che cos’è.', t: 'Batti il martelletto sul telefono quando capisci che cos’è.' },
   quiz: { m: 'Tocca il tuo profilo, poi la risposta. L’app assegna i punti.', t: 'Segui il tuo telefono. Mostra pulsanti, un campo di testo o un martelletto.' },
-  sats: { m: '‹Ogni squadra|Ognuno› decide quanto puntare e risponde ad alta voce quando la domanda è stata letta.', t: 'La domanda è sulla TV. ‹Ogni squadra|Ognuno› risponde ad alta voce, e il giudice assegna i punti.', k: '‹Ogni squadra|Ognuno› dice la risposta ad alta voce' },
+  sats: { m: 'Scegliete facile, medio o difficile. Chi sceglie lo stesso livello risponde ad alta voce alla stessa domanda.', t: 'La domanda è sulla TV. Chi ha scelto quel livello risponde ad alta voce, e il giudice assegna i punti.', k: 'Rispondete ad alta voce' },
   stjel: { m: 'Chi è di turno risponde ad alta voce. Se sbaglia, possono provare tutti.', t: 'Chi è di turno batte il martelletto e risponde ad alta voce. Se sbaglia, possono provare tutti.', k: 'Chi è di turno risponde ad alta voce', kt: 'Chi è di turno batte il martelletto' },
   jury: { m: 'Tocca il tuo profilo, poi la risposta.', t: 'Tocca una delle quattro risposte sul telefono.', k: 'Alzate da 1 a 4 dita nello stesso momento', kt: 'Tocca la risposta sul telefono' },
   lop: { m: 'Ogni risposta è un angolo della stanza. Correteci quando parte il tempo.', t: 'Guardate sulla TV quale angolo è la vostra risposta, e correte.', k: 'Correte nell’angolo in cui credete' },

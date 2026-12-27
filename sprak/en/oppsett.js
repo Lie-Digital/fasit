@@ -7,8 +7,6 @@ module.exports = {
   bytt: [
     ['app.js', "const NOKKEL = 'fasit.v1';", "const NOKKEL = 'fasit.v1.en';"],
     ['app.js', nr(''), "'en-GB'", 10],
-    ['app.js', "lang=\"en\">English</span>', 'sprak', 'en')", "lang=\"nb\">Norsk</span>', 'sprak', 'nb')"],
-    ['app.js', "rad('Språk', 'Norsk'", "rad('Language', 'English'"],
     ['app.js', 'data/users/${id}/profil`', 'data/users/${id}/profil-en`'],
     ['app.js', 'data/users/${id}/minne`', 'data/users/${id}/minne-en`'],
     ['app.js', 'liedigital.com/fasit/personvern', 'liedigital.com/fasit/privacy'],

@@ -31,7 +31,7 @@ window.FASIT_SPRAK = s => {
   for (const k of [...aapne]) k.close();
   try { localStorage.setItem('fasit.sprak', s); } catch { /* appen har sin egen kopi */ }
   tom(); send('lagre', { k: 'fasit.sprak', v: s });
-  location.replace(s === 'en' ? 'en.html' : 'index.html');
+  location.replace(s === 'nb' ? 'index.html' : s + '.html');
 };
 window.FASIT_INN = (kanal, json) => { let data; try { data = JSON.parse(json); } catch { return; } for (const k of [...aapne]) if (k.name === kanal) k.onmessage?.({ data }); };
 

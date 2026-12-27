@@ -1,0 +1,24 @@
+{
+ "nb": {
+  "nettTittel": "Fasit når ikke de andre mobilene",
+  "nett": "Slå på Lokalt nettverk for Fasit i Innstillinger, så virker rommet.",
+  "aapneInnst": "Åpne Innstillinger",
+  "ikkeNaa": "Ikke nå",
+  "postTittel": "Fant ingen e-postapp",
+  "post": "Skriv til {0}",
+  "kopier": "Kopier adressen",
+  "lukk": "Lukk",
+  "vent": "Trykk «Vis på TV» på mobilen"
+ },
+ "en": {
+  "nettTittel": "Fasit can’t reach the other phones",
+  "nett": "Turn on Local Network for Fasit in Settings, and the room will work.",
+  "aapneInnst": "Open Settings",
+  "ikkeNaa": "Not now",
+  "postTittel": "No email app found",
+  "post": "Write to {0}",
+  "kopier": "Copy the address",
+  "lukk": "Close",
+  "vent": "Tap “Show on TV” on your phone"
+ }
+}

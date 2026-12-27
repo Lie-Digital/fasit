@@ -44,9 +44,10 @@ let U = { scr: 'hjem', kveld: 'blandet', tid: 45, stoy: 1, temaer: [], tone: 1, 
 const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
-// Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra begge når noen sletter dem
-const ANNET = (NOKKEL === 'fasit.v1' ? 'fasit.v1.en' : 'fasit.v1') + '.valg';
-const slettAnnet = f => { const v = les(ANNET, null); if (v?.bilder || v?.smaa) { f(v); skriv(ANNET, v); } };
+// Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
+const SPRAAK = { nb: 'Norsk', en: 'English' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
+const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
 
 // ---------- lyd ----------
@@ -914,10 +915,10 @@ const SKJERM = {
   innst() { // Personvernsiden gjelder bare iOS-appen, så lenken vises bare der
     const rad = (t, u, h, navn, v, x = '') => `<button class="innr" ${x} ${a(navn, v)}><span class="f"><b>${t}</b>${u ? `<small>${u}</small>` : ''}</span>${h}</button>`;
     const bryter = (t, u, pa, navn) => rad(t, u, '<i class="bryter"></i>', navn, undefined, `role="switch" aria-checked="${!!pa}"`);
-    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = new Set([...spBilder(), ...Object.keys(les(ANNET, null)?.bilder || {}).filter(k => k !== '__ny')]).size;
+    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = new Set([...spBilder(), ...ANDRE.flatMap(n => Object.keys(les(n, null)?.bilder || {})).filter(k => k !== '__ny')]).size;
     return { bg: 'papir', topp: topp('Profil', { tilb: ['ga', V.profil ? 'profil' : 'nyProfil'] }), midt: H('Innstillinger') +
       del('I spillet', bryter('Lyd', 'Klubbe, nedtelling og fanfarer', V.lyd, 'lyd') + (navigator.vibrate && matchMedia('(pointer:coarse)').matches ? bryter('Vibrering', 'Når klubba slår og dere trykker', V.vib !== false, 'vib') : '') +
-        (window.FASIT_SPRAK ? rad('Språk', 'Norsk', '<span class="innh" lang="en">English</span>', 'sprak', 'en') : '')) +
+        (window.FASIT_SPRAK ? rad('Språk', SPRAAK[MITT], '<span class="innh">Bytt</span>', 'ark', 'sprak') : '')) +
       del('Lagret', rad('Brukte spørsmål', `${tall(brukt)} av ${tall(antallInnhold())} er brukt. De kommer ikke igjen før du har fått resten.${skyD ? ' Huskes på kontoen din.' : ''}`, '<span class="innh">Nullstill</span>', 'ark', 'nullstill', brukt ? '' : 'disabled') +
         rad('Bilder av spillerne', bilder ? `${bilder} ${bilder === 1 ? 'bilde' : 'bilder'}, bare på denne enheten.` : 'Ingen bilder er lagret.', '<span class="innh">Slett</span>', 'ark', 'slettBilder', bilder ? '' : 'disabled')) +
       del('Om Fasit', rad('Kilder og lisenser', '', I.pil, 'ark', 'kilder') + `${window.FASIT_APP ? `<a class="innr personvern" href="https://liedigital.com/fasit/personvern" target="_blank" rel="noopener"><span class="f"><b>Personvern</b></span>${I.pil}</a>` : ''}<a class="innr kontakt" href="mailto:fasit@liedigital.com"><span class="f"><b>Kontakt</b><small>fasit@liedigital.com</small></span>${I.pil}</a>`) + LAGETAV };
@@ -972,6 +973,7 @@ const ARK = {
   pbilde() { const n = O.n, b = bildeAv(n), navn = n.startsWith('__') ? 'deg' : n; return H(navn === 'deg' ? 'Profilbildet ditt' : `Profilbilde av ${E(n)}`, 'h liten') + `<div class="bforh">${b ? `<img src="${b}" alt="">` : segl(n.startsWith('__') ? 'deg' : n, 120)}</div><label class="ta k">${ik('kamera', 22)}<span>Ta bilde</span><input type="file" accept="image/*" capture="user" class="skjult" data-bilde="${E(n)}"></label><label class="ta k o">${ik('palett', 22)}<span>Velg fra biblioteket</span><input type="file" accept="image/*" class="skjult" data-bilde="${E(n)}"></label>` + (U.feil ? P(E(U.feil), 'b') : '') + (b ? `<button class="lenke" ${a('bildeBort')}>Fjern bildet</button>` : '') + knapp('Ferdig', 'ark', '', 'o') + P('Bildet lagres på denne enheten. I et rom sendes det også til TV⁠-⁠en og de andre mobilene.', 'dus sm'); },
   kilder: () => H('Kilder og lisenser', 'h liten') + P('Landdata er fra world-countries (ODbL), og flaggene fra flag-icons (MIT). Skriftene er Gloock og Instrument Sans (SIL OFL). 3D-bildene er laget for Fasit.') + (BILDER.length ? '<div class="b">Hvem har tatt bildene?</div>' + P('Dyr og natur er fra iNaturalist, rommet er fra NASA. De er beskåret, og lisensen står bak hvert navn.') + `<div class="kilder">${KREDITT.map(k => `<p><b>${E(k[0])}</b> ${E(k[1])}, ${E(k[2])}<br><small>${E(k[3])}</small></p>`).join('')}</div>` : '') + knapp('Lukk', 'ark', ''),
   nullstill: () => H('Nullstille brukte spørsmål?', 'h liten') + P('Da kan alle spørsmål komme igjen, også de dere nettopp har hatt.') + knapp('Nullstill', 'nullstill') + knapp('Avbryt', 'ark', '', 'o'),
+  sprak: () => H('Språk', 'h liten') + P('Hvert språk har sine egne spørsmål, valg og tidligere kvelder.') + `<div class="chips">${Object.entries(SPRAAK).map(([k, n]) => `<button class="chip" lang="${k}" aria-pressed="${k === MITT}" ${a('sprak', k)}>${n}</button>`).join('')}</div>` + knapp('Lukk', 'ark', '', 'o'),
   slettBilder: () => H('Slette bildene av spillerne?', 'h liten') + P('Profilbildet ditt blir også borte. Navn, quizer og tidligere kvelder blir værende.') + knapp('Slett bildene', 'slettBilder') + knapp('Behold', 'ark', '', 'o'),
   avslutt() { const r = S.r, egen = !(r?.innskutt || r?.finale), q = erSp(S.i) && S.scr !== 'intro', n = S.saker[S.i + 1]; return H('Vil dere avslutte?', 'h liten') + (egen ? knapp(q ? n && n !== 'quiz' ? 'Hopp til spesialrunden' : 'Hopp over resten av spørsmålene' : 'Avslutt denne runden', 'hopp') + P(`Dere beholder poengene og går videre til ${q ? n && n !== 'quiz' ? rnavn(n) : 'stillingen' : 'stillingen'}.`, 'dus sm') : '') + knapp('Avslutt hele quizen', 'sluttNaa', undefined, egen ? 'o' : '') + P(S.logg?.length ? 'Dere ser vinneren med en gang, og kvelden lagres.' : 'Ingen har fått poeng ennå, så ingenting lagres.', 'dus sm') + knapp('Spill videre', 'ark', '', 'o'); },
   regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('I finalen kan dere satse alt dere har.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('Alle poeng teller dobbelt i denne saken.', 'b') : '') + knapp('Tilbake til spillet', 'ark', ''); },
@@ -1187,7 +1189,7 @@ const A = {
   snylt(v) { S.snylt = v; },
   straff() { let x; do x = tilf(STRAFF); while (x === S.straff); S.straff = x; S.scr = 'straff'; klubbe(); },
   omigjen() { U.scr = 'spillere'; U.kveld = S.kveld; U.modus = S.modus; if (S.modus === 'lag') U.ant = S.sider.length; if (S.kveld !== 'over') { U.tone = S.tone; U.temaer = [...S.temaer]; } S = null; },
-  sprak(v) { lagre(); window.FASIT_SPRAK(v); }, // finnes bare i appen, se ios/web/skall.js
+  sprak(v) { O = null; if (v === MITT) return; lagre(); window.FASIT_SPRAK(v); }, // finnes bare i appen, se ios/web/skall.js
   lyd() { V.lyd = !V.lyd; if (V.lyd) klubbe(); }, vib() { V.vib = V.vib === false; vibrer(60); }, nullstill() { O = null; V.minne = {}; V.minneT = naaM(); skyMinne(); },
   juryVis() { const r = S.r; delete r.slutt; r.steg = 1; const sv = svarene(r); r.pek = Object.keys(sv).filter(n => r.alt[sv[n]] === r.q.a); r.rask = (r.svO || []).find(n => r.pek.includes(n)); klubbe(); },
   jok(n) { S.r.jok = vip(S.r.jok, n); },

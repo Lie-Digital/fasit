@@ -43,6 +43,17 @@
   "lukk": "Luk",
   "vent": "Tryk på »Vis på tv« på telefonen"
  },
+ "nl": {
+  "nettTittel": "Fasit kan de andere telefoons niet bereiken",
+  "nett": "Zet Lokaal netwerk aan voor Fasit in Instellingen, dan werkt de kamer.",
+  "aapneInnst": "Open Instellingen",
+  "ikkeNaa": "Niet nu",
+  "postTittel": "Geen mailapp gevonden",
+  "post": "Schrijf naar {0}",
+  "kopier": "Kopieer het adres",
+  "lukk": "Sluit",
+  "vent": "Tik op je telefoon op ‘Toon op tv’"
+ },
  "de": {
   "nettTittel": "Fasit erreicht die anderen Handys nicht",
   "nett": "Schalte in den Einstellungen „Lokales Netzwerk“ für Fasit ein, dann klappt der Raum.",

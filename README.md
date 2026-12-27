@@ -12,6 +12,17 @@ Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagrin
 ## iPhone og iPad
 Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.md`.
 
+## Engelsk utgave
+`en.html` og mappa `en/` er den engelske utgaven. De lages av `sprak/bygg.js`, så ikke rediger dem for hånd.
+- `sprak/en/tekst.json`: knapper, regler og beskjeder, norsk til engelsk
+- `sprak/en/innhold/`: engelske spørsmål og kort, skrevet for et internasjonalt publikum, ikke oversatt fra de norske
+- `sprak/en/oppsett.js`: tallformat og setninger koden setter sammen
+- Har du endret `app.js` eller en annen fil i spillet, kjør `npm install --no-save typescript && node sprak/bygg.js en`. Skriptet sier fra om norsk tekst som mangler oversettelse. Nye norske spørsmål trenger ingen oversettelse.
+
+I iOS-appen byttes språket i Innstillinger. Første gang velger appen norsk for dem som har norsk på telefonen eller Norge som område, ellers engelsk. På nettet åpnes `en.html` direkte. Hvert språk har egne valg, spill og brukte spørsmål. Den norske utgaven er uendret, bortsett fra språkvalget i appen.
+
+**Ingen med engelsk som morsmål har lest spørsmålene, kortene eller menyene ennå.**
+
 ## Regler Emilian har satt
 - Lett å forstå. Rød tråd. Det samme skal ikke vises flere steder.
 - Luksuriøs og realistisk rettssal. TV-en skal være et show (Kahoot møter That's You), ikke PowerPoint.

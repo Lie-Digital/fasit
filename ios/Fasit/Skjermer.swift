@@ -55,9 +55,9 @@ final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationD
 
     private func manglerNett() {
         guard presentedViewController == nil else { return }
-        let boks = UIAlertController(title: "Fasit når ikke de andre mobilene", message: "Slå på Lokalt nettverk for Fasit i Innstillinger, så virker rommet.", preferredStyle: .alert)
-        boks.addAction(UIAlertAction(title: "Åpne Innstillinger", style: .default) { _ in UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) })
-        boks.addAction(UIAlertAction(title: "Ikke nå", style: .cancel))
+        let boks = UIAlertController(title: Sprak.tekst("Fasit når ikke de andre mobilene", "Fasit can’t reach the other phones"), message: Sprak.tekst("Slå på Lokalt nettverk for Fasit i Innstillinger, så virker rommet.", "Turn on Local Network for Fasit in Settings, and the room will work."), preferredStyle: .alert)
+        boks.addAction(UIAlertAction(title: Sprak.tekst("Åpne Innstillinger", "Open Settings"), style: .default) { _ in UIApplication.shared.open(URL(string: UIApplication.openSettingsURLString)!) })
+        boks.addAction(UIAlertAction(title: Sprak.tekst("Ikke nå", "Not now"), style: .cancel))
         present(boks, animated: true)
     }
 
@@ -74,9 +74,9 @@ final class MobilSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationD
     private func manglerPost(_ url: URL) {
         guard presentedViewController == nil else { return }
         let adresse = String(url.absoluteString.dropFirst("mailto:".count))
-        let boks = UIAlertController(title: "Fant ingen e-postapp", message: "Skriv til \(adresse)", preferredStyle: .alert)
-        boks.addAction(UIAlertAction(title: "Kopier adressen", style: .default) { _ in UIPasteboard.general.string = adresse })
-        boks.addAction(UIAlertAction(title: "Lukk", style: .cancel))
+        let boks = UIAlertController(title: Sprak.tekst("Fant ingen e-postapp", "No email app found"), message: Sprak.tekst("Skriv til \(adresse)", "Write to \(adresse)"), preferredStyle: .alert)
+        boks.addAction(UIAlertAction(title: Sprak.tekst("Kopier adressen", "Copy the address"), style: .default) { _ in UIPasteboard.general.string = adresse })
+        boks.addAction(UIAlertAction(title: Sprak.tekst("Lukk", "Close"), style: .cancel))
         present(boks, animated: true)
     }
 
@@ -97,7 +97,6 @@ final class TVSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationDele
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = UIColor(named: "Bakgrunn")
-        vent.text = "Fasit\n\nTrykk «Vis på TV» på mobilen"
         vent.numberOfLines = 0
         vent.textAlignment = .center
         vent.textColor = UIColor(red: 0.94, green: 0.84, blue: 0.61, alpha: 1)
@@ -109,7 +108,12 @@ final class TVSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationDele
         web.navigationDelegate = self
         Nettside.fyll(web, i: view)
         web.isHidden = true
+        visVent()
         Rom.felles.koble(tv: self)
+    }
+
+    private func visVent() {
+        vent.text = Sprak.tekst("Fasit\n\nTrykk «Vis på TV» på mobilen", "Fasit\n\nTap “Show on TV” on your phone")
     }
 
     /// Koden er nil når rommet er stengt.
@@ -117,6 +121,7 @@ final class TVSkjerm: UIViewController, WKScriptMessageHandler, WKNavigationDele
         guard ny != kode else { return }
         kode = ny
         web.isHidden = ny == nil
+        visVent()
         if let ny { web.load(URLRequest(url: Nettside.adresse(tv: ny))) } else { web.loadHTMLString("", baseURL: nil) }
     }
 

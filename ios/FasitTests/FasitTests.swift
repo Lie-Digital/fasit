@@ -30,10 +30,18 @@ final class FasitTests: XCTestCase {
     private func forsiden(_ web: WKWebView) async throws {
         let start = Date()
         while Date().timeIntervalSince(start) < 90 {
-            if (try? await js(web, "return !!document.querySelector('[data-a]')")) == "true" { print("Forsiden var klar etter \(Int(Date().timeIntervalSince(start))) s"); return }
+            if (try? await js(web, "return !!document.querySelector('[data-a]')")) == "true" { print("Forsiden var klar etter \(Int(Date().timeIntervalSince(start))) s"); try await paaSprak("nb", web); return }
             try await Task.sleep(nanoseconds: 200_000_000)
         }
         throw NSError(domain: "Forsiden kom ikke på 90 sekunder", code: 1)
+    }
+
+    /// Simulatoren står på engelsk, så de andre testene ber om norsk først.
+    private func paaSprak(_ s: String, _ web: WKWebView) async throws {
+        let sjekk = "document.documentElement.lang.slice(0, 2) === '\(s)' && !!document.querySelector('[data-a]')"
+        if (try? await js(web, "return " + sjekk)) == "true" { return }
+        _ = try? await js(web, "window.FASIT_SPRAK('\(s)'); return 1") // siden byttes ut, så svaret kan utebli
+        try await vent("språket \(s)", web, sjekk, sek: 60)
     }
 
     private func bilde(_ web: WKWebView, _ navn: String) async throws {
@@ -95,6 +103,31 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(ute.last?.absoluteString, "mailto:fasit@liedigital.com")
         XCTAssertEqual((mobil.presentedViewController as? UIAlertController)?.message, "Skriv til fasit@liedigital.com")
         mobil.dismiss(animated: false)
+    }
+
+    /// Språket byttes i Innstillinger, og huskes av appen. TV-en får samme språk.
+    func test1dEngelsk() async throws {
+        XCTAssertEqual(Sprak.forvalg(["nb-NO"], "US"), "nb")
+        XCTAssertEqual(Sprak.forvalg(["en-GB"], "NO"), "nb")
+        XCTAssertEqual(Sprak.forvalg(["en-US"], "US"), "en")
+        XCTAssertEqual(Sprak.forvalg(["de-DE", "nb-NO"], "DE"), "en")
+        let web = mobil.web!
+        try await forsiden(web)
+        XCTAssertEqual(Nettside.adresse().absoluteString, "fasit://spill/index.html")
+        let innst = "const b = document.createElement('button'); b.dataset.a = 'ga'; b.dataset.v = 'innst'; document.getElementById('app').append(b); b.click(); "
+        _ = try await js(web, innst + "return 1")
+        _ = try? await js(web, "document.querySelector('[data-a=sprak]').click(); return 1")
+        try await vent("den engelske siden", web, "document.documentElement.lang === 'en-GB' && document.body.innerText.includes('Join a room')", sek: 60)
+        XCTAssertEqual(Lager.les("fasit.sprak"), "en")
+        XCTAssertEqual(Nettside.adresse(tv: "ABCD").absoluteString, "fasit://spill/en.html?tv=ABCD")
+        try await bilde(web, "1d-engelsk")
+        _ = try await js(web, innst + "return 1")
+        let tekst = try await js(web, "return document.body.innerText + document.querySelector('.personvern').href")
+        XCTAssertTrue(tekst.contains("Settings") && tekst.contains("liedigital.com/fasit/privacy"), tekst)
+        try await bilde(web, "1d-settings")
+        _ = try? await js(web, "document.querySelector('[data-a=sprak]').click(); return 1")
+        try await vent("tilbake til norsk", web, "document.documentElement.lang === 'nb' && !!document.querySelector('[data-a]')", sek: 60)
+        XCTAssertEqual(Lager.les("fasit.sprak"), "nb")
     }
 
     func test2LagringenKopieres() async throws {

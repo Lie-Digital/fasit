@@ -4,6 +4,7 @@
 	classes = {};
 	objectVersion = 56;
 	objects = {
+		A1F0C3D27E4B5A6900000001 = {isa = PBXBuildFile; fileRef = A1F0C3D27E4B5A6900000002; };
 		B3F07AB93C133D643391DF8E = {isa = PBXBuildFile; fileRef = 2BA31642599CE2FD89D10A1F; };
 		C7C7445FA78D3EBF00A3FF69 = {isa = PBXBuildFile; fileRef = 5E725A52875E8792D021B92A; };
 		92BD27EEFD8E8B17905318D6 = {isa = PBXBuildFile; fileRef = ADDC7B11B4420569C0985B13; };
@@ -22,16 +23,19 @@
 		BADAB5F1190EB9AA290AD7F7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Skjermer.swift; sourceTree = "<group>"; };
 		3DFB6693FEA2F6F4BD6311B5 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		02FB5D710B13AA7B2534BE88 = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "kopier-web.sh"; sourceTree = "<group>"; };
+		A1F0C3D27E4B5A6900000003 = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nb; path = nb.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A1F0C3D27E4B5A6900000004 = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A1F0C3D27E4B5A6900000002 = {isa = PBXVariantGroup; children = (A1F0C3D27E4B5A6900000003, A1F0C3D27E4B5A6900000004, ); name = InfoPlist.strings; sourceTree = "<group>"; };
 		FA6BB2E26A0CCFEF79A2DF42 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		9DEE4F9C482F4461D6BCA8EA = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		B19911C44BD755AB4F173858 = {isa = PBXGroup; children = (107135D82C0898ACC5295C33, F1FD54621085BE62D63D2283, C9268EA44E5BE1C7D1963C37, 02FB5D710B13AA7B2534BE88, 3936A56E033FE156B0D38F79, ); sourceTree = "<group>"; };
 		3936A56E033FE156B0D38F79 = {isa = PBXGroup; children = (233540935F08000BB4D55A07, 600EAC35F22A69CC9F54A819, ); name = Products; sourceTree = "<group>"; };
 		F1FD54621085BE62D63D2283 = {isa = PBXGroup; children = (AF1F7768512630C61EA1AD8E, ); path = FasitTests; sourceTree = "<group>"; };
-		107135D82C0898ACC5295C33 = {isa = PBXGroup; children = (FA1B4CB1223373CAD6576DA7, BADAB5F1190EB9AA290AD7F7, 5E725A52875E8792D021B92A, 2BA31642599CE2FD89D10A1F, ADDC7B11B4420569C0985B13, 3DFB6693FEA2F6F4BD6311B5, ); path = Fasit; sourceTree = "<group>"; };
+		107135D82C0898ACC5295C33 = {isa = PBXGroup; children = (FA1B4CB1223373CAD6576DA7, BADAB5F1190EB9AA290AD7F7, 5E725A52875E8792D021B92A, 2BA31642599CE2FD89D10A1F, ADDC7B11B4420569C0985B13, 3DFB6693FEA2F6F4BD6311B5, A1F0C3D27E4B5A6900000002, ); path = Fasit; sourceTree = "<group>"; };
 		299779D61F7384D22E5DC156 = {isa = PBXNativeTarget; buildConfigurationList = 84FEC0B07485F71EE12277B4; buildPhases = (F37F801ADEA753D69F245CAA, FA6BB2E26A0CCFEF79A2DF42, 33F142212957EABBFDC6831F, 1D5BD9438595DF463CCDD4F6, ); buildRules = (); dependencies = (); name = Fasit; productName = Fasit; productReference = 233540935F08000BB4D55A07; productType = "com.apple.product-type.application"; };
 		E88A254CE4248CCA0A7A84EB = {isa = PBXNativeTarget; buildConfigurationList = AAC18E2C0A288AAE2F7737C9; buildPhases = (68F46A97E4AE897A3F91C11E, 9DEE4F9C482F4461D6BCA8EA, ); buildRules = (); dependencies = (2254342BECCEAFBD04538E0A, ); name = FasitTests; productName = FasitTests; productReference = 600EAC35F22A69CC9F54A819; productType = "com.apple.product-type.bundle.unit-test"; };
-		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; }; buildConfigurationList = 2D6CADEF21B99EA5E890ABE8; compatibilityVersion = "Xcode 14.0"; developmentRegion = nb; hasScannedForEncodings = 0; knownRegions = (nb, Base, ); mainGroup = B19911C44BD755AB4F173858; productRefGroup = 3936A56E033FE156B0D38F79; projectDirPath = ""; projectRoot = ""; targets = (299779D61F7384D22E5DC156, E88A254CE4248CCA0A7A84EB, ); };
-		33F142212957EABBFDC6831F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (92BD27EEFD8E8B17905318D6, ); runOnlyForDeploymentPostprocessing = 0; };
+		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; }; buildConfigurationList = 2D6CADEF21B99EA5E890ABE8; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, nb, Base, ); mainGroup = B19911C44BD755AB4F173858; productRefGroup = 3936A56E033FE156B0D38F79; projectDirPath = ""; projectRoot = ""; targets = (299779D61F7384D22E5DC156, E88A254CE4248CCA0A7A84EB, ); };
+		33F142212957EABBFDC6831F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (92BD27EEFD8E8B17905318D6, A1F0C3D27E4B5A6900000001, ); runOnlyForDeploymentPostprocessing = 0; };
 		1D5BD9438595DF463CCDD4F6 = {isa = PBXShellScriptBuildPhase; buildActionMask = 2147483647; files = (); alwaysOutOfDate = 1; name = "Kopier nettspillet"; inputPaths = (); outputPaths = (); shellPath = /bin/sh; shellScript = "\"$SRCROOT/kopier-web.sh\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/Web\"\n"; runOnlyForDeploymentPostprocessing = 0; };
 		68F46A97E4AE897A3F91C11E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (1DDA00A5C9A02B0F70744EAC, ); runOnlyForDeploymentPostprocessing = 0; };
 		F37F801ADEA753D69F245CAA = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (85D958DABF91B44FFB6FACCC, 6D7870304315F725367C26C6, C7C7445FA78D3EBF00A3FF69, B3F07AB93C133D643391DF8E, ); runOnlyForDeploymentPostprocessing = 0; };

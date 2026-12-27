@@ -5,7 +5,7 @@ import WebKit
 /// slik at lagring og bilder virker som på et vanlig nettsted.
 enum Nettside {
     static func adresse(tv: String? = nil) -> URL {
-        URL(string: "fasit://spill/index.html" + (tv.map { "?tv=" + $0 } ?? ""))!
+        URL(string: "fasit://spill/" + (Sprak.engelsk ? "en.html" : "index.html") + (tv.map { "?tv=" + $0 } ?? ""))!
     }
 
     static func lag(tv: Bool, mottaker: WKScriptMessageHandler) -> WKWebView {
@@ -78,6 +78,22 @@ final class Filer: NSObject, WKURLSchemeHandler {
     func webView(_ webView: WKWebView, stop oppgave: WKURLSchemeTask) {}
 }
 
+/// Språket spillet vises på. Valget gjøres i Innstillinger i spillet, og huskes av appen.
+enum Sprak {
+    static var engelsk: Bool { (Lager.les("fasit.sprak") ?? forvalg(Locale.preferredLanguages, omrade)) == "en" }
+
+    /// Norsk for dem som har norsk på telefonen eller bor i Norge, ellers engelsk.
+    static func forvalg(_ sprak: [String], _ omrade: String?) -> String {
+        let forste = sprak.first?.prefix(2).lowercased() ?? ""
+        return ["nb", "nn", "no"].contains(forste) || omrade == "NO" ? "nb" : "en"
+    }
+
+    /// Tekst appen viser selv, utenfor nettsiden.
+    static func tekst(_ norsk: String, _ english: String) -> String { engelsk ? english : norsk }
+
+    private static var omrade: String? { Locale.current.region?.identifier }
+}
+
 /// En kopi av nettlagringen i appens egen mappe.
 enum Lager {
     private static let mappe: URL = {
@@ -90,6 +106,8 @@ enum Lager {
         guard k.hasPrefix("fasit."), !k.contains("/") else { return }
         try? Data(v.utf8).write(to: mappe.appendingPathComponent(k), options: .atomic)
     }
+
+    static func les(_ k: String) -> String? { try? String(contentsOf: mappe.appendingPathComponent(k), encoding: .utf8) }
 
     static func alt() -> [String: String] {
         var ut: [String: String] = [:]

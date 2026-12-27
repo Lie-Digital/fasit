@@ -86,5 +86,16 @@
   "kopier": "Copiar la dirección",
   "lukk": "Cerrar",
   "vent": "Toca «Ver en la tele» en el móvil"
+ },
+ "it": {
+  "nettTittel": "Fasit non trova gli altri telefoni",
+  "nett": "Attiva “Rete locale” per Fasit in Impostazioni e la stanza funzionerà.",
+  "aapneInnst": "Apri Impostazioni",
+  "ikkeNaa": "Non ora",
+  "postTittel": "Nessuna app di posta trovata",
+  "post": "Scrivi a {0}",
+  "kopier": "Copia l’indirizzo",
+  "lukk": "Chiudi",
+  "vent": "Tocca “Mostra sulla TV” sul telefono"
  }
 }

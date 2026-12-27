@@ -45,7 +45,7 @@ const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
 // Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
-const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano' }, MITT = NOKKEL.split('.')[2] || 'nb';
 const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
 const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };

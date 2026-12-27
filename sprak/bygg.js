@@ -10,7 +10,7 @@ const ordbok = JSON.parse(fs.readFileSync(path.join(her, 'tekst.json'), 'utf8'))
 const brukt = new Set(), mangler = new Map(), feil = [];
 const slaaOpp = raa => { if (Object.hasOwn(ordbok, raa) && raa !== raa.trim()) { brukt.add(raa); return { v: ordbok[raa], f: '', e: '' }; } const { k, f, e } = nokkel(raa); if (Object.hasOwn(ordbok, k)) { brukt.add(k); return { v: ordbok[k], f, e }; } return null; };
 // Norsk tekst som ikke har fått oversettelse. Id-er og farger slipper unna
-const serNorskUt = k => harOrd(k) && (/[æøåÆØÅ]/.test(k) || (/[a-z]{2,} [a-zæøå]{2,}/i.test(k) && /\b(og|er|ikke|har|som|til|med|på|for|av|du|dere|det|den|alle|hvem|hva|hvilk\w+|en|et|svar\w*|velg\w*)\b/i.test(k)));
+const serNorskUt = k => harOrd(k) && (/[æøåÆØÅ]/.test(k) || /\{\d+\} [a-zæøå]{4,}/.test(k) || (/[a-z]{2,} [a-zæøå]{2,}/i.test(k) && /\b(og|er|ikke|har|som|til|med|på|for|av|du|dere|det|den|alle|hvem|hva|hvilk\w+|en|et|svar\w*|velg\w*)\b/i.test(k)));
 const escTekst = (s, q) => { s = s.replace(/\\/g, '\\\\').replace(/\n/g, '\\n'); return q === '`' ? s.replace(/`/g, '\\`').replace(/\$\{/g, '\\${') : q === '"' ? s.replace(/"/g, '\\"') : s.replace(/'/g, "\\'"); };
 function oversett(src, fil) {
   for (const [f, fra, til, n = 1] of oppsett.bytt) { if (f !== fil) continue; const d = src.split(fra); if (d.length - 1 !== n) { feil.push(`${fil}: fant «${fra.slice(0, 70)}» ${d.length - 1} ganger, ventet ${n}`); continue; } src = d.join(til); }

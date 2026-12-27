@@ -1100,16 +1100,16 @@ I andra världskriget fick 32 ____ Dickinmedaljen för mod.|duvor|papegojor;anko
 Enligt sägnen faller kungariket om ____ lämnar Towern i London.|korparna|lejonen;hundarna;katterna|Det finns alltid minst sex där
 Ordet ”gift” betyder på engelska ____.|present|ring;medicin;fest|På tyska betyder det gift, precis som på svenska
 >LISTER
-Rekorder|är högst|Högre|Lägre|meter|byggverk|Burj Khalifa=828;Empire State Building=443;Eiffeltornet=330;Tornet med Big Ben=96;The Shard i London=310;Lutande tornet i Pisa=56;Cheopspyramiden=139;CN Tower=553;Shanghai Tower=632;Tv-tornet i Berlin=368;Space Needle=184;London Eye=135;Petronas Towers=452;Turning Torso i Malmö=190;Kaknästornet=155
-Geografi|är högst|Högre|Lägre|meter över havet|fjell|Mount Everest=8849;Kilimanjaro=5895;Mont Blanc=4806;Denali=6190;Aconcagua=6961;Fuji=3776;Vesuvius=1281;Kebnekaise=2097;Galdhøpiggen=2469;Ben Nevis=1345;Olympos=2918;Uluru=863;Åreskutan=1420
-Dyr|är snabbast|Snabbare|Långsammare|km/h|dyr|Gepard=110;Lejon=80;Häst=70;Älg=56;Elefant=40;Huskatt=48;Gris=17;Jättesköldpadda=0.3;Mus=13;Flodhäst=30;Delfin=37;Pilgrimsfalk som dyker=320
-Dyr|är tyngst|Tyngre|Lättare|kg|dyr|Blåval=150000;Afrikansk elefant=6000;Noshörning=2300;Giraff=1200;Isbjörn=450;Lejon=190;Kejsarpingvin=30;Huskatt=4.5;Struts=120;Igelkott=0.8;Mus=0.02;Känguru=85;Järv=15
-Geografi|har flest invånare|Fler|Färre|miljoner|land|Indien=1440;USA=340;Indonesien=280;Nigeria=225;Brasilien=212;Ryssland=144;Japan=124;Egypten=114;Tyskland=84;Storbritannien=69;Frankrike=68;Sydafrika=63;Spanien=48;Kanada=40;Australien=27;Nederländerna=18;Sverige=10.6;Danmark=6;Norge=5.6;Finland=5.6;Nya Zeeland=5.3;Island=0.39;Monaco=0.04;Pakistan=240;Mexiko=130;Italien=59
-Geografi|ligger längst från Stockholm|Längre bort|Närmare|km fågelvägen|byer|Göteborg=398;Oslo=417;Köpenhamn=522;Helsingfors=396;Berlin=810;London=1430;Paris=1545;Rom=1975;Aten=2410;New York=6320;Tokyo=8180;Sydney=15600;Reykjavik=2130
-Verdensrommet|är störst|Större|Mindre|km i diameter|himmellegemer|Merkurius=4879;Venus=12104;Mars=6779;Jupiter=139820;Saturnus=116460;Uranus=50724;Månen=3474;Solen=1391000;Pluto=2377
-Geografi|är längst|Längre|Kortare|km|elver|Nilen=6650;Donau=2850;Rhen=1230;Themsen=346;Mississippi=3770;Volga=3530;Seine=777;Torne älv=522;Dalälven=542
-Film og serier|är längst|Längre|Kortare|minuter|filmer|Titanic=194;Frost=102;Toy Story=81;Avengers: Endgame=181;Barbie=114;Sagan om konungens återkomst=201;The Dark Knight=152;Shrek=90
-Penger|kostade mest när den kom ut|Dyrare|Billigare|dollar|dingser|Första iPhonen=499;Första iPoden=399;Första PlayStation=299;PlayStation 3=599;Game Boy=90;Nintendo 64=199;Nintendo Wii=249;Sega Saturn=399;3DO=699;Game Boy Color=70
+Rekorder|er høyest|Högre|Lägre|meter|byggverk|Burj Khalifa=828;Empire State Building=443;Eiffeltornet=330;Tornet med Big Ben=96;The Shard i London=310;Lutande tornet i Pisa=56;Cheopspyramiden=139;CN Tower=553;Shanghai Tower=632;Tv-tornet i Berlin=368;Space Needle=184;London Eye=135;Petronas Towers=452;Turning Torso i Malmö=190;Kaknästornet=155
+Geografi|er høyest|Högre|Lägre|meter över havet|fjell|Mount Everest=8849;Kilimanjaro=5895;Mont Blanc=4806;Denali=6190;Aconcagua=6961;Fuji=3776;Vesuvius=1281;Kebnekaise=2097;Galdhøpiggen=2469;Ben Nevis=1345;Olympos=2918;Uluru=863;Åreskutan=1420
+Dyr|er raskest|Snabbare|Långsammare|km/h|dyr|Gepard=110;Lejon=80;Häst=70;Älg=56;Elefant=40;Huskatt=48;Gris=17;Jättesköldpadda=0.3;Mus=13;Flodhäst=30;Delfin=37;Pilgrimsfalk som dyker=320
+Dyr|er tyngst|Tyngre|Lättare|kg|dyr|Blåval=150000;Afrikansk elefant=6000;Noshörning=2300;Giraff=1200;Isbjörn=450;Lejon=190;Kejsarpingvin=30;Huskatt=4.5;Struts=120;Igelkott=0.8;Mus=0.02;Känguru=85;Järv=15
+Geografi|har flest innbyggere|Fler|Färre|miljoner|land|Indien=1440;USA=340;Indonesien=280;Nigeria=225;Brasilien=212;Ryssland=144;Japan=124;Egypten=114;Tyskland=84;Storbritannien=69;Frankrike=68;Sydafrika=63;Spanien=48;Kanada=40;Australien=27;Nederländerna=18;Sverige=10.6;Danmark=6;Norge=5.6;Finland=5.6;Nya Zeeland=5.3;Island=0.39;Monaco=0.04;Pakistan=240;Mexiko=130;Italien=59
+Geografi|ligger lengst fra Oslo|Längre bort|Närmare|km fågelvägen|byer|Göteborg=398;Oslo=417;Köpenhamn=522;Helsingfors=396;Berlin=810;London=1430;Paris=1545;Rom=1975;Aten=2410;New York=6320;Tokyo=8180;Sydney=15600;Reykjavik=2130
+Verdensrommet|er størst|Större|Mindre|km i diameter|himmellegemer|Merkurius=4879;Venus=12104;Mars=6779;Jupiter=139820;Saturnus=116460;Uranus=50724;Månen=3474;Solen=1391000;Pluto=2377
+Geografi|er lengst|Längre|Kortare|km|elver|Nilen=6650;Donau=2850;Rhen=1230;Themsen=346;Mississippi=3770;Volga=3530;Seine=777;Torne älv=522;Dalälven=542
+Film og serier|er lengst|Längre|Kortare|minuter|filmer|Titanic=194;Frost=102;Toy Story=81;Avengers: Endgame=181;Barbie=114;Sagan om konungens återkomst=201;The Dark Knight=152;Shrek=90
+Penger|Vad kostade mest när det kom ut|Dyrare|Billigare|dollar|dingser|Första iPhonen=499;Första iPoden=399;Första PlayStation=299;PlayStation 3=599;Game Boy=90;Nintendo 64=199;Nintendo Wii=249;Sega Saturn=399;3DO=699;Game Boy Color=70
 >HINT
 Bläckfisk,octopus|Jag har tre hjärtan|Mitt blod är blått|Jag kan byta färg|Jag sprutar bläck|Jag har åtta armar
 Paris|Jag är en stad med en flod rakt igenom|Jag har haft sommar-OS tre gånger|Par hänger hänglås på mina broar|Louvren finns här|Eiffeltornet står här

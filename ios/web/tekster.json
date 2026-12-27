@@ -31,5 +31,16 @@
   "kopier": "Kopiera adressen",
   "lukk": "Stäng",
   "vent": "Tryck på ”Visa på tv” på mobilen"
+ },
+ "da": {
+  "nettTittel": "Fasit kan ikke nå de andre telefoner",
+  "nett": "Slå Lokalt netværk til for Fasit i Indstillinger, så virker rummet.",
+  "aapneInnst": "Åbn Indstillinger",
+  "ikkeNaa": "Ikke nu",
+  "postTittel": "Fandt ingen mailapp",
+  "post": "Skriv til {0}",
+  "kopier": "Kopiér adressen",
+  "lukk": "Luk",
+  "vent": "Tryk på »Vis på tv« på telefonen"
  }
 }

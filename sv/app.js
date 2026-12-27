@@ -46,7 +46,7 @@ const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
 // Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
-const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk' }, MITT = NOKKEL.split('.')[2] || 'nb';
 const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
 const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
@@ -618,7 +618,7 @@ const R = {
     start(r) { r.steg = 0; r.pek = []; const L = trekk('lister', LISTER, x => x.f + x.e); r.L = LISTER.indexOf(L); const ut = []; for (const x of stokk(L.l)) if (ut.length < 4 && ut.every(y => Math.abs(x[1] - y[1]) > Math.max(x[1], y[1]) * .1)) ut.push(x); r.kort = ut; klokkeStart(r, 40); },
     fasit: r => [...r.kort.keys()].sort((x, y) => r.kort[y][1] - r.kort[x][1]).join(''),
     vis(r) {
-      const L = LISTER[r.L], over = `Från ${{ 'Vad är högst': 'högst till lägst', 'Vad är snabbast': 'snabbast till långsammast', 'Vad är tyngst': 'tyngst till lättast', 'Vilket land har flest invånare': 'flest till minst antal invånare', 'Vad ligger längst från London': 'längst från till närmast London', 'Vad är störst': 'störst till minst', 'Vad är längst': 'längst till kortast', 'Vad varar längst': 'längst till kortast' }[L.sp] || 'dyrast till billigast'}`;
+      const L = LISTER[r.L], over = `Från ${{ 'Vad är högst': 'högst till lägst', 'Vad är snabbast': 'snabbast till långsammast', 'Vad är tyngst': 'tyngst till lättast', 'Vilket land har flest invånare': 'flest till minst antal invånare', 'Vad ligger längst från Stockholm': 'längst från till närmast Stockholm', 'Vad är störst': 'störst till minst', 'Vad är längst': 'längst till kortast', 'Vad varar längst': 'längst till kortast' }[L.sp] || 'dyrast till billigast'}`;
       if (!r.steg) return { bg: 'gardin lys', midt: H(over) + `<ol class="bloffl">${r.kort.map(k => `<li>${E(k[0])}</li>`).join('')}</ol>` + urStor(r) + svarer(r), fot: knapp('Lås svaren', 'lesSvar') };
       const sv = r.sv?.v || {}, f = R.rekke.fasit(r); return { bg: 'floyel', midt: H(over, 'h liten') + `<div>${[...f].map((i, j) => `<div class="rad"><span class="plass">${j + 1}</span><span class="f b">${E(r.kort[i][0])}</span><span class="g" style="font-size:22px">${r.kort[i][1].toLocaleString('sv-SE')} <small>${L.e}</small></span></div>`).join('')}</div>` + (Object.keys(sv).length ? P(r.pek.length ? `Allt rätt: ${E(r.pek.join(', '))}` : 'Ingen hade allt rätt.', 'b') : P('Tryck på dem som hade allt rätt.', 'b') + spvalg('pek', r.pek)), fot: knapp('Ge poäng', 'fell') };
     },

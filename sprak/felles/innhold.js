@@ -34,7 +34,7 @@ module.exports = (kode, ordbok, oppsett = {}) => {
   let tema; const tl = []; for (const l of del('TALL', 80)) { if (l[0] === '=') { tema = l === '=' ? undefined : T(l.slice(1)); continue; } const [v, q, e = '', om = ''] = l.split('|'); tl.push([q, tall(v), e, om, tema]); } fyll('TALL', tl);
   fyll('FAKTA', rader('FAKTA', [3, 4], 50).map(([q, a, g, om]) => { if (!q.includes('____') || g.split(';').length !== 3) feil.push('FAKTA: ' + q); return [q, a, g.split(';'), om || '']; }));
   U.push(`for (const [q, a, g, om] of FAKTA) QUIZ.push([${js(T('Visste du?'))}, 2, q.replace('____', '…'), a, om, g]);`);
-  sett('LISTER', rader('LISTER', [7, 7], 8).map(([t, sp, mer, mindre, e, f, l]) => ({ t: T(t), sp, mer, mindre, e, f, l: l.split(';').map(x => { const i = x.lastIndexOf('='); return [x.slice(0, i), tall(x.slice(i + 1))]; }) })));
+  sett('LISTER', rader('LISTER', [7, 7], 8).map(([t, sp, mer, mindre, e, f, l]) => ({ t: T(t), sp: /^(er |har |ligger )/.test(sp) ? T(sp) : sp, mer, mindre, e, f, l: l.split(';').map(x => { const i = x.lastIndexOf('='); return [x.slice(0, i), tall(x.slice(i + 1))]; }) })));
   const varianter = {}; fyll('HINT', rader('HINT', [6, 6], 40).map(([s, ...h]) => { const [a, ...v] = s.split(','); if (v.length) varianter[a] = v; return [a, h]; })); U.push(`Object.assign(HINTVAR, ${js(varianter)});`);
   fyll('FELLES', rader('FELLES', [2, 3], 35).map(([l, b, om]) => { const d = l.split(','); if (d.length !== 4) feil.push('FELLES: ' + l); return om ? [d, b, om] : [d, b]; }));
   // Land

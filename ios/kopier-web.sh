@@ -14,6 +14,7 @@ cp "$ios"/web/* "$ut/"
 sider=index.html
 for s in "$rot"/sprak/*/; do
   s=$(basename "$s")
+  [ -f "$rot/$s.html" ] || continue # sprak/felles er ikke et språk
   cp -R "$rot/$s" "$ut/$s"
   sider="$sider $s.html"
 done

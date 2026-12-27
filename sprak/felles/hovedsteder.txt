@@ -1,0 +1,185 @@
+# landkode|en|sv|da|fi|nl|de|fr|es|it|pl|el|tr. Tomt felt betyr samme som engelsk
+AF|Kabul|||||||||Kabul|Καμπούλ|Kâbil
+AL|Tirana|||||||||Tirana|Τίρανα|Tiran
+DZ|Algiers|Alger|Algier|Alger||Algier|Alger|Argel|Algeri|Algier|Αλγέρι|Cezayir
+AD|Andorra la Vella|||||||||Andora|Ανδόρρα λα Βέλια|
+AO|Luanda||||||||||Λουάντα|
+AG|Saint John’s||||||||||Σεντ Τζονς|
+AR|Buenos Aires||||||||||Μπουένος Άιρες|
+AM|Yerevan|Jerevan|Jerevan|Jerevan|Jerevan|Jerewan|Erevan|Ereván|Erevan|Erywań|Ερεβάν|Erivan
+AZ|Baku||||Bakoe||Bakou|Bakú|||Μπακού|Bakü
+AU|Canberra||||||||||Καμπέρα|Kanberra
+BS|Nassau||||||||||Νασσάου|
+BH|Manama|||||||||Manama|Μανάμα|
+BD|Dhaka|||||||Daca|Dacca|Dhaka|Ντάκα|Dakka
+BB|Bridgetown||||||||||Μπρίτζταουν|
+BY|Minsk||||||||||Μινσκ|
+BE|Brussels|Bryssel|Bruxelles|Bryssel|Brussel|Brüssel|Bruxelles|Bruselas|Bruxelles|Bruksela|Βρυξέλλες|Brüksel
+BZ|Belmopan|||||||Belmopán|||Μπελμοπάν|
+BJ|Porto-Novo||||||||||Πόρτο Νόβο|
+BT|Thimphu|||||||Thimphu|||Θίμφου|
+BA|Sarajevo|||||||||Sarajewo|Σαράγεβο|Saraybosna
+BW|Gaborone||||||||||Γκαμπορόνε|
+BR|Brasília|||||||Brasilia|Brasilia|Brasília|Μπραζίλια|Brasília
+BN|Bandar Seri Begawan||||||||||Μπαντάρ Σερί Μπεγκαουάν|
+BG|Sofia|||||||||Sofia|Σόφια|Sofya
+BF|Ouagadougou|||||||||Wagadugu|Ουαγκαντούγκου|Vagadugu
+BI|Gitega||||||||||Γκιτέγκα|
+CA|Ottawa||||||||||Οτάβα|
+CL|Santiago|||||||||Santiago|Σαντιάγο|
+CO|Bogotá||||||||||Μπογκοτά|
+CR|San José||||||||||Σαν Χοσέ|
+CU|Havana|Havanna|||Havana|Havanna|La Havane|La Habana|L’Avana|Hawana|Αβάνα|Havana
+DK|Copenhagen|Köpenhamn|København|Kööpenhamina|Kopenhagen|Kopenhagen|Copenhague|Copenhague|Copenaghen|Kopenhaga|Κοπεγχάγη|Kopenhag
+AE|Abu Dhabi||||||Abou Dabi|Abu Dabi||Abu Zabi|Άμπου Ντάμπι|Abu Dabi
+CD|Kinshasa||||||||||Κινσάσα|Kinşasa
+DO|Santo Domingo||||||Saint-Domingue||||Άγιος Δομίνικος|
+CF|Bangui||||||||||Μπανγκί|
+DJ|Djibouti|||||Dschibuti||Yibuti|Gibuti|Dżibuti|Τζιμπουτί|Cibuti
+DM|Roseau||||||||||Ροζό|
+EC|Quito||||||||||Κίτο|
+EG|Cairo|Kairo|Kairo|Kairo|Caïro|Kairo|Le Caire|El Cairo|Il Cairo|Kair|Κάιρο|Kahire
+GQ|Malabo||||||||||Μαλάμπο|
+SV|San Salvador||||||||||Σαν Σαλβαδόρ|
+CI|Yamoussoukro|||||||||Jamusukro|Γιαμουσουκρό|
+ER|Asmara||||||||||Ασμάρα|
+EE|Tallinn||||||||||Ταλίν|
+ET|Addis Ababa|Addis Abeba|Addis Abeba|Addis Abeba|Addis Abeba|Addis Abeba|Addis-Abeba|Adís Abeba|Addis Abeba|Addis Abeba|Αντίς Αμπέμπα|Addis Ababa
+FJ|Suva||||||||||Σούβα|
+PH|Manila||||||Manille||||Μανίλα|
+FI|Helsinki|Helsingfors||Helsinki|||||||Ελσίνκι|
+FR|Paris|||Pariisi|Parijs|||París|Parigi|Paryż|Παρίσι|
+GA|Libreville||||||||||Λιμπρεβίλ|
+GM|Banjul||||||||||Μπαντζούλ|
+GE|Tbilisi||||||Tbilissi|Tiflis|||Τιφλίδα|Tiflis
+GH|Accra|||||||Acra||Akra|Άκρα|Akra
+GD|St. George’s||||||||||Σεντ Τζορτζ|
+GT|Guatemala City|Guatemala City|Guatemala By|Guatemala|Guatemala-Stad|Guatemala-Stadt|Guatemala|Ciudad de Guatemala|Città del Guatemala|Gwatemala|Πόλη της Γουατεμάλας|Guatemala
+GN|Conakry|||||||||Konakry|Κόνακρι|Konakri
+GW|Bissau||||||||||Μπισάου|
+GY|Georgetown||||||||||Τζόρτζταουν|
+HT|Port-au-Prince|||||||Puerto Príncipe||Port-au-Prince|Πορτ-ο-Πρενς|
+GR|Athens|Aten|Athen|Ateena|Athene|Athen|Athènes|Atenas|Atene|Ateny|Αθήνα|Atina
+HN|Tegucigalpa||||||||||Τεγουσιγκάλπα|
+IN|New Delhi|||||||||Nowe Delhi|Νέο Δελχί|Yeni Delhi
+ID|Jakarta|||||||Yakarta|Giacarta|Dżakarta|Τζακάρτα|Cakarta
+IQ|Baghdad|Bagdad|Bagdad|Bagdad|Bagdad|Bagdad|Bagdad|Bagdad||Bagdad|Βαγδάτη|Bağdat
+IR|Tehran|Teheran|Teheran|Teheran|Teheran|Teheran|Téhéran|Teherán|Teheran|Teheran|Τεχεράνη|Tahran
+IE|Dublin|||||||Dublín|Dublino||Δουβλίνο|
+IS|Reykjavik|Reykjavik|Reykjavik|Reykjavik|Reykjavik|Reykjavik|Reykjavik|Reikiavik||Reykjavík|Ρέικιαβικ|Reykjavik
+IT|Rome|Rom|Rom|Rooma||Rom||Roma|Roma|Rzym|Ρώμη|Roma
+JM|Kingston||||||||||Κίνγκστον|
+JP|Tokyo||||Tokio|Tokio||Tokio||Tokio|Τόκιο|
+YE|Sanaa||||||||||Σαναά|Sana
+JO|Amman|||||||||Amman|Αμμάν|
+KH|Phnom Penh||||||||||Πνομ Πεν|
+CM|Yaoundé|||||||||Jaunde|Γιαουντέ|
+CV|Praia||||||||||Πράια|
+KZ|Astana|||||||Astaná|||Αστάνα|
+KE|Nairobi||||||||||Ναϊρόμπι|
+CN|Beijing|Peking|||Peking|Peking|Pékin|Pekín|Pechino|Pekin|Πεκίνο|Pekin
+KG|Bishkek|Bisjkek|Bisjkek|Biškek|Bisjkek|Bischkek|Bichkek|Biskek||Biszkek|Μπισκέκ|Bişkek
+KI|South Tarawa|Södra Tarawa|Sydtarawa|Etelä-Tarawa|Zuid-Tarawa|Süd-Tarawa|Tarawa-Sud|Tarawa Sur|Tarawa Sud|Tarawa Południowa|Νότια Ταράουα|Güney Tarawa
+KM|Moroni||||||||||Μορόνι|
+HR|Zagreb||||||||||Ζάγκρεμπ|
+KW|Kuwait City|Kuwait City|Kuwait City|Kuwait|Koeweit-Stad|Kuwait-Stadt|Koweït|Kuwait|Madinat al-Kuwait|Kuwejt|Πόλη του Κουβέιτ|Kuveyt
+CY|Nicosia|||||||||Nikozja|Λευκωσία|Lefkoşa
+LA|Vientiane|||||||||Wientian|Βιεντιάν|
+LV|Riga|||||||||Ryga|Ρίγα|
+LS|Maseru||||||||||Μασερού|
+LB|Beirut||||Beiroet||Beyrouth|||Bejrut|Βηρυτός|Beyrut
+LR|Monrovia||||||||||Μονρόβια|
+LY|Tripoli|||||Tripolis||Trípoli||Trypolis|Τρίπολη|Trablus
+LI|Vaduz||||||||||Βαντούζ|
+LT|Vilnius|||||||||Wilno|Βίλνιους|
+LU|Luxembourg|Luxemburg||Luxemburg|Luxemburg|Luxemburg||Luxemburgo|Lussemburgo|Luksemburg|Λουξεμβούργο|Lüksemburg
+MG|Antananarivo||||||||||Ανταναναρίβο|
+MW|Lilongwe||||||||||Λιλόνγκουε|
+MY|Kuala Lumpur||||||||||Κουάλα Λουμπούρ|
+MV|Malé||||||||||Μαλέ|
+ML|Bamako||||||||||Μπαμάκο|
+MT|Valletta||||||La Valette|La Valeta|La Valletta||Βαλέτα|
+MA|Rabat||||||||||Ραμπάτ|
+MH|Majuro||||||||||Ματζούρο|
+MR|Nouakchott|||||||||Nawakszut|Νουακσότ|
+MU|Port Louis||||||||||Πορτ Λούις|
+MX|Mexico City|Mexico City|Mexico City|México|Mexico-Stad|Mexiko-Stadt|Mexico|Ciudad de México|Città del Messico|Meksyk|Πόλη του Μεξικού|Meksiko
+FM|Palikir||||||||||Παλικίρ|
+MD|Chisinau|||||||||Kiszyniów|Κισινάου|Kişinev
+MC|Monaco|||||||||Monako|Μονακό|Monako
+MN|Ulaanbaatar|Ulan Bator|||Ulaanbaatar|Ulaanbaatar|Oulan-Bator|Ulán Bator|Ulan Bator|Ułan Bator|Ουλάν Μπατόρ|Ulan Batur
+ME|Podgorica||||||||||Ποντγκόριτσα|
+MZ|Maputo||||||||||Μαπούτο|
+MM|Naypyidaw||||||||||Νεπιντό|
+NA|Windhoek||||||||||Βίντχουκ|
+NL|Amsterdam|||||||Ámsterdam|||Άμστερνταμ|
+NP|Kathmandu||||||Katmandou|Katmandú||Katmandu|Κατμαντού|Katmandu
+NZ|Wellington||||||||||Ουέλινγκτον|
+NI|Managua||||||||||Μανάγκουα|
+NE|Niamey||||||||||Νιαμέι|
+NG|Abuja|||||||||Abudża|Αμπούτζα|Abuja
+KP|Pyongyang|||||||||Pjongjang|Πιονγιάνγκ|
+MK|Skopje||||||||||Σκόπια|Üsküp
+NO|Oslo||||||||||Όσλο|
+OM|Muscat|Muskat|||Masqat|Maskat|Mascate|Mascate|Mascate|Maskat|Μουσκάτ|Maskat
+PK|Islamabad||||||||||Ισλαμαμπάντ|
+PA|Panama City|Panama City|Panama By|Panamá|Panama-Stad|Panama-Stadt|Panama|Ciudad de Panamá|Panama|Panama|Πόλη του Παναμά|Panama
+PG|Port Moresby||||||||||Πορτ Μόρεσμπι|
+PY|Asunción||||||||||Ασουνσιόν|
+PE|Lima||||||||||Λίμα|
+PL|Warsaw|Warszawa|Warszawa|Varsova|Warschau|Warschau|Varsovie|Varsovia|Varsavia|Warszawa|Βαρσοβία|Varşova
+PT|Lisbon|Lissabon|Lissabon|Lissabon|Lissabon|Lissabon|Lisbonne|Lisboa|Lisbona|Lizbona|Λισαβόνα|Lizbon
+QA|Doha||||||||||Ντόχα|
+CG|Brazzaville||||||||||Μπραζαβίλ|
+RO|Bucharest|Bukarest|Bukarest|Bukarest|Boekarest|Bukarest|Bucarest|Bucarest|Bucarest|Bukareszt|Βουκουρέστι|Bükreş
+RU|Moscow|Moskva|Moskva|Moskova|Moskou|Moskau|Moscou|Moscú|Mosca|Moskwa|Μόσχα|Moskova
+RW|Kigali||||||||||Κιγκάλι|
+KN|Basseterre||||||||||Μπαστέρ|
+SB|Honiara||||||||||Χονιάρα|
+WS|Apia||||||||||Άπια|
+SA|Riyadh|Riyadh|Riyadh|Riad|Riyad|Riad|Riyad|Riad|Riad|Rijad|Ριάντ|Riyad
+SN|Dakar||||||||||Ντακάρ|
+RS|Belgrade|Belgrad|Beograd|Belgrad|Belgrado|Belgrad||Belgrado|Belgrado|Belgrad|Βελιγράδι|Belgrad
+SC|Victoria||||||||||Βικτόρια|
+SL|Freetown||||||||||Φρίταουν|
+SG|Singapore|||||Singapur|Singapour|Singapur||Singapur|Σιγκαπούρη|Singapur
+SK|Bratislava|||||||||Bratysława|Μπρατισλάβα|
+SI|Ljubljana|||||||||Lublana|Λιουμπλιάνα|
+SO|Mogadishu|Mogadishu|Mogadishu|Mogadishu|Mogadishu|Mogadischu|Mogadiscio|Mogadiscio|Mogadiscio|Mogadiszu|Μογκαντίσου|Mogadişu
+ES|Madrid||||||||||Μαδρίτη|
+LC|Castries||||||||||Κάστρις|
+VC|Kingstown||||||||||Κίνγκσταουν|
+GB|London|||Lontoo|Londen||Londres|Londres|Londra|Londyn|Λονδίνο|Londra
+SD|Khartoum|||||Khartum||Jartum||Chartum|Χαρτούμ|Hartum
+SR|Paramaribo||||||||||Παραμαρίμπο|
+CH|Bern||||||Berne|Berna|Berna|Berno|Βέρνη|
+SE|Stockholm|||Tukholma||||Estocolmo|Stoccolma|Sztokholm|Στοκχόλμη|
+SY|Damascus|Damaskus|Damaskus|Damaskos||Damaskus|Damas|Damasco|Damasco|Damaszek|Δαμασκός|Şam
+KR|Seoul|||Soul|||Séoul|Seúl|Seul|Seul|Σεούλ|Seul
+SS|Juba|||||||||Dżuba|Τζούμπα|
+TJ|Dushanbe|Dusjanbe|Dusjanbe|Dušanbe|Doesjanbe|Duschanbe|Douchanbé|Dusambé||Duszanbe|Ντουσανμπέ|Duşanbe
+TZ|Dodoma||||||||||Ντοντόμα|
+TH|Bangkok||||||||||Μπανγκόκ|
+TG|Lomé||||||||||Λομέ|
+TO|Nukuʻalofa||||||||||Νουκουαλόφα|
+TT|Port of Spain|||||||Puerto España||Port-of-Spain|Πορτ οφ Σπέιν|
+TD|N’Djamena|||||||||Ndżamena|Ντζαμένα|
+CZ|Prague|Prag|Prag|Praha|Praag|Prag||Praga|Praga|Praga|Πράγα|Prag
+TN|Tunis|||Tunis|||Tunis|Túnez|Tunisi||Τύνιδα|Tunus
+TM|Ashgabat|Asjgabat|Asjgabat|Ašgabat|Asjchabad|Aschgabat|Achgabat|Asjabad||Aszchabad|Ασγκαμπάτ|Aşkabat
+TV|Funafuti||||||||||Φουναφούτι|
+TR|Ankara||||||||||Άγκυρα|
+DE|Berlin|||Berliini|Berlijn|||Berlín|Berlino||Βερολίνο|
+UG|Kampala||||||||||Καμπάλα|
+UA|Kyiv|||Kiova||Kyjiw|||Kiev|Kijów|Κίεβο|Kiev
+HU|Budapest||||Boedapest||||Budapest|Budapeszt|Βουδαπέστη|Budapeşte
+UY|Montevideo||||||||||Μοντεβιδέο|
+US|Washington D.C.|||||||||Waszyngton|Ουάσινγκτον|
+UZ|Tashkent|Tasjkent|Tasjkent|Taškent|Tasjkent|Taschkent|Tachkent|Taskent||Taszkent|Τασκένδη|Taşkent
+VU|Port Vila||||||||||Πορτ Βίλα|
+VE|Caracas||||||||||Καράκας|Karakas
+VN|Hanoi||||||Hanoï|Hanói||Hanoi|Ανόι|
+ZM|Lusaka||||||||||Λουσάκα|
+ZW|Harare||||||||||Χαράρε|
+TL|Dili||||||||||Ντίλι|
+AT|Vienna|Wien|Wien|Wien|Wenen|Wien|Vienne|Viena|Vienna|Wiedeń|Βιέννη|Viyana

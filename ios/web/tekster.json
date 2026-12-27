@@ -64,5 +64,16 @@
   "kopier": "Adresse kopieren",
   "lukk": "Schließen",
   "vent": "Tippe auf dem Handy auf „Auf dem TV zeigen“"
+ },
+ "fr": {
+  "nettTittel": "Fasit ne trouve pas les autres téléphones",
+  "nett": "Active « Réseau local » pour Fasit dans Réglages, et le salon fonctionnera.",
+  "aapneInnst": "Ouvrir Réglages",
+  "ikkeNaa": "Pas maintenant",
+  "postTittel": "Aucune app de mail trouvée",
+  "post": "Écris à {0}",
+  "kopier": "Copier l’adresse",
+  "lukk": "Fermer",
+  "vent": "Touche « Afficher sur la télé » sur ton téléphone"
  }
 }

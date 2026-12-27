@@ -1,0 +1,2192 @@
+// Polske spørsmål og kort. Listene er skrevet for språket, ikke oversatt ord for ord
+>HVEM
+Kto najkrócej przetrwałby samotnie na bezludnej wyspie?
+Kto pisze „już jadę”, leżąc jeszcze w łóżku?
+Kto nabrałby się na oczywiście fałszywego SMS-a?
+Kto zasłynie z czegoś zupełnie bezużytecznego?
+Kto ma najwięcej nieprzeczytanych wiadomości?
+Kto zgubiłby się z mapą w ręku?
+Kto śmieje się pierwszy, gdy trzeba zachować powagę?
+Kto wygadałby się z mandatu?
+Kto po cichu googluje odpowiedź?
+Kto byłby fatalnym premierem?
+Kto zawsze pierwszy siada do stołu?
+Kto ma najwięcej otwartych kart w telefonie?
+Kto wzruszyłby się na reklamie?
+Kto wygrałby kłótnię ze ścianą?
+Kto kupił coś, czego nigdy nie użył?
+Kto zgłosiłby się na lot na Marsa?
+Kto najlepiej dochowuje tajemnicy?
+Kto zgłosiłby się do reality show?
+Kto robi z kataru wielką tragedię?
+Kto pierwszy zasypia przy filmie?
+Kto założyłby zespół, nie umiejąc grać?
+Kto ma najdziwniejszy gust muzyczny?
+Kto najdłużej wytrzymałby bez telefonu?
+Kto najwięcej rozmawia ze zwierzętami?
+Kto zapomniałby o własnych urodzinach?
+Kto pakuje za dużo na jeden weekend?
+Kto najpierw czyta instrukcję?
+Kto doczeka się kiedyś własnego pomnika?
+Kto byłby najlepszym sabotażystą?
+Kto najczęściej fotografuje jedzenie?
+Kto przegrałby w szachy z dziesięciolatkiem?
+Kto najgłośniej protestuje przy odpowiedziach?
+>OPPDRAG
+Powiedz alfabet od tyłu, od L do A, bez błędu.
+Stój na jednej nodze i wymień dziesięć stolic.
+Opowiedz dowcip, który w 30 sekund rozśmieszy choć jedną osobę.
+Narysuj sędziego z zamkniętymi oczami tak, żeby reszta go rozpoznała.
+Komentuj to, co robi osoba obok, jakby to był finał mistrzostw świata.
+Mów przez 30 sekund o sucharach bez „yyy” i bez przerwy.
+Wymień siedem zwierząt na literę K w 30 sekund.
+Spraw, żeby ktoś ziewnął w ciągu minuty.
+Poprowadź bardzo poważne wiadomości o tym, co leży na stole.
+Wyklaskuj rytm znanej piosenki, aż ktoś ją rozpozna.
+Powiedz trzy razy „król Karol kupił królowej Karolinie korale koloru koralowego” bez błędu i bez śmiechu.
+Utrzymaj łyżkę na nosie przez dziesięć sekund.
+Sprzedaj sędziemu zwykły widelec w 30 sekund.
+Wymień osiem krajów Europy razem ze stolicami.
+Chodź jak trzy różne zwierzęta. Reszta musi zgadnąć wszystkie.
+Odliczaj od 50 w dół co trzy, jak najdalej, bez błędu.
+Zachowaj powagę przez 30 sekund, gdy inni próbują cię rozśmieszyć.
+Wymyśl rym do imienia każdej osoby przy stole.
+Powtórz od tyłu zdanie z ośmiu słów, które wymyśli sędzia.
+Zbuduj z pięciu przedmiotów wieżę, która postoi dziesięć sekund.
+>OPPDRAG_MER
+Przeczytaj swoją ostatnią wiadomość dramatycznym głosem.
+Niech reszta napisze twój status, ale go nie publikuj.
+Wygłoś mowę obrończą w sprawie swojego najgorszego nawyku.
+Zrób reklamę osoby, która siedzi po twojej prawej.
+Zadzwoń do kogoś i zaśpiewaj „Sto lat”, nawet jeśli nikt nie ma urodzin.
+--
+Wymyśl taniec, nazwij go i naucz go wszystkich w 60 sekund.
+Wygłoś mowę weselną dla dwóch przedmiotów ze stołu.
+Bądź DJ-em przez 30 sekund, używając tylko ust.
+Spraw, żeby cały pokój zaśpiewał jeden refren.
+Naśladuj kogoś z obecnych. Reszta ma zgadnąć, kto to.
+--
+Wypróbuj swój najgorszy tekst na podryw na lampie.
+Napisz profil randkowy osobie naprzeciwko i przeczytaj go na głos.
+Opowiedz o swojej najgorszej randce w dokładnie 30 sekund.
+Patrz przeciwnikowi w oczy przez 30 sekund bez śmiechu.
+>FORKLAR
+Titanic
+Kraina lodu
+Harry Potter
+Władca Pierścieni
+Mary Poppins
+Król Lew
+Park Jurajski
+James Bond
+Gwiezdne wojny
+Kevin sam w domu
+Seksmisja
+Shrek
+Kopciuszek
+Czarnoksiężnik z krainy Oz
+Alicja w Krainie Czarów
+Spider-Man
+Pinokio
+Miś
+Gdzie jest Nemo?
+Bohemian Rhapsody
+Cicha noc
+Małgośka
+Dziwny jest ten świat
+Dancing Queen
+Usain Bolt
+Adam Małysz
+Neil Armstrong
+Święty Mikołaj
+Mikołaj Kopernik
+Batman
+Czerwony Kapturek
+Kaczor Donald
+Napoleon
+Kleopatra
+Koziołek Matołek
+Charlie i fabryka czekolady
+Minecraft
+Mario Kart
+Bolek i Lolek
+Dentysta
+>TABLA
+Titanic
+Lądowanie na Księżycu
+Ostatnia Wieczerza
+Bitwa pod Grunwaldem
+Rzut karny w finale mistrzostw świata
+Trzy małe świnki
+Kevin sam w domu
+Wesele, na którym wszystko idzie źle
+Rodzinna kolacja wigilijna
+Pasażerowie samolotu w turbulencjach
+Kopciuszek przymierza pantofelek
+Rodzinne zdjęcie z 1890 roku
+Meta maratonu
+Pierwszy dzień szkoły
+Turyści, którzy podpierają Krzywą Wieżę w Pizie
+>LYD
+Ekspres do kawy
+Mewa
+Piła łańcuchowa
+Budzik
+Krowa
+Pociąg
+Popcorn
+Odkurzacz
+Koń
+Chrapanie
+Helikopter
+Dzwonek do drzwi
+Dwa kłócące się koty
+Deszcz
+Fajerwerki
+Traktor
+Niemowlę
+Suszarka do włosów
+Sowa
+Samochód wyścigowy
+Duch
+Maszyna do pisania
+Guma do żucia
+Świnia
+Rower
+Winda
+Bęben
+Komar
+Piła
+Bańki mydlane
+Owca
+Wiertło dentystyczne
+>HENT
+Przynieście coś, co pokazuje was na odwrót|Lustro
+Przynieście coś, co ma zęby, ale nie gryzie|Grzebień albo piła
+Przynieście coś, co ma ucho, ale nic nie słyszy|Kubek
+Przynieście coś, co z wiekiem robi się krótsze|Świeca albo ołówek
+Przynieście coś, co ma grzbiet, ale nie ma nóg|Książka
+Przynieście coś pełnego dziur, co mimo to trzyma wodę|Gąbka
+Przynieście coś z czterema rogami, zrobionego dla głowy|Poduszka
+Przynieście coś, co kiedyś było drzewem|Papier, ołówek albo coś z drewna
+Przynieście coś ząbkowanego, co pasuje tylko do jednego zamka|Klucz
+Przynieście coś zrobionego w Chinach|Sprawdźcie etykietę
+Przynieście coś starszego niż wszyscy obecni|Musicie uzasadnić
+Przynieście coś, co mierzy, ale nie jest zegarem|Linijka, termometr albo waga
+Przynieście coś, co ma język i chodzi po ulicy|But
+Przynieście coś niebieskiego i okrągłego, czego się nie je|Decyduje sędzia
+Przynieście coś na literę Ż, Ł lub Ś|Nazwy marek też się liczą
+Przynieście coś, na czym jest dokładnie dwanaście takich samych rzeczy|Na przykład zegar
+>OMVENDT
+Tylko we wtorki
+Cztery, ale tylko w deszczu
+Bo sąsiad to widział
+Pod kanapą
+Nie, to była koza
+Około dwóch tysięcy złotych
+Zapytaj mamę
+Jest napisane drobnym drukiem
+Z odrobiną chrzanu
+1410
+Tylko na wstecznym
+Ten po lewej
+Nigdy w wannie
+Dwa razy dziennie
+Premier
+W Radomiu to zupełnie normalne
+>KJENNER
+Jakiej najdziwniejszej rzeczy się boisz?
+Jakie danie możesz jeść codziennie przez rok?
+Co kupisz najpierw, jeśli wygrasz milion?
+Jaką supermoc wybierasz?
+Jakiej aplikacji używasz najczęściej?
+Dokąd jedziesz, jeśli możesz wyruszyć jutro?
+Jaki dźwięk najbardziej cię denerwuje?
+Jaki był twój wymarzony zawód w dzieciństwie?
+Której piosenki znasz cały tekst?
+Do jakiego zwierzęcia najbardziej pasujesz?
+Z czego masz w tym roku największą satysfakcję?
+Co ratujesz najpierw, gdy pali się dom?
+Jaka jest twoja ulubiona pora roku?
+Jaki masz najlepszy sposób, żeby nie zmywać?
+Z jaką sławną osobą chcesz zjeść kolację?
+Co ostatnio naprawdę cię rozśmieszyło?
+>HVISKE
+Ile rogów mają razem trzy kwadraty i jeden trójkąt?|15
+Jaka litera jest dwa miejsca po P w alfabecie łacińskim?|R
+Ile nóg mają razem dwa koty i jedna kura?|Dziesięć
+Jaki kolor powstaje z niebieskiego i żółtego?|Zielony
+Jaki miesiąc jest cztery miesiące po marcu?|Lipiec
+Ile minut ma półtorej godziny?|90
+Jakie zwierzę mówi „kwa, kwa” i pływa po stawie?|Kaczka
+Jaki dzień jest trzy dni po sobocie?|Wtorek
+Ile kół mają razem dwa samochody i rower trójkołowy?|11
+Jaka jest stolica kraju w kształcie buta?|Rzym
+>SKATT
+skarpetkę, której nikt nie ma na nodze
+coś żółtego
+łyżeczkę
+książkę z liczbą w tytule
+ładowarkę
+coś, co ładnie pachnie
+magnes z lodówki
+coś na kółkach
+>FORBUDT
+tak
+nie
+ja
+okej
+co
+no
+>TABU
+„tak” i „nie”
+„tak”, „nie” i „ja”
+„yyy” i „no”
+wszystkie liczby
+imiona obecnych
+słowa na literę S
+>EDER
+Przysięgam mówić prawdę, zmyślać tylko wtedy, gdy warto, i nigdy nie mówić „przecież wiem” po przeczytaniu rozwiązania.
+Przysięgam na honor i na ostatni kawałek pizzy, że będę przegrywać z godnością i wygrywać bez litości.
+Nie będę googlować, podpowiadać ani zrzucać winy na drużynę. Przynajmniej nie na głos.
+Uznaję, że sędzia zawsze ma rację, zwłaszcza gdy się myli.
+Obiecuję głośno protestować, śmiać się z siebie i nie uciekać do kuchni, gdy przyjdzie moja kolej.
+Wiem, że wszystko, co dziś powiem, może i zostanie użyte przeciwko mnie na czacie grupowym.
+>DEBATT
+Czy ananas na pizzy powinien być zakazany?
+Czy pierogi ruskie można jeść na słodko?
+Czy własne urodziny powinny być dniem wolnym?
+Czy można wziąć ostatni kawałek ciasta bez pytania?
+Czy koty są lepsze od psów?
+Czy zmywa się przed deserem, czy po nim?
+Czy ozdoby świąteczne mogą wisieć cały rok?
+Czy majonez pasuje do wszystkiego?
+Czy papier toaletowy powinien zwisać od przodu?
+Czy należy znieść prace domowe?
+Czy woda jest mokra?
+Czy mleko wlewa się przed płatkami?
+Czy skarpetki do sandałów są w porządku?
+Czy pierwsze było jajko, czy kura?
+--
+Czy można czytać cudze wiadomości, jeśli leżą na widoku?
+Czy na randce płaci ten, kto zaprasza?
+Czy można iść do kina samemu w sobotni wieczór?
+Czy można wyjść z grupy bez wyjaśnienia?
+Czy gorzej przyjść za późno, czy za wcześnie?
+Czy trzeba powiedzieć znajomym, że fałszują?
+Czy wiadomość głosowa dłuższa niż minuta to przestępstwo?
+--
+Czy można wyjść z imprezy bez pożegnania?
+Czy karaoke powinno być obowiązkowe?
+Czy kac to dobra wymówka, żeby odwołać plany?
+Czy DJ musi grać na życzenie?
+Czy lepiej śpiewać niż tańczyć?
+--
+Czy można przyjaźnić się z byłą lub byłym?
+Czy można spotykać się z dwiema osobami naraz?
+Czy trzeba googlować kogoś przed randką?
+Czy obejrzenie następnego odcinka bez drugiej połówki to zdrada?
+Czy trzeba powiedzieć, że nic z tego, czy wystarczy zniknąć?
+>LINEUP
+wróciłby z kursu ceramiki z bezkształtną bryłą
+najdłużej przetrwałby na bezludnej wyspie
+zaprzyjaźniłby się z niedźwiedziem
+zgubiłby się w IKEI
+ma teraz najwięcej rzeczy w kieszeniach
+zapomniałby o własnych urodzinach
+wygrałby „MasterChefa”
+pierwszy odpadłby z „Tańca z gwiazdami”
+śmiałby się na filmowym pogrzebie
+mówi do zwierząt, jakby odpowiadały
+najdłużej wybiera smak lodów
+przekonałby nauczycieli, żeby znieśli prace domowe
+zasypia w kinie
+mógłby mieć tajnego bliźniaka
+czyta instrukcję dopiero na końcu
+odpowiedziałby „wzajemnie” kelnerowi, który mówi „smacznego”
+ma najwięcej niepotrzebnych zrzutów ekranu
+wygrałby zawody w drzemce
+je z cudzego talerza i przysięga, że nie jest głodny
+ma najlepszy gniewny głos
+wzruszyłby się na reklamie
+najdłużej wytrzymałby bez telefonu
+najostrożniej rozpakowuje prezenty
+mówi „to ja się zbieram” i zostaje jeszcze godzinę
+ma najwięcej jedzenia w plecaku
+przygarnąłby gołębia
+przegrałby z kotem w patrzenie sobie w oczy
+byłby najlepszym nauczycielem
+byłby najgorszym szpiegiem
+odmachuje, gdy ktoś macha do kogoś innego
+ma najwięcej rzeczy rozpoczętych i porzuconych
+nacisnąłby guzik z napisem „Nie naciskać”
+nazwałby gwiazdę na cześć ciastka
+utknąłby w drzwiach obrotowych
+śmieje się z własnego dowcipu przed puentą
+wygrałby w komórki do wynajęcia za wszelką cenę
+stałby pierwszy w kolejce po darmowe próbki
+ma plan na wypadek inwazji zombie
+przeprosiłby latarnię
+zabrałby grę planszową na bezludną wyspę
+--
+odpisuje „już jadę” spod prysznica
+nagrałby podcast, o który nikt nie prosił
+doprowadziłby do wyrzucenia was z escape roomu
+kłóci się z nawigacją
+ma 4000 nieprzeczytanych maili
+zapisuje się na maraton i żałuje następnego dnia
+sprzedałby piasek na Saharze
+wysyła wiadomość o kimś właśnie tej osobie
+googluje objawy i pisze testament
+zostanie influencerem od czegoś bardzo dziwnego
+pokłóciłby się z burmistrzem
+kupuje łódkę, choć nie umie żeglować
+najdłużej pisze słowo „ok”
+zbiera pochwały za cudzy pomysł
+ma najdłuższą listę wymówek
+daje pogodzie jedną gwiazdkę na pięć
+zna hasła wszystkich
+kłóci się z kasą samoobsługową
+przeczytał cały czat i nie odpisał
+składa wypowiedzenie na pocztówce
+--
+pierwszy tańczy na pustym parkiecie
+o czwartej rano chce kebaba
+przejmuje głośnik bez pytania
+kończy wieczór w domu obcych ludzi
+kilka razy „zgubił” kurtkę
+śpiewa najgłośniej i zna najmniej słów
+wygłasza mowę, o którą nikt nie prosił
+w dziesięć minut poznaje całą imprezę
+filozofuje w kuchni
+mówi „tylko na godzinkę” i wychodzi ostatni
+zakłada nowy czat grupowy w środku nocy
+siłuje się na rękę z obcymi
+budzi się w cudzych butach
+zaprzyjaźnia się z taksówkarzem
+robi wszystkim jajecznicę o północy
+płacze przy ostatniej piosence
+--
+napisałby dziś do byłej lub byłego
+uniknął rachunku dzięki słodkim oczom
+poszedłby do programu randkowego
+ma najciekawszą historię przeglądania
+wziąłby ślub w Las Vegas po tygodniu
+najczęściej czyta i nie odpisuje
+na profilu sympatii dociera aż do 2014 roku
+zapomniałby imienia osoby z randki
+miałby najwięcej dopasowań z najgorszym profilem
+ma tajemnicę, która wszystkich by zszokowała
+użyłby najgorszego tekstu na podryw
+powiedziałby „kocham cię” pierwszy i za wcześnie
+skłamałby o swoim wieku i dałby się złapać
+całował się z największą liczbą osób bez znajomości imienia
+>HVEM_MER
+Kto byłby najgorszy na pierwszej randce?
+Kto najdłużej odpisuje na czacie grupowym?
+Kto ma najbardziej żenującą historię przeglądania?
+Kto sprzedałby znajomych za darmową pizzę?
+Kto najczęściej opowiada tę samą historię?
+Kto pierwszy weźmie ślub?
+Kto byłby najgorszym współlokatorem?
+Kto wydaje najwięcej na niepotrzebne rzeczy?
+Kto ma najlepszą wymówkę na wszystko?
+Kto wyleciałby z pracy pierwszego dnia?
+Kto z największą pewnością daje najgorsze rady?
+Kto najdłużej wytrzymałby bez wifi?
+Kogo rozpoznałby pies policyjny?
+Kto ma najbardziej burzliwe życie?
+Kto przypadkiem zostałby milionerem?
+Kto odwołał plany, żeby zostać w łóżku?
+Kto przeczytałby znaleziony pamiętnik?
+Kto zawsze zapomina oddać pieniądze?
+Kto najgorzej znosi porażki?
+Kto wstąpiłby do sekty dla bufetu?
+--
+Kto pierwszy wychodzi na parkiet?
+Kto zasypia na kanapie przed północą?
+Kto przejmuje muzykę bez pytania?
+Kto wysyła najwięcej wiadomości, których potem żałuje?
+Kto zdradza sekrety po pierwszej w nocy?
+Kto zawsze chce jeszcze jedną kolejkę?
+Kto zgubiłby dziś klucze?
+Kto wygłasza najdłuższe przemówienia?
+Kto tańczy najgorzej, ale z największą radością?
+Kto ma najlepszy ukryty talent na imprezie?
+Kto zaprzyjaźniłby się z ochroniarzem?
+Kto znika bez pożegnania?
+Kto jutro będzie rześki jak skowronek?
+Kto zamówiłby jedzenie dla dziesięciu osób?
+Kto robi się najbardziej szczery późno w nocy?
+Kto poprowadziłby „jedzie pociąg” przez salon?
+--
+Kto był na najgorszej randce?
+Kto wysłałby złą wiadomość do złej osoby?
+Kto całował najbardziej zaskakującą osobę?
+Kto dopasowałby się z własnym szefem?
+Kto ma najbardziej kompromitujące zdjęcia w telefonie?
+Kto wziąłby ślub dla pieniędzy?
+Kto zakochuje się najszybciej?
+Kto ma najgorszy gust w miłości?
+Kto wróciłby do byłej lub byłego?
+Kto flirtuje i nie zauważa tego?
+Kto ma najwięcej sekretów?
+Kto pierwszy wykąpałby się nago?
+Kto ma najlepszy tekst na podryw?
+Kto napisałby najbardziej skandaliczną autobiografię?
+>KJENNER_MER
+Jaki jest twój najgłupszy zakup?
+Kogo z obecnych zabierasz na bezludną wyspę?
+Jaki masz najbardziej irytujący nawyk?
+Co najpierw rzuca się w oczy u osoby po twojej lewej?
+Co w twoim CV mija się z prawdą?
+Jaką najbardziej dziecinną rzecz wciąż robisz?
+Jaką zasadę łamiesz najczęściej?
+Co podobno lubisz, choć to nieprawda?
+--
+Jaka jest twoja imprezowa piosenka?
+Jakie było twoje najgłupsze zdanie na imprezie?
+Jaka była twoja największa wpadka publiczna?
+Co zawsze mówisz, gdy bawisz się aż za dobrze?
+Gdzie przypadkiem zdarzyło ci się zasnąć?
+Jaki jest twój tajny taneczny ruch?
+Jaka była najlepsza impreza twojego życia?
+Co pomaga ci następnego dnia?
+--
+Na co najpierw zwracasz uwagę na randce?
+Jaki jest twój najgorszy tekst na podryw?
+Czego nie wie o tobie żadna była ani żaden były?
+Gdzie był twój pierwszy pocałunek?
+Co sprawia, że uciekasz z randki?
+Jakie było twoje najkrótsze zauroczenie?
+Jaka sławna osoba zawróciła ci w głowie?
+Jaki był twój najdziwniejszy powód rozstania?
+>VITNET
+{n} znika światu z oczu na jeden dzień. Co dzieje się najpierw?|Straszy kogoś|Idzie za darmo do kina|Podsłuchuje pod drzwiami|Śpi cały dzień
+{n} wygrywa milion. Co kupuje najpierw?|Podróż|Coś dla rodziny|Coś niepotrzebnego|Nic, wszystko odkłada
+{n} spotyka w lesie niedźwiedzia. Co robi?|Ucieka|Udaje, że go nie widzi|Rozmawia z nim|Nagrywa go
+Co {n} robi w cyrku?|Poskramia lwy|Rozśmiesza publiczność|Chodzi po linie|Sprzedaje popcorn
+{n} wymyśla nowe święto. Co się świętuje?|Spanie|Jedzenie|Zwierzęta|Siebie, czyli: {n}
+Jaką rolę ma {n} w średniowiecznym mieście?|Rządzi|Rozbawia dwór|Kuje żelazo|Siedzi w lochu
+{n} siedzi w zepsutej windzie. Co się dzieje?|Naciska wszystkie guziki|Zawiera nowe znajomości|Ucina sobie drzemkę|Śpiewa dla zabicia czasu
+{n} dostaje w prezencie smoka. Co się dzieje?|Nadaje mu śmieszne imię|Smok pali kuchnię|Śpią razem|Lata nim rano do pracy
+Co robi {n} w deszczową niedzielę?|Piecze ciasto|Zostaje pod kocem|I tak wychodzi|Sprząta jedną szufladę i się poddaje
+{n} otwiera restaurację. Co jest w menu?|Tylko kanapki|Siedem rodzajów pierogów|Coś nie do wymówienia|Resztki z lodówki
+{n} cofa się w czasie. Dokąd?|Do dinozaurów|Do starożytnego Egiptu|Do zeszłego wtorku, żeby coś naprawić|Do lat 80.
+{n} staje za sterem statku. Co się dzieje?|Trafia na górę lodową|Znajduje skarb|Ma chorobę morską|Na koniec wszyscy śpiewają
+--
+{n} trafia do horroru. Co się dzieje?|Ginie jako pierwsza ofiara|Okazuje się mordercą|Przeżywa do końca|Mówi „rozdzielmy się” i wszystko psuje
+{n} bierze twój telefon na pięć minut. Co robi?|Czyta twoje wiadomości|Zmienia tapetę|Zamawia jedzenie|Pięćdziesiąt selfie
+Dlaczego {n} się spóźnia?|Nie wie, co na siebie włożyć|Wychodzi, gdy impreza już trwa|Po prostu zapomina|Nigdy się nie spóźnia
+{n} zostaje influencerem. O czym jest profil?|O sporcie|O jedzeniu|O narzekaniu|O zwierzaku
+{n} kłóci się w internecie. O co?|O piłkę nożną|O to, jak parzyć kawę|O nieistotny szczegół|Nigdy, {n} tylko czyta
+{n} wprowadza się do ciebie. Co jest problemem?|Brudne naczynia|Muzyka|Znikające jedzenie|Niekończące się prysznice
+{n} jedzie na festiwal. Co idzie nie tak?|Namiot|Pogoda|Jedzenie zostało w domu|Nic, {n} świetnie się bawi
+{n} robi sobie tatuaż. Co to jest?|Zwierzę|Błąd ortograficzny|Pizza|Mały ważny symbol
+--
+Jest trzecia w nocy. Gdzie jest {n}?|Na parkiecie|W kuchni, rozmawia o życiu|W kolejce po kebab|W domu od dziesiątej
+{n} bierze mikrofon na karaoke. Co się dzieje?|Triumf|Odmawia|Śpiewa balladę i płacze|Powtarza piosenkę trzy razy
+Co {n} mówi dzień po imprezie?|„Nigdy więcej”|„Co robimy dzisiaj?”|„Co ja właściwie robię na tych zdjęciach?”|Nic, telefon wyłączony
+Impreza jest w domu, a gospodarzem jest {n}. Co idzie nie tak?|Sąsiedzi się skarżą|Kończy się jedzenie|{n} zasypia przed wszystkimi|Nic, co jest podejrzane
+Jaką rolę ma {n} na imprezie?|Muzyka|Zwierzenia|Gry|Pilnowanie toreb
+{n} znika na godzinę. Gdzie jest?|Śpi w łazience|Na dworze z nowymi znajomymi|Szuka jedzenia|Z kotem
+{n} wygłasza przemówienie. Jak idzie?|Ciągnie się bez końca|Zaskakująco wzruszająco|Jedno słowo|Jest tylko o jednym: {n}
+--
+{n} dostaje dopasowanie z byłą lub byłym. Co się dzieje?|Usuwa aplikację|„Hejjj”|Zrzut ekranu na czat|W piątek znowu są razem
+Osoba z randki nie znosi pizzy. Co robi {n}?|Wychodzi|Dyskutuje dwie godziny|I tak bierze ślub|Udaje, że to w porządku
+Jak {n} kończy nieudaną randkę?|Szczerze|Udaje pilny telefon|Ucieka przez okno w łazience|Z grzeczności siedzi do pierwszej
+Co jest w profilu randkowym? Autorem jest {n}.|Słaby żart|Same zdjęcia psa|Wzrost i nic więcej|Cała autobiografia
+{n} budzi się w nieznanym miejscu. Co robi najpierw?|Szuka spodni|Sprawdza telefon|Robi śniadanie|Wymyka się po cichu
+{n} dostaje przez pomyłkę pikantną wiadomość. Co odpisuje?|Podejmuje grę|„Kto to?”|Pokazuje wszystkim|Blokuje numer
+>TILTALE
+{n} siedzi na ławie oskarżonych za kradzież: …
+Policja łapie na gorącym uczynku. {n} trzyma w ręku …
+W szafie policja znajduje … Właścicielem szafy jest {n}
+{n} zaprzecza, że kiedykolwiek …
+Kilku świadków widzi, jak {n} ucieka z …
+{n} ma zakaz wstępu do supermarketu przez …
+{n} jest na liście poszukiwanych w trzech krajach za …
+{n} broni się tylko jednym zdaniem: …
+Sędzia mdleje, gdy {n} …
+{n} próbuje zapłacić grzywnę za pomocą …
+Kamera monitoringu pokazuje, jak {n} …
+{n} śpi w miejscu publicznym, a obok leży …
+--
+{n} wylatuje z czatu grupowego za …
+Najgorszy prezent, jaki {n} daje znajomym, to …
+{n} traci pracę pierwszego dnia za …
+W pamiętniku {n} pisze …
+{n} ma tatuaż z napisem …
+Gdy nikt nie patrzy, {n} lubi …
+Historia przeglądania mówi wszystko. {n} szuka …
+Sąsiedzi mają dość. {n} codziennie …
+{n} ma tajną kolekcję, a w niej …
+--
+{n} musi opuścić imprezę przez …
+O drugiej w nocy {n} pisze …
+{n} traci głos od …
+W mowie weselnej {n} mówi …
+Ochroniarz ma na osobę {n} jedno określenie: …
+{n} budzi się, a na głowie ma …
+{n} namawia całą imprezę na …
+--
+Związek się kończy. Powód: {n} i …
+Najgorszy tekst na podryw, jakiego używa {n}, to …
+Druga osoba ucieka z randki, gdy {n} …
+Na szafce nocnej {n} zawsze trzyma …
+Była miłość opisuje osobę {n} słowami …
+{n} wylatuje z aplikacji randkowej za …
+{n} rumieni się, gdy ktoś mówi o …
+>FANGE
+Właśnie ktoś cię przyłapał z ostatnim pierogiem
+Udajesz, że to nie ty puszczasz bąka
+Gryziesz cytrynę i mówisz, że jest pyszna
+Widzisz ducha za aparatem
+Rządzisz królestwem, a na stole stoi niewłaściwa zupa
+Próbujesz się nie śmiać na pogrzebie złotej rybki
+Właśnie przypomina ci się włączone żelazko
+Jesteś kotem, który strącił wazon
+Otwierasz prezent i to znowu skarpetki
+Pierwszy raz w życiu wąchasz ser pleśniowy
+Nagrodę dostaje ktoś inny, a ty dalej się uśmiechasz
+Jesteś pomnikiem, który musi kichnąć
+--
+Czytasz wiadomość „musimy porozmawiać”
+Spotykasz nauczyciela na plaży
+Udajesz, że rozumiesz dowcip
+Odkrywasz, że kamera cały czas działa
+Poznajesz cenę mieszkania
+Mówisz kelnerowi „wzajemnie”
+--
+Słyszysz swoją ulubioną piosenkę z drugiego końca sali
+Próbujesz wyglądać poważnie przy rodzicach
+Widzisz się w lustrze o czwartej rano
+Czytasz swoje wczorajsze nocne wiadomości
+Wąchasz mleko następnego ranka
+--
+Spotykasz byłą miłość z kimś nowym
+Osoba z randki wcale nie przypomina zdjęcia
+Ktoś pokazuje zdjęcie, które miało być usunięte
+Zauważasz, że mikrofon był włączony
+Mówisz „ja nigdy tak nie robię”
+>TILSTA
+Zdarza mi się jeść słodycze na śniadanie
+Ze śmiechu poszło mi kiedyś picie nosem
+Mam na koncie wejście do niewłaściwej toalety
+Zdarzyło mi się zrzucić na kogoś winę za bąka
+Zdarzyło mi się zasnąć w kinie
+Mam na koncie złamaną kość
+Zdarzyło mi się udawać chorobę, żeby zostać w domu
+Rozmawiam czasem z roślinami
+Zdarzyło mi się zapomnieć imię zaraz po usłyszeniu
+Mam dziś skarpetki nie do pary
+Zdarzyło mi się płakać na kreskówce
+Zdarzyło mi się zgubić we własnym mieście
+Zdarzyło mi się zjeść coś, co spadło na podłogę
+Zdarzyło mi się pomachać przez pomyłkę do obcej osoby
+W tym tygodniu był u mnie śpiew pod prysznicem
+Jest film, który znam po ponad pięciu seansach
+Mam na koncie użądlenie przez osę
+Zdarzyło mi się zatrzasnąć drzwi bez klucza
+Znam osobiście kogoś sławnego
+Zdarzyło mi się pchać drzwi z napisem „Ciągnąć”
+--
+Zdarzyło mi się czytać cudze wiadomości
+Zdarzyło mi się pisać „już jadę” z kanapy
+Zdarzyło mi się przypadkiem polubić bardzo stare zdjęcie
+W tym miesiącu poszła w ruch zmyślona wymówka
+Zdarzyło mi się wysłać wiadomość o kimś właśnie tej osobie
+Zdarzyło mi się zauroczyć kimś z paczki znajomych
+Zdarzyło mi się podarować prezent, który ktoś dał mnie
+Zdarzyło mi się udawać, że znam piosenkę
+Zdarzyło mi się chować w sklepie przed kimś znajomym
+Zdarzyło mi się chwalić książką, której nie znam
+Mam ten czat wyciszony
+Zdarzyło mi się kupić obserwujących albo polubienia
+--
+Zdarzyło mi się tańczyć na stole
+Zdarzyło mi się zasnąć na imprezie
+Zdarzyło mi się zgubić klucze podczas wieczornego wyjścia
+Zdarzyło mi się wracać do domu złym autobusem
+Zdarzyło mi się jeść kebab o czwartej rano
+Zdarzyło mi się śpiewać solo na karaoke
+Zdarzyło mi się wrócić do domu w cudzej kurtce
+Zdarzyło mi się wylecieć z klubu
+Zdarzyło mi się płakać na imprezie
+Zdarzyło mi się obudzić w butach
+Zdarzyło mi się zadzwonić do kogoś, do kogo nie wypadało
+Mam noc, z której nie pamiętam powrotu
+--
+Zdarzyło mi się uciec z randki
+Mam na koncie pocałunek z kimś z tego pokoju
+Zdarzyło mi się kąpać nago
+Zdarzyło mi się kłamać o liczbie podbojów
+Zdarzyło mi się wysłać zdjęcie do złej osoby
+Zdarzyło mi się spotykać z dwiema osobami z jednej paczki
+Zdarzyło mi się zakochać w kimś z grona nauczycieli
+Zdarzyło mi się wrócić do byłej lub byłego
+Mam za sobą randkę w ciemno
+Zdarzyło mi się robić słodkie oczy, żeby dostać coś za darmo
+Zdarzyło mi się zakochać w kimś w pociągu
+Mam na koncie list miłosny
+>ROLLE
+Wiking
+Astronauta
+Pizza
+Superbohater
+Niemowlę
+Król lub królowa
+Pirat
+Kot
+Czarodziej
+Robot
+Szef kuchni
+Bałwan
+Baletnica
+Dinozaur
+Detektyw
+Syrena
+Klaun
+Wampir
+--
+Gwiazda rocka
+Influencer
+Stuletnia osoba
+Twarz z listu gończego
+Czarny charakter z Bonda
+Rolnik
+Surowy nauczyciel
+Pomnik w parku
+--
+DJ
+Osoba na kacu
+Uciekająca panna młoda
+Kula dyskotekowa
+Ochroniarz
+--
+Zdjęcie z aplikacji randkowej
+Model z kalendarza
+Bohater romansu
+Kochanek uciekający przez okno
+>STRAFF
+pozmywać naczynia.
+wygłosić przemówienie na cześć zwycięzców.
+mówić jak komentator sportowy przez pięć minut.
+pozwolić zwycięzcom wybrać swoje zdjęcie profilowe na jeden dzień.
+przynosić wszystkim przekąski do końca wieczoru.
+zaśpiewać refren piosenki, którą wybiorą zwycięzcy.
+powiedzieć szczery komplement każdej osobie w pokoju.
+zaczynać każde zdanie od „Wysoki Sądzie” przez dziesięć minut.
+>PASTAND
+0|Wielki Mur Chiński widać z Księżyca gołym okiem|Jest na to za wąski
+1|W Szwajcarii nie wolno trzymać tylko jednej świnki morskiej|Uchodzi za zwierzę stadne
+1|Kleopatra żyła bliżej lądowania na Księżycu niż budowy piramidy Cheopsa|Piramida miała wtedy już około 2500 lat
+1|Uniwersytet Oksfordzki jest starszy niż stolica Azteków|Uczono tam już przed 1100 rokiem, a miasto powstało w 1325 roku
+0|Wikingowie walczyli w hełmach z rogami|Ten obraz powstał w XIX wieku
+0|Złota rybka ma tylko trzysekundową pamięć|Pamięta różne rzeczy miesiącami
+0|Struś chowa głowę w piasek, gdy się boi|Kładzie się płasko albo ucieka
+1|Flamingi robią się różowe od tego, co jedzą|Kolor pochodzi z glonów i małych skorupiaków
+1|Piorun jest gorętszy niż powierzchnia Słońca|I to kilka razy
+0|Piorun nigdy nie uderza dwa razy w to samo miejsce|Wysokie budynki trafia kilka razy w roku
+1|Firma Nintendo powstała w XIX wieku|W 1889 roku, żeby robić karty do gry
+0|Byka rozwściecza czerwony kolor|Reaguje na ruch
+0|Einstein był słaby z matematyki w szkole|Był w niej znakomity
+0|Nietoperze są ślepe|Wszystkie gatunki widzą
+0|Niedźwiedzie polarne polują na pingwiny|Żyją na przeciwnych krańcach Ziemi
+0|Paznokcie rosną po śmierci|To skóra się kurczy
+1|Saturn ma mniejszą gęstość niż woda|Około 0,7 gęstości wody
+1|Doba na Marsie jest trochę dłuższa niż na Ziemi|O około 40 minut
+1|Dla botanika pomidor to owoc|Dokładnie jagoda
+0|Na półkuli południowej woda w umywalce zawsze kręci się w drugą stronę|Decydują umywalka i kran, a nie Ziemia
+0|Cukier powoduje u dzieci nadpobudliwość|Badania z grupą kontrolną tego nie potwierdziły
+0|Wielbłądy przechowują wodę w garbach|To tłuszcz
+1|Ośmiornica ma trzy serca|Dwa dla skrzeli i jedno dla reszty ciała
+1|Rekiny nie mają kości|Ich szkielet jest z chrząstki
+0|Napoleon był jak na swoje czasy bardzo niski|Miał mniej więcej przeciętny wzrost
+1|Miód może przetrwać bardzo wiele lat|Ma mało wody i jest kwaśny
+1|Zanim marchewka stała się pomarańczowa, często była fioletowa|Pomarańczowa rozpowszechniła się w Europie w XVII wieku
+1|Na Ziemi jest więcej drzew niż gwiazd w Drodze Mlecznej|Około trzech bilionów drzew
+0|Coca-Cola była na początku zielona|To legenda. Zielone były butelki
+1|Doba na Ziemi bardzo powoli się wydłuża|Księżyc trochę hamuje Ziemię
+1|Dźwięk biegnie w wodzie szybciej niż w powietrzu|Ponad cztery razy szybciej
+0|Wystarczy zmarznąć, żeby dostać kataru|Potrzebny jest wirus
+0|Wszystkie łabędzie są białe|W Australii żyją czarne
+0|Dla botanika orzeszek ziemny to orzech|To roślina strączkowa, jak groch
+1|Wenus obraca się w przeciwną stronę niż Ziemia|Słońce wschodziłoby tam na zachodzie
+1|Sowa nie może poruszać oczami|Dlatego tak bardzo obraca głowę
+1|Wieża Eiffla latem trochę rośnie|Metal rozszerza się od ciepła
+0|W lipcu Ziemia jest najbliżej Słońca|Dzieje się to na początku stycznia
+1|Big Ben to nazwa dzwonu, a nie wieży|Wieża nazywa się Elizabeth Tower
+0|Banany rosną na drzewach|Bananowiec to olbrzymia bylina
+0|Ludzka czaszka to jedna kość|Zwykle liczy się ich 22
+0|Koala to niedźwiedź|To torbacz
+1|Powierzchnię Księżyca znamy lepiej niż dno morza|Mapy Księżyca są dużo dokładniejsze
+0|Połknięta guma do żucia zostaje w żołądku siedem lat|Wychodzi jak wszystko, czego nie trawimy
+1|Delfiny śpią tylko jedną połową mózgu naraz|Druga połowa czuwa i pilnuje oddechu
+1|Czosnek i cebula mogą być groźne dla psów|Mogą uszkadzać czerwone krwinki
+1|Czarna skrzynka samolotu jest tak naprawdę pomarańczowa|Łatwiej ją wtedy znaleźć
+0|Co roku połykamy we śnie osiem pająków|To legenda
+1|Nintendo jest starsze niż rewolucja październikowa|Nintendo 1889, rewolucja 1917
+1|Coca-Cola jest starsza niż wieża Eiffla|1886 i 1889
+1|Faks opatentowano wcześniej niż telefon|1843 i 1876
+0|Zapałkę wynaleziono przed zapalniczką|Zapalniczka była już w 1823 roku, a zapałka do pocierania w 1826
+1|Google jest starsze niż YouTube|1998 i 2005
+0|Spotify jest starsze niż Netflix|Netflix 1997, Spotify 2006
+1|Dzisiejszy klocek Lego jest starszy niż Barbie|1958 i 1959
+1|Człowiek stanął na Księżycu, zanim „Gwiezdne wojny” trafiły do kin|1969 i 1977
+1|Puszka z jedzeniem jest starsza niż otwieracz do puszek|Puszka około 1810 roku, otwieracz dziesiątki lat później
+0|Króliki to gryzonie|Tworzą z zającami osobny rząd
+1|Pszczoły potrafią rozpoznawać ludzkie twarze|Można je nauczyć odróżniać zdjęcia twarzy
+0|Rekiny nie chorują na raka|To legenda
+1|Szczury śmieją się, gdy się je łaskocze|Dźwięk jest tak wysoki, że go nie słyszymy
+0|Używamy tylko dziesięciu procent mózgu|Używamy całego
+0|Na języku są osobne strefy dla słodkiego, słonego i kwaśnego|Wszystkie smaki czuć na całym języku
+1|Stare jajko pływa w wodzie|Z czasem rośnie w nim komora powietrzna
+1|Ocean Spokojny jest większy niż wszystkie lądy razem|Około 165 milionów km² wobec 149
+0|Zgolone włosy odrastają grubsze|To tylko prosto ścięta końcówka
+1|Banany są odrobinę promieniotwórcze|Zawierają potas. Nic nam nie grozi
+0|Ananasy rosną na drzewach|Rosną na roślinie tuż nad ziemią
+1|Wikingowie dotarli do Ameryki przed Kolumbem|Mniej więcej pięćset lat wcześniej
+0|Człowiek ma tylko pięć zmysłów|Czujemy też między innymi równowagę i temperaturę
+1|Jabłka pływają w wodzie|Prawie jedna czwarta jabłka to powietrze
+1|Na biegunie południowym jest zimniej niż na północnym|Biegun południowy leży wysoko i na lądzie
+0|Piłki tenisowe zawsze były żółte|Żółte są od lat 70., żeby było je lepiej widać w telewizji
+0|Księżyc sam wytwarza światło|Odbija światło Słońca
+1|Około 97 procent wody na Ziemi jest słone|Większość słodkiej wody to lód
+0|Zwykłą kartkę papieru można złożyć na pół dowolną liczbę razy|Zwykle kończy się na około siedmiu
+0|Widziane z kosmosu Słońce jest żółte|Bez powietrza po drodze jest białe
+1|W Nowej Zelandii jest więcej owiec niż ludzi|Cztery albo pięć na głowę
+1|Pingwiny mają kolana|Są ukryte pod piórami
+1|Kolor pomarańczowy wziął nazwę od owocu|Podobnie jest w wielu językach Europy
+1|Ryby mogą się udusić w wodzie|Gdy jest w niej za mało tlenu
+0|Króliki są zwykle większe niż zające|Jest odwrotnie
+1|Węgorze europejskie rodzą się w Morzu Sargassowym|Dorosłe płyną przez Atlantyk na tarło
+1|Australia jest szersza niż Księżyc|Około 4000 km wobec 3474 km
+1|Narodowym zwierzęciem Szkocji jest jednorożec|To szkocki symbol od średniowiecza
+0|Wojna stuletnia trwała dokładnie sto lat|Z przerwami trwała 116
+0|W Brazylii językiem urzędowym jest hiszpański|Jest nim portugalski
+0|Dla botanika truskawka to jagoda|Za to banan tak
+1|Afryka jest większa niż Rosja|30 milionów km² wobec 17
+0|Psy widzą tylko na czarno-biało|Dobrze odróżniają niebieski i żółty
+1|Maria Skłodowska-Curie dostała dwie Nagrody Nobla|Jedną z fizyki i jedną z chemii
+0|Sydney jest stolicą Australii|Stolicą jest Canberra
+1|Stambuł leży na dwóch kontynentach|W Europie i w Azji, po obu stronach Bosforu
+1|Pierwszą stolicą Polski, przed Krakowem i Warszawą, było według tradycji Gniezno|Tam był pierwszy ośrodek władzy Piastów i arcybiskupstwo
+0|Mikołaj Kopernik urodził się w Krakowie|W Toruniu, w 1473 roku
+0|Wisła jest dłuższa niż Dunaj|Wisła ma około 1020 km, a Dunaj 2850
+1|Lampę naftową wynalazł Ignacy Łukasiewicz|W 1853 roku oświetliła szpital we Lwowie
+1|Polska Konstytucja 3 maja była pierwszą nowoczesną konstytucją w Europie|Z 1791 roku, kilka miesięcy przed francuską
+0|Adam Małysz zdobył olimpijskie złoto|Ma trzy srebra i jeden brąz
+1|Puszcza Białowieska leży w dwóch państwach|W Polsce i na Białorusi
+>TIDSLINJE
+-753|Założenie Rzymu według legendy
+-44|Zabójstwo Juliusza Cezara
+79|Wybuch Wezuwiusza niszczy Pompeje
+476|Upadek cesarstwa zachodniorzymskiego
+966|Chrzest Polski
+1025|Koronacja Bolesława Chrobrego
+1066|Bitwa pod Hastings
+1241|Bitwa z Mongołami pod Legnicą
+1364|Powstaje uniwersytet w Krakowie
+1410|Bitwa pod Grunwaldem
+1492|Kolumb dociera do Ameryki
+1543|Ukazuje się wielkie dzieło Kopernika
+1569|Unia lubelska
+1683|Jan III Sobieski zwycięża pod Wiedniem
+1772|Pierwszy rozbiór Polski
+1789|Zdobycie Bastylii
+1791|Konstytucja 3 maja
+1815|Bitwa pod Waterloo
+1830|Wybucha powstanie listopadowe
+1863|Wybucha powstanie styczniowe
+1876|Bell dostaje patent na telefon
+1889|Zostaje ukończona wieża Eiffla
+1896|Pierwsze nowożytne igrzyska olimpijskie
+1911|Amundsen dociera na biegun południowy
+1912|Tonie Titanic
+1920|Bitwa Warszawska
+1928|Odkrycie penicyliny
+1952|Zaczyna nadawać Telewizja Polska
+1969|Człowiek chodzi po Księżycu
+1978|Karol Wojtyła zostaje papieżem
+1980|Powstaje „Solidarność”
+1989|Pada mur berliński
+1995|Do kin trafia Toy Story
+2001|Powstaje Wikipedia
+2004|Polska wchodzi do Unii Europejskiej
+2007|Pierwszy iPhone
+2016|Ukazuje się Pokémon Go
+2019|Płonie katedra Notre-Dame w Paryżu
+>AARSTALL
+1776|Stany Zjednoczone ogłaszają niepodległość
+1795|Trzeci rozbiór Polski
+1853|Pierwsza lampa naftowa świeci w szpitalu we Lwowie
+1901|Pierwsze Nagrody Nobla
+1903|Pierwszy Nobel dla Marii Skłodowskiej-Curie
+1914|Wybucha pierwsza wojna światowa
+1917|Rewolucja październikowa
+1918|Polska odzyskuje niepodległość
+1922|Odkrycie grobu Tutanchamona
+1928|Myszka Miki w „Parowcu Willie”
+1929|Krach na Wall Street
+1932|Polacy łamią szyfr Enigmy
+1939|Wybucha druga wojna światowa
+1944|Powstanie warszawskie
+1945|Kończy się druga wojna światowa
+1953|Pierwsze wejście na Everest
+1955|Pałac Kultury i Nauki w Warszawie jest gotowy
+1957|Wystrzelenie Sputnika
+1962|Kubański kryzys rakietowy
+1963|Zamach na prezydenta Kennedy’ego
+1974|ABBA wygrywa Eurowizję piosenką Waterloo
+1975|Powstaje Microsoft
+1976|Powstaje Apple
+1977|Pierwszy film z serii Gwiezdne wojny
+1978|Mirosław Hermaszewski leci w kosmos
+1980|Pojawia się Pac-Man
+1981|Wprowadzenie stanu wojennego w Polsce
+1983|Lech Wałęsa dostaje Pokojową Nagrodę Nobla
+1985|Ukazuje się Super Mario Bros.
+1986|Katastrofa w Czarnobylu
+1989|Pojawia się Game Boy
+1991|Koniec Związku Radzieckiego
+1994|Edyta Górniak zajmuje drugie miejsce na Eurowizji
+1996|Wisława Szymborska dostaje Nobla
+1997|Ukazuje się pierwsza książka o Harrym Potterze
+1998|Powstaje Google
+1999|Polska wstępuje do NATO
+2002|Do obiegu wchodzą monety i banknoty euro
+2005|Powstaje YouTube
+2012|Polska i Ukraina organizują Euro
+2015|Ida dostaje Oscara
+2020|Świat zatrzymuje się przez covid
+2022|Umiera królowa Elżbieta II
+2024|Igrzyska olimpijskie w Paryżu
+>TALL
+=
+38|Ile minut trwała najkrótsza wojna w historii?|minut|Wielka Brytania przeciw Zanzibarowi w 1896 roku. Źródła podają od 38 do 45
+13|W jakim wieku Magnus Carlsen został arcymistrzem szachowym?|lat|W 2004 roku
+50.5|Ile kilometrów ma tunel pod kanałem La Manche?|km|Z tego 38 pod morzem
+=Kroppen
+206|Ile kości ma dorosły człowiek?|kości|Noworodek ma ich około 300
+32|Ile zębów ma dorosły ze wszystkimi ósemkami?|zębów
+24|Ile żeber ma zwykle człowiek?|żeber|Dwanaście par
+5|Ile podstawowych smaków się zwykle rozróżnia?|smaków|Słodki, kwaśny, słony, gorzki i umami
+60|Ile mniej więcej procent ciała to woda?|procent
+7|Ile kręgów szyjnych ma człowiek?|kręgów|Żyrafa ma tyle samo
+5|Ile mniej więcej litrów krwi ma dorosły?|litrów
+100000|Ile mniej więcej razy dziennie bije serce?|uderzeń
+=Geografi
+193|Ile państw należy do ONZ?|państw
+40075|Ile kilometrów ma równik?|km
+50|Ile stanów mają Stany Zjednoczone?|stanów
+16|Ile województw ma Polska?|województw|Od 1999 roku. Wcześniej było ich 49
+7|Z iloma państwami graniczy Polska?|państw|Niemcy, Czechy, Słowacja, Ukraina, Białoruś, Litwa i Rosja
+2499|Ile metrów mają Rysy na polskim szczycie?|metrów
+1603|Ile metrów ma Śnieżka?|metrów
+11|Ile stref czasowych ma Rosja?|stref
+8849|Ile metrów ma Mount Everest?|metrów
+4806|Ile mniej więcej metrów ma Mont Blanc?|metrów
+1020|Ile mniej więcej kilometrów ma Wisła?|km
+23|Ile parków narodowych było w Polsce w 2025 roku?|parków
+=Historie
+116|Ile lat trwała wojna stuletnia?|lat|Od 1337 do 1453 roku, z przerwami
+1912|W którym roku zatonął Titanic?
+28|Ile lat stał mur berliński?|lat|Od 1961 do 1989 roku
+70|Ile lat panowała Elżbieta II?|lat|Od 1952 do 2022 roku
+6|Ile żon miał Henryk VIII?|żon
+123|Ile lat Polski nie było na mapie Europy po trzecim rozbiorze?|lat|Od 1795 do 1918 roku
+63|Ile dni trwało powstanie warszawskie?|dni|Od 1 sierpnia do 2 października 1944 roku
+21|Ile postulatów spisano w Stoczni Gdańskiej w sierpniu 1980 roku?|postulatów
+=Dyr
+22|Ile mniej więcej miesięcy trwa ciąża słonicy?|miesiące
+20|Ile mniej więcej godzin na dobę śpi koala?|godzin
+110|Jak szybko mniej więcej biega gepard?|km/h
+320|Jak szybko mniej więcej pikuje sokół wędrowny?|km/h|Niektóre leciały jeszcze szybciej
+42|Ile zębów ma dorosły pies?|zębów
+21|Ile dni kura wysiaduje jajka?|dni
+10|Ile odnóży ma homar, licząc szczypce?|odnóży
+8|Ile oczu ma większość pająków?|oczu
+50|Ile mniej więcej razy na sekundę koliber macha skrzydłami?|razy|Niektóre gatunki jeszcze więcej
+=Steder og severdigheter
+330|Ile metrów ma wieża Eiffla razem z antenami?|metrów
+56|Ile mniej więcej metrów ma Krzywa Wieża w Pizie?|metrów
+93|Ile metrów ma Statua Wolności razem z cokołem?|metrów
+237|Ile metrów ma Pałac Kultury i Nauki w Warszawie z iglicą?|metrów
+327|Ile mniej więcej metrów pod ziemię sięga kopalnia soli w Wieliczce?|metrów
+33|Ile metrów ma figura Chrystusa Króla w Świebodzinie, bez korony i kopca?|metry|Z koroną ma 36
+=Spill
+21|Ile oczek jest razem na kostce do gry?|oczek
+64|Ile pól ma szachownica?|pól
+9|Ile kwadracików jest na jednej ścianie kostki Rubika?|kwadracików
+40|Ile pól ma plansza Monopoly?|pól
+24|Ile kart potrzeba do gry w tysiąca?|karty
+49|Z ilu liczb losuje się szóstkę w Lotto?|liczb
+28|Ile kamieni ma zwykłe domino?|kamieni
+54|Ile klocków ma Jenga?|klocków
+2011|W którym roku ukazała się pełna wersja Minecrafta?
+2015|W którym roku ukazał się Wiedźmin 3?
+=Verdensrommet
+8|Ile minut leci światło ze Słońca na Ziemię?|minut|Trochę ponad osiem
+300000|Ile mniej więcej kilometrów pokonuje światło w sekundę?|km na sekundę
+384400|Ile mniej więcej kilometrów jest z Ziemi na Księżyc?|km
+27|Ile mniej więcej dni Księżyc okrąża Ziemię?|dni
+12|Ile osób chodziło po Księżycu do końca 2025 roku?|osób|Wszystkie między 1969 a 1972 rokiem
+109|Ile mniej więcej kul ziemskich mieści się w rzędzie na średnicy Słońca?|kul
+5500|Ile mniej więcej stopni ma powierzchnia Słońca?|stopni
+=Sport
+42.2|Ile kilometrów ma maraton?|km|Dokładnie 42,195
+305|Na jakiej wysokości wisi kosz do koszykówki?|cm
+15|Ilu graczy ma na boisku drużyna w rugby union?|graczy
+501|Od ilu punktów zaczynają zawodowcy w darta?|punktów
+18|Ile dołków ma pełne pole golfowe?|dołków
+6|Ilu graczy ma na boisku drużyna siatkówki?|graczy
+4|Ile Kryształowych Kul za klasyfikację generalną ma Adam Małysz?|kule|2001, 2002, 2003 i 2007
+14|Ile ośmiotysięczników zdobył Jerzy Kukuczka?|szczytów|Wszystkie, jako drugi człowiek na świecie
+=Penger
+499|Ile kosztował najtańszy pierwszy iPhone w USA w 2007 roku?|dolarów|4 GB i umowa na dwa lata
+399|Ile kosztował pierwszy iPod w 2001 roku?|dolarów
+299|Ile kosztowało pierwsze PlayStation w USA?|dolarów|W 1995 roku
+450|Za ile milionów dolarów sprzedano obraz Salvator Mundi?|milionów dolarów|Najdroższy obraz sprzedany na aukcji, w 2017 roku
+222|Ile milionów euro zapłaciło PSG za Neymara?|milionów euro|W 2017 roku
+10000|Ile starych złotych zamieniono w 1995 roku na jeden nowy złoty?|złotych
+7.2|Ile milionów dolarów zapłaciły USA za Alaskę w 1867 roku?|miliona dolarów
+44|Ile miliardów dolarów zapłacił Elon Musk za Twittera?|miliardy dolarów|W 2022 roku
+10000|Ile bitcoinów kosztowały dwie pizze w 2010 roku?|bitcoinów|Mówi się, że to najdroższe pizze świata
+=Rekorder
+21196|Ile kilometrów ma Wielki Mur Chiński ze wszystkimi odcinkami?|km|Według chińskich władz w 2012 roku
+828|Ile metrów ma Burdż Chalifa w Dubaju?|metrów
+272|Ile centymetrów miał Robert Wadlow, najwyższy człowiek w historii?|cm
+10935|Ile mniej więcej metrów ma największa głębia oceanu?|metrów|W Rowie Mariańskim
+9.58|Jaki jest rekord świata Usaina Bolta na 100 metrów?|sekundy|Z 2009 roku
+6650|Ile mniej więcej kilometrów ma Nil?|km
+122|Ile lat żyła najstarsza znana osoba świata?|lata|Jeanne Calment z Francji, zmarła w 1997 roku
+-89.2|Jaka jest najniższa temperatura zmierzona na stacji pogodowej?|stopnia|Wostok na Antarktydzie, 1983 rok
+=Fotball
+105|Ile metrów długości ma boisko w większości meczów międzynarodowych?|metrów
+7.32|Ile metrów szerokości ma bramka piłkarska?|metra
+2.44|Ile metrów wysokości ma bramka piłkarska?|metra
+11|Z ilu metrów strzela się rzut karny?|metrów
+9.15|Ile metrów od piłki musi stać mur przy rzucie wolnym?|metra
+48|Ile drużyn grało na mundialu mężczyzn w 2026 roku?|drużyn
+8|Ile państw wygrało mundial mężczyzn do 2022 roku?|państw|Brazylia, Niemcy, Włochy, Argentyna, Francja, Urugwaj, Anglia i Hiszpania
+41|Ile goli strzelił Robert Lewandowski w Bundeslidze w sezonie 2020/21?|goli|Rekord jednego sezonu
+9|W ile minut Robert Lewandowski strzelił pięć goli Wolfsburgowi?|minut|W 2015 roku, po wejściu z ławki
+=Lov og rett
+9|Ilu sędziów ma Sąd Najwyższy USA?|sędziów
+460|Ilu posłów liczy polski Sejm?|posłów
+100|Ilu senatorów liczy polski Senat?|senatorów
+5|Ile lat trwa kadencja prezydenta Polski?|lat
+35|Ile lat trzeba mieć, żeby kandydować na prezydenta Polski?|lat
+=Musikk
+36|Ile czarnych klawiszy ma fortepian?|klawiszy
+88|Ile klawiszy ma razem fortepian?|klawiszy
+47|Ile strun ma harfa koncertowa?|strun
+6|Ile strun ma gitara klasyczna?|strun
+35|Ile lat żył Mozart?|lat
+39|Ile lat żył Fryderyk Chopin?|lat|Zmarł w Paryżu w 1849 roku
+9|Ile symfonii ukończył Beethoven?|symfonii
+=Eurovision
+7|Ile krajów brało udział w pierwszej Eurowizji w 1956 roku?|krajów
+=Film og serier
+10|Ile sezonów ma serial „Przyjaciele”?|sezonów
+8|Ile jest filmów o Harrym Potterze?|filmów
+11|Ile Oscarów dostał Titanic?|Oscarów
+21|Ile odcinków ma serial „Czterej pancerni i pies”?|odcinków
+=Bøker
+7|Ile tomów ma główna seria o Harrym Potterze?|tomów
+13|Ilu krasnoludów podróżuje z Bilbem w „Hobbicie”?|krasnoludów
+14|Ile wersów ma sonet?|wersów
+12|Ile ksiąg ma „Pan Tadeusz”?|ksiąg
+80|W ile dni Fileas Fogg ma okrążyć świat?|dni
+=90- og 2000-tallet
+151|Ile Pokémonów było w pierwszej generacji?|Pokémonów
+160|Ile znaków mieścił zwykły SMS?|znaków
+140|Ile znaków mieścił na początku tweet?|znaków
+1.44|Ile megabajtów mieściła zwykła dyskietka?|MB
+=Tall og mål
+366|Ile dni ma rok przestępny?|dni
+3600|Ile sekund ma godzina?|sekund
+52|Ile kart ma pełna talia bez jokerów?|karty
+2.54|Ile centymetrów ma cal?|cm
+168|Ile godzin ma tydzień?|godzin
+360|Ile stopni ma pełne koło?|stopni
+60|Ile sztuk to kopa?|sztuk
+=Matte
+400|Jaka liczba to rzymskie CD?
+1440|Ile minut ma doba?|minut
+102|Ile to 17 razy 6?
+625|Ile to 25 razy 25?
+=Naturfag
+1200|Ile mniej więcej stopni może mieć lawa?|stopni
+118|Ile pierwiastków ma układ okresowy?|pierwiastków
+343|Ile mniej więcej metrów na sekundę pokonuje dźwięk w powietrzu?|metrów na sekundę
+=Natur og vær
+7|Ile kolorów podobno ma tęcza?|kolorów
+=Teknologi
+2007|W którym roku pojawił się pierwszy iPhone?
+2005|W którym roku powstał YouTube?
+1998|W którym roku powstało Google?
+2001|W którym roku powstała Wikipedia?
+=Språk
+24|Ile liter ma grecki alfabet?|litery
+32|Ile liter ma polski alfabet?|litery|Bez Q, V i X
+7|Ile przypadków ma język polski?|przypadków
+=Jul
+12|Ile potraw powinno być według tradycji na wigilijnym stole?|potraw
+9|Ile reniferów ciągnie sanie razem z Rudolfem?|reniferów
+24|Ile okienek ma zwykle kalendarz adwentowy?|okienka
+>FAKTA
+Kupa wombata ma kształt ____.|sześcianu|kiełbasy;gwiazdy;pierścienia|Tak działa jelito, a kupa się nie stacza
+Narodowym zwierzęciem Szkocji jest ____.|jednorożec|potwór z Loch Ness;owca;orzeł|To szkocki symbol od średniowiecza
+W Szwajcarii nie wolno trzymać tylko jednej ____.|świnki morskiej|papugi;cytryny;walizki|Żyje w stadzie, więc muszą być co najmniej dwie
+Maskotką norweskiej gwardii królewskiej w edynburskim zoo jest ____.|pingwin|łoś;niedźwiedź polarny;kruk|Sir Nils Olav ma nawet tytuł rycerza
+Podczas polowania Napoleona goniły kiedyś ____.|króliki|gęsi;świnie;małpy|Opisał to jeden z jego generałów
+W 1919 roku część Bostonu zalała fala ____.|melasy|piwa;mleka;keczupu|Lepka fala zabiła 21 osób
+W 1932 roku australijska armia ruszyła na wojnę przeciw ____.|strusiom emu|kangurom;królikom;krokodylom|Wygrały ptaki
+Cesarz Wespazjan wprowadził podatek od ____.|moczu|cienia;śmiechu;deszczu|Prano w nim ubrania. „Pieniądze nie śmierdzą”
+Pierwszym towarem z kodem kreskowym sprzedanym w sklepie była paczka ____.|gumy do żucia|papierosów;mydła;ciastek|W 1974 roku w Ohio
+Car Piotr Wielki wprowadził w Rosji podatek od ____.|brody|psów;piosenek;kapeluszy|Kto płacił, dostawał żeton na dowód
+Miód znaleziony w egipskich grobowcach był ____.|wciąż jadalny|promieniotwórczy;czarny jak smoła;twardy jak szkło|Miód może przetrwać niezwykle długo
+Dla botanika truskawka nie jest jagodą, ale ____ tak.|banan|jeżyna;malina;wiśnia|Arbuz i pomidor też są jagodami
+U koników morskich młode nosi ____.|samiec|babcia;najstarszy;całe stado|Trzyma jaja w specjalnej torbie
+Śpiące wydry morskie czasem ____.|trzymają się za łapy|łaskoczą się;zamieniają się miejscami;śpiewają sobie|Dzięki temu prąd ich nie rozdzieli
+Odciski palców ____ bardzo przypominają ludzkie.|koali|bobra;chomika;papugi|Nawet pod mikroskopem
+Krowy mają najlepsze przyjaciółki i ____, gdy się je rozdzieli.|stresują się|milczą przez tydzień;są szczęśliwsze;chudną|Brytyjskie badanie pokazało to na podstawie tętna
+Paski być może chronią zebrę przed ____.|ukąszeniami owadów|mrozem;poparzeniem słonecznym;fotografami|Muchom trudno na nich wylądować
+Motyle czują smak ____.|nogami|skrzydłami;oczami;brzuchem|Tak sprawdzają, czy roślina nadaje się na jajka
+Ślimak może mieć tysiące ____.|zębów|nóg;oczu;nosów|Rosną na języku
+Leniwiec schodzi z drzewa mniej więcej raz w tygodniu, żeby ____.|zrobić kupę|zjeść;się wykąpać;spotkać znajomych|To jego najniebezpieczniejsza podróż
+Pełna nazwa Bangkoku ma ponad 160 ____.|liter|świątyń;samogłosek z rzędu;słów|Miejscowi mówią po prostu Krung Thep
+Mówi się, że Kanada ma więcej ____ niż cała reszta świata.|jezior|łosi;lodowisk;drzew|Zależy, od jakiej wielkości się liczy
+Najkrótszy regularny lot świata, w Szkocji, trwa zwykle mniej niż ____.|dwie minuty|pięć sekund;dziesięć minut;pół godziny|Między wyspami Westray i Papa Westray
+Cały Watykan jest mniejszy niż ____.|Central Park|boisko piłkarskie;ogród Białego Domu;zwykły supermarket|Ma około 0,44 kilometra kwadratowego
+Arabia Saudyjska kupowała od Australii ____.|wielbłądy|piasek pustynny;kaktusy;sandały|W Australii żyją wielkie dzikie stada
+Część prochów twórcy puszki Pringles ____.|pochowano w puszce Pringles|wysłano w kosmos;dodano do chipsów;rozsypano na polu ziemniaków|Fredric Baur, 2008 rok
+Nintendo, założone w 1889 roku, robiło na początku ____.|karty do gry|kimona;zabawkowe roboty;garnki do ryżu|Na długo przed Super Mario
+Lego robi co roku setki milionów maleńkich ____.|opon|kierownic;silników;hulajnóg|Więcej niż jakikolwiek producent prawdziwych opon
+Pierwsza mysz komputerowa była z ____.|drewna|kości;stali;gumy|Zrobił ją zespół Douga Engelbarta w latach 60.
+Słowo robot pochodzi od czeskiego słowa oznaczającego ____.|pańszczyznę|maszynę;służącego;żelaznego człowieka|Ze sztuki teatralnej z 1920 roku
+Bluetooth wziął nazwę od ____.|króla wikingów|dentysty;ryby;rockowej piosenki|Harald Sinozęby zjednoczył Danię, a technologia łączy urządzenia
+Ostatnie mamuty żyły jeszcze, gdy ____.|budowano piramidy|rodził się Jezus;wyruszali wikingowie;płynął Kolumb|Na wyspie na północ od Syberii
+Rekiny istnieją dłużej niż ____.|drzewa|morze;kamienie;Księżyc|Pływają od ponad 400 milionów lat
+Na Wenus jeden obrót wokół osi trwa dłużej niż ____.|tamtejszy rok|sto lat;dekada;ludzkie życie|Planeta obraca się niezwykle powoli
+Ślady na Księżycu mogą przetrwać miliony lat, bo nie ma tam ____.|wiatru|piasku;słońca;grawitacji|Nie zatrze ich ani wiatr, ani deszcz
+Według astronautów kosmos pachnie trochę jak ____.|przypalony stek i metal|mokra trawa;wanilia;chlor|Zapach zostaje na skafandrach po spacerze kosmicznym
+Zwykła mała biała chmura może ważyć tyle co ____.|sto słoni|worek ziemniaków;samochód;kot|Około 500 ton, rozproszonych w ogromnej ilości powietrza
+Rano jesteśmy odrobinę ____ niż wieczorem.|wyżsi|ciężsi;starsi;cieplejsi|W ciągu dnia krążki w kręgosłupie się ściskają
+Najmniejsza kość ciała znajduje się w ____.|uchu|nosie;małym palcu stopy;dłoni|Strzemiączko ma około trzech milimetrów
+W latach 30. XIX wieku keczup sprzedawano w USA jako ____.|lekarstwo|farbę;mydło;perfumy|Na problemy z żołądkiem
+W unijnych przepisach o dżemach marchewka liczy się jako ____.|owoc|przyprawa;orzech;ryba|W Portugalii robi się dżem z marchwi
+Pizzę hawajską wymyślono w ____.|Kanadzie|Honolulu;Neapolu;Australii|Zrobił to człowiek urodzony w Grecji
+Na pierwszych nowożytnych igrzyskach zwycięzcy dostawali zamiast złota ____.|srebrny medal|krowę;pieniądze;brązowy medal|W 1896 roku w Atenach
+W latach 1912–1948 medal olimpijski można było zdobyć za ____.|malarstwo i muzykę|gotowanie;szachy;lot balonem|Sztuka miała własne konkurencje
+Najdłuższy mecz tenisowy świata trwał trzy dni i ponad ____ godzin.|11|5;20;31|Isner i Mahut na Wimbledonie w 2010 roku
+W 1966 roku w Anglii skradziono Puchar Świata, a odnalazł go ____.|pies|uczeń;taksówkarz;policyjny koń|Wabił się Pickles
+W Finlandii odbywają się mistrzostwa świata w ____, a nagrodą jest piwo o wadze żony.|noszeniu żon|piłce błotnej;grze na niewidzialnej gitarze;rzucie kaloszem|W Sonkajärvi
+W Japonii tradycyjnie je się KFC na ____.|Boże Narodzenie|Wielkanoc;weselu;Nowy Rok|Dzięki kampanii reklamowej z lat 70.
+W hiszpańskim miasteczku Buñol ludzie co roku obrzucają się ____.|pomidorami|jajkami;poduszkami;pomarańczami|To święto Tomatina
+Dla szkolnego projektu amerykański nastolatek nie spał ____ dni.|11|4;21;35|Randy Gardner w 1964 roku. Nie próbujcie tego
+Najstarszy kot świata żył ____ lat.|38|22;29;51|Creme Puff mieszkała w Teksasie
+W Christchurch w Nowej Zelandii pewien człowiek był przez lata oficjalnym miejskim ____.|czarodziejem|piratem;tłumaczem snów;opiekunem słoni|Miasto płaciło mu do 2021 roku
+Pewien naukowiec dostał Ig Nobla za unoszenie magnesami ____.|żaby|kota;hamburgera;profesora|Andre Geim dostał potem prawdziwego Nobla
+Pierwszą osobą, która przeżyła spłynięcie w beczce z wodospadu Niagara, była ____.|63-letnia nauczycielka|20-letnia akrobatka;francuska kucharka;zakonnica|Annie Edson Taylor w swoje urodziny w 1901 roku
+Folia bąbelkowa miała na początku być ____.|tapetą|materacem;czepkiem kąpielowym;wkładką do butów|W 1957 roku. Nikt nie chciał jej na ścianie
+Ciastolina Play-Doh służyła na początku do ____.|czyszczenia tapet|mycia zębów;pieczenia chleba;klejenia papieru|Dzieci wolały się nią bawić
+Lody na patyku wynalazł ____, gdy napój został na noc na dworze.|jedenastolatek|polarnik;kucharz;woźny|Frank Epperson w 1905 roku
+Kuchenka mikrofalowa powstała, bo inżynierowi stopił się w kieszeni ____.|batonik|klucz;telefon;grzebień|Percy Spencer pracował przy radarach
+Meduzy istnieją dłużej niż ____.|dinozaury|morze;bakterie;Księżyc|Co najmniej 500 milionów lat. I to bez mózgu
+Karaluch może żyć wiele dni bez ____.|głowy|brzucha;powietrza;krwi|Oddycha małymi otworami w ciele
+Homar sika ____.|z głowy|z ogona;z grzbietu;z lewej nogi|Tak się porozumiewa
+Oczy pomagają żabie w ____.|połykaniu|oddychaniu;słuchaniu;skakaniu|Wpychają jedzenie w głąb gardła
+Samiec pingwina często daje samicy w prezencie ____.|kamyk|rybę;szyszkę;kostkę lodu|Przyda się do budowy gniazda
+Błazenek, czyli ryba taka jak Nemo, może w razie potrzeby ____.|zmienić płeć|zmienić się w niebieskiego;latać;rozmawiać z rekinami|Wszystkie rodzą się samcami
+W szpitalach wciąż używa się larw much do ____.|czyszczenia ran|mierzenia gorączki;robienia tabletek;mycia podłóg|Jedzą tylko martwą tkankę
+Księżyc oddala się od Ziemi mniej więcej tak szybko, jak ____.|rosną paznokcie|jedzie pociąg;wypadają włosy;pełznie ślimak|Niecałe cztery centymetry rocznie
+Na Neptunie i Uranie prawdopodobnie pada deszcz ____.|diamentów|gwoździ;wina;soli|Ogromne ciśnienie ściska węgiel
+Pewien Amerykanin policzył na głos do miliona. Zajęło mu to ____.|89 dni|dwa dni;tydzień;trzy lata|Jeremy Harper w 2007 roku, na żywo w internecie
+Pierwszy SMS w historii, z 1992 roku, brzmiał: ____.|„Wesołych Świąt”|„Cześć”;„Próba 1”;„Zadzwoń do mnie”|Po angielsku, wysłał go Neil Papworth 3 grudnia
+Pierwszą rzeczą sprzedaną w serwisie, z którego powstał eBay, był zepsuty ____.|wskaźnik laserowy|komputer;budzik;toster|Kupujący zbierał zepsute wskaźniki laserowe
+Nazwa Google nawiązuje do googola, czyli jedynki i ____ zer.|stu|dziesięciu;tysiąca;dwunastu|Słowo wymyślił dziewięciolatek
+Aktor w kostiumie Dartha Vadera ze zdziwieniem odkrył, że ____.|zmieniono mu głos|film jest kolorowy;gra złego;będzie druga część|W oryginale mówi James Earl Jones
+Ryk tyranozaura w Parku Jurajskim to częściowo głos ____.|słoniątka|odkurzacza;głodnego kucharza;piły łańcuchowej|Zmieszany z głosem tygrysa i aligatora
+Śnieg w filmie Czarnoksiężnik z Oz zrobiono z ____.|azbestu|cukru;puree ziemniaczanego;mydła|Wtedy było to normalne. To groźny materiał
+Super Mario nazywał się na początku ____.|Jumpman|Hydraulik Joe;Luigi;Pan Wąsik|W grze Donkey Kong z 1981 roku
+Pac-Man jest częściowo wzorowany na ____ bez jednego kawałka.|pizzy|torcie;monecie;pomarańczy|Opowiadał o tym twórca, Toru Iwatani
+Na Islandii przy budowie dróg uwzględniano czasem ____.|elfy|bogów wulkanów;trolle;wieloryby|Po protestach przesuwano głazy
+Na Svalbardzie, na dalekiej północy, zakazane są ____.|koty|psy;rowery;bębny|Żeby chronić ptaki
+Co roku w Anglii ludzie rzucają się w dół bardzo stromego zbocza za ____.|kręgiem sera|beczką;świnią;burmistrzem|Na Cooper’s Hill w Gloucestershire
+W 1992 roku Singapur zakazał sprzedaży ____.|gumy do żucia|keczupu;balonów;kapeluszy|Żeby metro było czyste. Część gum jest znów dozwolona
+W czasie drugiej wojny światowej medal za odwagę dostały 32 ____.|gołębie|papugi;kozy;pstrągi|Przenosiły wiadomości
+Według legendy królestwo upadnie, jeśli Tower w Londynie opuszczą ____.|kruki|lwy;psy;koty|Zawsze jest ich tam co najmniej sześć
+Wieżę Eiffla miano rozebrać po ____ latach.|20|2;50;100|Uratowała ją rola anteny
+Niedźwiedź Wojtek z armii Andersa nosił pod Monte Cassino ____.|skrzynie z amunicją|chleb;sztandar;rannych|Miał nawet stopień kaprala
+W kopalni soli w Wieliczce wiszą żyrandole z ____.|soli|bursztynu;lodu;węgla|W podziemnej kaplicy świętej Kingi
+>LISTER
+Rekorder|er høyest|Wyższe|Niższe|metrów|byggverk|Burdż Chalifa=828;Empire State Building=443;Wieża Eiffla=330;Pałac Kultury i Nauki=237;Varso Tower w Warszawie=310;Wieża Big Bena=96;Krzywa Wieża w Pizie=56;Piramida Cheopsa=139;CN Tower=553;Shanghai Tower=632;Bazylika Świętego Piotra=136;Wieża mariacka w Krakowie=82;Bazylika w Licheniu=141;Space Needle=184;London Eye=135;Wieże Petronas=452;Atomium=102
+Geografi|er høyest|Wyższe|Niższe|metrów|fjell|Mount Everest=8849;Kilimandżaro=5895;Mont Blanc=4806;Denali=6190;Aconcagua=6961;Fudżi=3776;Wezuwiusz=1281;Galdhøpiggen=2469;Ben Nevis=1345;Olimp=2918;Uluru=863;Teide=3715;Rysy=2499;Śnieżka=1603;Giewont=1894;Gerlach=2655;Tarnica=1346
+Dyr|er raskest|Szybsze|Wolniejsze|km/h|dyr|Gepard=110;Lew=80;Koń=70;Łoś=56;Słoń=40;Kot domowy=48;Świnia=17;Żółw olbrzymi=0.3;Mysz=13;Hipopotam=30;Delfin=37;Pikujący sokół wędrowny=320
+Dyr|er tyngst|Cięższe|Lżejsze|kg|dyr|Płetwal błękitny=150000;Słoń afrykański=6000;Nosorożec=2300;Żubr=800;Żyrafa=1200;Niedźwiedź polarny=450;Lew=190;Pingwin cesarski=30;Kot domowy=4.5;Struś=120;Jeż=0.8;Mysz=0.02;Kangur=85
+Geografi|har flest innbyggere|Więcej|Mniej|mln|land|Indie=1440;Stany Zjednoczone=340;Indonezja=280;Nigeria=225;Brazylia=212;Rosja=144;Japonia=124;Egipt=114;Niemcy=84;Wielka Brytania=69;Francja=68;Włochy=59;Hiszpania=49;Kanada=40;Polska=37.5;Australia=27;Holandia=18;Czechy=10.9;Szwecja=10.5;Szwajcaria=9;Dania=6;Słowacja=5.4;Chorwacja=3.9;Litwa=2.9;Islandia=0.39;Malta=0.56
+Geografi|ligger lengst fra Oslo|Dalej|Bliżej|km w linii prostej|byer|Kraków=252;Gdańsk=283;Berlin=517;Wiedeń=556;Ryga=561;Kopenhaga=672;Kijów=689;Monachium=810;Tallin=834;Helsinki=915;Wenecja=986;Oslo=1063;Amsterdam=1093;Moskwa=1151;Rzym=1315;Paryż=1366;Londyn=1448;Ateny=1598;Dublin=1827;Madryt=2290;Lizbona=2759;Nowy Jork=6854;Pekin=6941;Tokio=8578;Buenos Aires=12327;Sydney=15594
+Verdensrommet|er størst|Większe|Mniejsze|km średnicy|himmellegemer|Merkury=4879;Wenus=12104;Mars=6779;Jowisz=139820;Saturn=116460;Uran=50724;Księżyc=3474;Słońce=1391000;Pluton=2377
+Geografi|er lengst|Dłuższe|Krótsze|km|elver|Nil=6650;Dunaj=2850;Ren=1230;Tamiza=346;Missisipi=3770;Wołga=3530;Sekwana=777;Wisła=1020;Odra=840;Warta=795;San=458
+Film og serier|er lengst|Dłuższe|Krótsze|minut|filmer|Titanic=194;Kraina lodu=102;Toy Story=81;Avengers: Koniec gry=181;Barbie=114;Powrót króla=201;Mroczny Rycerz=152;Shrek=90;Pianista=150
+Penger|Co kosztowało więcej w dniu premiery|Droższe|Tańsze|dolarów|dingser|Pierwszy iPhone=499;Pierwszy iPod=399;Pierwsze PlayStation=299;PlayStation 3=599;Game Boy=90;Nintendo 64=199;Nintendo Wii=249;Sega Saturn=399;3DO=699;Game Boy Color=70
+>HINT
+Ośmiornica|Mam trzy serca|Moja krew jest niebieska|Potrafię zmieniać kolor|Pryskam atramentem|Mam osiem ramion
+Paryż|Płynie przeze mnie rzeka|Letnie igrzyska były u mnie trzy razy|Zakochani wieszają kłódki na moich mostach|Mam w sobie Luwr|Stoi u mnie wieża Eiffla
+Mikrofalówka,Kuchenka mikrofalowa,Mikrofala|Powstałam przez przypadek|Zaczęło się od batonika, który stopił się w kieszeni|W środku wszystko się u mnie kręci|Nie znoszę metalu|Odgrzewam wasze resztki
+Księżyc|Oddalam się o kilka centymetrów rocznie|Pokazuję wam zawsze tę samą stronę|Poruszam morzem|Chodziło po mnie dwanaście osób|Jestem w pełni mniej więcej raz w miesiącu
+Żyrafa|Prawie nie śpię|Mój język jest ciemny i ma prawie pół metra|Mam w szyi tyle samo kręgów co wy|Jem z czubków drzew|Jestem najwyższym zwierzęciem świata
+Islandia|Prawie nie mam lasów|Nie mam armii|Leżę na dwóch płytach|Mam gejzery i wulkany|Moją stolicą jest Reykjavík
+Spinacz,Spinacz biurowy|Mam mało wzrostu i dużo metalu|Kiedyś byłem prostym drutem|Wciska się mną małe guziki resetu|Microsoft dał mi oczy|Trzymam razem wasze kartki
+Słońce|Mam około 4,6 miliarda lat|Składam się głównie z wodoru|Wszystkie planety krążą wokół mnie|Jestem gwiazdą|Nie wolno na mnie patrzeć wprost
+Lego,Klocki Lego,Klocek Lego|Moja nazwa pochodzi z dwóch duńskich słów|Zaczynałem od drewnianych zabawek|Nadepnięcie na mnie strasznie boli|Mam własne parki rozrywki|Jestem kolorowym klockiem, który się wpina
+Szachy|Pochodzę prawdopodobnie z Indii|Mam 32 figury i pionki|Hetman jest u mnie najsilniejszy|Kończę się zwykle uściskiem dłoni|Wygrywa się u mnie matem
+Pingwin|Niektórzy z nas zalecają się kamykami|Jestem ptakiem|Pływam lepiej, niż chodzę|Nie mieszkam na biegunie północnym|Wyglądam jak we fraku
+Pizza|Jem się w kawałkach albo sztućcami|Jedna z moich wersji ma imię królowej|Ananas na mnie budzi kłótnie|Pochodzę z Neapolu|Jestem okrągła i jeżdżę w kwadratowym pudełku
+Kawa|Zaczynam jako ziarno|Podobno pochodzę z Etiopii|Po turecku zalewają mnie w szklance|Nie daję wam spać|Pijecie mnie z mlekiem albo czarną
+Japonia|Składam się z tysięcy wysp|Mam cesarza|Mam bardzo szybkie pociągi|Ode mnie pochodzi sushi|Na mojej fladze jest czerwone słońce
+Tęcza|Nikt nigdy nie dotarł do mojego końca|Tak naprawdę jestem kołem|Potrzebuję słońca i wody|Na moim końcu podobno stoi garnek złota|Mam siedem kolorów
+Leonardo da Vinci,Da Vinci,Leonardo|Moje notatki są pisane lustrzanie|Mam szkice maszyn latających|Mój obraz z gronostajem wisi w Krakowie|Moje imię nosi żółw ninja|Mona Lisa to moje dzieło
+Wampir,Drakula,Dracula|Nie lubię czosnku|Nie widać mnie w lustrze|Często trzeba mnie zaprosić do środka|Śpię w trumnie|Piję krew
+Spadochron|Leonardo da Vinci narysował jedną z moich wersji|Składają mnie z największą starannością|Jestem z materiału|Warto otworzyć mnie na czas|Przydaję się po skoku z samolotu
+Winda|Mam swoje wzloty i upadki|Ludzie w środku milczą|Często mam lustro|Mam guziki z numerami|Beze mnie trzeba iść po schodach
+Harry Potter,Harry|Moim pokojem jest schowek pod schodami|Rozmawiam z wężami|Mam sowę|Mam bliznę na czole|Uczę się w Hogwarcie
+Złoto,Złoty medal|Jestem pierwiastkiem numer 79|Nie rdzewieję|Moją czystość mierzy się w karatach|W Kalifornii wybuchła przeze mnie gorączka|Wieszają mnie na szyi zwycięzcy
+Odkurzacz|Ciągle mam apetyt i nigdy dość|Kot mnie nienawidzi|Mieszkam w schowku|Jem bardzo głośno|Czyszczę dywan
+Dentysta,Stomatolog|U mnie patrzy się w sufit|Zadaję pytania, na które nie da się odpowiedzieć|Mój fotel się rozkłada|Mam małe wiertło|Oglądam wasze zęby
+Pilot,Pilot do telewizora|Znikam, gdy mnie potrzebujecie|Zwykle leżę między poduszkami|Kto mnie trzyma, ten rządzi|Potrzebuję baterii|Zmieniam kanały
+Jeż|Zwijam się w kłębek ze strachu|Zimę przesypiam|Wychodzę nocą|W bajkach noszę jabłka na grzbiecie|Mam tysiące kolców
+Piłka,Piłka nożna|W pracy mnie kopią|Wszyscy za mną biegają|Ląduję w siatce|Tylko jedna osoba w drużynie może mnie łapać|Gracie mną przez 90 minut
+Kaczor Donald,Donald|Nie noszę spodni|Łatwo tracę cierpliwość|Mój samochód ma numer 313|Opiekuję się trzema siostrzeńcami|Mój wujek Sknerus jest bogaty
+Pralka|W pracy ciągle się kręcę|Dostaje mi się, gdy coś zniknie|Lubię proszek|Najbardziej trzęsę się na koniec|Wasze skarpetki już u mnie były
+Rower|Mam przerzutki, ale nie mam silnika|Trzeba na mnie trzymać równowagę|Bez pedałowania nie pojedziemy|Ściga się na mnie w Tour de Pologne|Mam dwa koła i dzwonek
+Bałwan|Czuję się świetnie, gdy wam jest zimno|Moje ręce to często patyki|Wiosną się kurczę|Mój nos da się zjeść|Składam się z wielkich kul śniegu
+Aparat,Aparat fotograficzny|Mrugam szybciej niż wy|Mam lampę, ale nie świecę cały czas|Ludzie mówią do mnie „ser”|Mieszkam w waszym telefonie|Robię zdjęcia
+Londyn|Jeden z moich mostów często myli się z innym|Mam osiem królewskich parków|Mapa mojego metra jest sławna|Letnie igrzyska były u mnie trzy razy|Stoi u mnie Big Ben
+Pszczoła|Tańczę, żeby pokazać drogę|Mam pięcioro oczu|Mam królową|Noszę paski|Robię miód
+Titanic|Płynąłem do Nowego Jorku|Moja orkiestra grała do końca|Brakowało na mnie szalup|Jest o mnie film z Leonardem DiCaprio|W 1912 roku uderzyłem w górę lodową
+Szczoteczka do zębów,Szczoteczka|Mieszkam w łazience|Warto mnie wymieniać co trzy miesiące|Mam włosie|Używacie mnie dwie minuty|Dbam o wasze zęby
+Egipt|Jestem głównie z piasku|Czczono u mnie koty|Pisano u mnie obrazkami|Płynie przeze mnie Nil|Mam piramidy
+Parasol,Parasolka|Często zostaję w autobusie|Wiatr potrafi mnie wywinąć|Mam druty|Otwarty w domu podobno przynoszę pecha|Dzięki mnie nie mokniecie
+Motyl|Smak czuję nogami|W młodości wyglądam zupełnie inaczej|Mieszkam przez chwilę w poczwarce|Miewam się w brzuchu u zakochanych|Mam kolorowe skrzydła
+Monopoly|U mnie wychodzi się z więzienia za pieniądze|Przeze mnie kłóci się wiele rodzin|Płacę, gdy mijacie Start|Mam domki, hotele i karty Szansy|Kupuje się u mnie ulice
+Smok|Istnieję tylko w legendach|Często pilnuję złota|Jestem w chińskim horoskopie|Jeden taki mieszkał pod Wawelem|Zieję ogniem
+Ziemniak,Kartofel,Pyra|Pochodzę z Ameryki Południowej|W Poznaniu mam własną nazwę|Mam oczka, ale nic nie widzę|Bywam w mundurku|Robi się ze mnie frytki
+Kura|Mam skrzydła, ale latam słabo|Jestem krewną dinozaurów|Śpię na grzędzie|Mój mąż pieje rano|Znoszę jajka
+Klucz|Znikam, gdy się spieszycie|Mam zęby, ale nie gryzę|Tworzą mnie też lecące żurawie|Zwykle wiszę na kółku|Otwieram drzwi
+Wulkan|Mogę spać setki lat|Potrafię zatrzymać samoloty|Zniszczyłem Pompeje|Mam krater|Pluję lawą
+Sherlock Holmes,Sherlock,Holmes|Gram na skrzypcach|Mój brat ma na imię Mycroft|Mój przyjaciel jest lekarzem|Mieszkam przy Baker Street 221B|Jestem słynnym detektywem
+Kangur|Trudno mi iść do tyłu|Umiem boksować|Jestem w herbie pewnego kraju|Pochodzę z Australii|Noszę młode w torbie
+Choinka|Moja tradycja przyszła z Niemiec|Gubię igły na dywan|Wieszacie na mnie bombki|Mam gwiazdę na czubku|Prezenty leżą pode mną
+Pinokio|Jestem z kawałka drewna|Świerszcz daje mi rady|Połknął mnie wielki potwór morski|Mój ojciec to Dżepetto|Mój nos rośnie, gdy kłamię
+Bursztyn|Jestem lżejszy, niż wyglądam|Kiedyś byłem żywicą|Czasem mam w środku owada|Handlowano mną na własnym szlaku|Szukacie mnie na plaży nad Bałtykiem
+Syrenka warszawska,Syrenka,Syrena|Mam tarczę i miecz|Podobno mieszkam w Wiśle|Moje imię nosił polski samochód|Mam rybi ogon|Jestem w herbie stolicy Polski
+Żubr|Jestem największym lądowym zwierzęciem Europy|Prawie wyginąłem sto lat temu|Jem dużo trawy i mam rogi|Jedna trawa i jedno piwo mają nazwę ode mnie|Mieszkam w Puszczy Białowieskiej
+>FELLES
+Merkury,Mars,Jowisz,Wenus|Planety o imionach rzymskich bogów
+Lech,Aleksander,Bronisław,Andrzej|Imiona prezydentów Polski
+Fortepian,Gitara,Harfa,Skrzypce|Instrumenty strunowe|Tak, fortepian też
+Krzyżówka,Sudoku,Rebus,Zagadka|Rzeczy, które się rozwiązuje
+Dar Pomorza,Batory,Błyskawica,Titanic|Znane statki i okręty
+Londyn,Paryż,Rzym,Barcelona|Miasta letnich igrzysk olimpijskich
+Szachy,Warcaby,Chińczyk,Monopoly|Gry planszowe
+Pizza,Moneta,Koło,Guzik|Rzeczy zwykle okrągłe
+Balon,Opona,Płuca,Materac plażowy|Rzeczy, które napełnia się powietrzem
+Ziemniak,Marchewka,Burak,Rzodkiewka|Warzywa rosnące pod ziemią
+Śnieg,Deszcz,Grad,Rosa|Postacie wody
+Król,Hetman,Goniec,Wieża|Figury szachowe
+Hyzio,Dyzio,Zyzio,Sknerus|Kaczory Disneya
+Sędzia,Prokurator,Świadek,Oskarżony|Osoby na rozprawie
+Tysiąc,Makao,Remik,Poker|Gry karciane
+Prince Polo,Grześki,Snickers,Bounty|Batony i wafelki czekoladowe
+Żółty,Czerwony,Zielony,Niebieski|Kolory kół olimpijskich|Piąte jest czarne
+Ołówek,Gumka,Linijka,Długopis|Rzeczy z piórnika
+Matejko,Kossak,Malczewski,Chełmoński|Polscy malarze
+Ross,Joey,Monica,Phoebe|Postacie z „Przyjaciół”
+Ringo,Paul,John,George|Beatlesi
+Slalom,Biathlon,Skoki,Bieg na 50 km|Sporty na nartach
+Stracciatella,Pistacja,Śmietanka,Bakalie|Smaki lodów
+Lew,Waga,Bliźnięta,Ryby|Znaki zodiaku
+Pik,Kier,Karo,Trefl|Kolory kart
+Belgia,Szwecja,Norwegia,Hiszpania|Kraje, które mają króla|W 2026 roku
+Śnieg,Cukier,Sól,Mleko|Białe rzeczy
+Grzebień,Piła,Zamek błyskawiczny,Krokodyl|Rzeczy, które mają zęby
+Zebra,Tygrys,Kod kreskowy,Pszczoła|Rzeczy w paski
+Cebula,Tort weselny,Atmosfera,Lazania|Rzeczy z warstw
+Nóż,Widelec,Łyżka,Pałeczki|Rzeczy, którymi się je
+Kurczę,Jagnię,Cielę,Źrebię|Młode zwierząt
+Książka,Zeszyt,Gazeta,Pamiętnik|Rzeczy, które mają strony
+Głowa,Ząb,Brzuch,Plecy|Rzeczy, które często bolą
+Java,Python,Ruby,Swift|Języki programowania
+Oscypek,Bundz,Twaróg,Bryndza|Polskie sery
+Ruskie,Z mięsem,Z kapustą i grzybami,Z jagodami|Rodzaje pierogów
+Dąb,Buk,Lipa,Brzoza|Drzewa
+Tango,Salsa,Walc,Polonez|Tańce
+Kostka,Łokieć,Kolano,Bark|Stawy
+Benny,Björn,Agnetha,Anni-Frid|ABBA
+Wolin,Uznam,Hel,Bornholm|Lądy w Bałtyku
+Wisła,Odra,Warta,Bug|Polskie rzeki
+Rysy,Giewont,Śnieżka,Tarnica|Polskie góry
+Biedronka,Trzmiel,Mrówka,Ważka|Owady
+Chopin,Moniuszko,Szymanowski,Penderecki|Polscy kompozytorzy
+Barszcz,Karp,Kutia,Makowiec|Potrawy na Wigilię
+Wajda,Kieślowski,Polański,Pawlikowski|Polscy reżyserzy
+Mickiewicz,Słowacki,Norwid,Szymborska|Polscy poeci
+Wawel,Wilanów,Malbork,Łańcut|Polskie zamki i pałace
+Żurek,Rosół,Barszcz,Flaki|Polskie zupy
+Lewandowski,Małysz,Stoch,Świątek|Polscy sportowcy
+>QUIZ
+#Geografi
+1|Jaki jest największy ocean świata?|Ocean Spokojny|Ocean Atlantycki;Ocean Indyjski;Ocean Arktyczny
+1|Na jakim kontynencie leży większość Egiptu?|Afryka|Azja;Europa;Ameryka Południowa
+1|Jakie państwo ma największą powierzchnię na świecie?|Rosja|Kanada;Chiny;Stany Zjednoczone
+1|Jaka rzeka płynie przez Warszawę?|Wisła|Odra;Warta;Bug
+1|Jaka rzeka płynie przez Wrocław?|Odra|Wisła;Warta;San
+1|Jaka rzeka płynie przez Poznań?|Warta|Wisła;Odra;Noteć
+1|Jakie jest najmniejsze państwo świata?|Watykan|Monako;San Marino;Malta
+1|Jaki jest najwyższy szczyt Polski?|Rysy|Śnieżka;Giewont;Babia Góra
+1|Nad jakim morzem leży Polska?|Nad Bałtykiem|Nad Morzem Północnym;Nad Adriatykiem;Nad Morzem Czarnym
+2|Jakie jest największe jezioro w Polsce?|Śniardwy|Mamry;Hańcza;Gopło
+2|Jakie jest najgłębsze jezioro w Polsce?|Hańcza|Śniardwy;Morskie Oko;Mamry
+2|W jakich górach leży Śnieżka?|W Karkonoszach|W Tatrach;W Bieszczadach;W Pieninach
+2|Jaki szczyt jest najwyższy w polskich Bieszczadach?|Tarnica|Turbacz;Babia Góra;Rysy
+2|Jaka rzeka jest najdłuższa w Europie?|Wołga|Dunaj;Ren;Wisła
+2|Jaka pustynia zajmuje dużą część Afryki Północnej?|Sahara|Gobi;Kalahari;Atakama
+2|Jaka jest największa wyspa świata?|Grenlandia|Madagaskar;Borneo;Wielka Brytania
+2|Jaka jest największa wyspa Polski?|Wolin|Uznam;Hel;Wyspa Sobieszewska
+2|Jaki kanał łączy Morze Śródziemne z Morzem Czerwonym?|Kanał Sueski|Kanał Panamski;Kanał Koryncki;Kanał Kiloński
+2|Jakie miasta tworzą Trójmiasto?|Gdańsk, Gdynia i Sopot|Gdańsk, Elbląg i Malbork;Toruń, Bydgoszcz i Grudziądz;Katowice, Gliwice i Bytom
+2|W jakim województwie leży Zakopane?|W małopolskim|W podkarpackim;W śląskim;W świętokrzyskim
+2|Jakie miasto jest stolicą województwa podlaskiego?|Białystok|Lublin;Suwałki;Olsztyn
+2|Jakie miasto jest stolicą województwa warmińsko-mazurskiego?|Olsztyn|Elbląg;Ełk;Giżycko
+2|W jakim państwie zaczyna się Dunaj?|W Niemczech|W Austrii;Na Węgrzech;W Rumunii
+2|Jakie góry ciągną się przez Amerykę Południową z północy na południe?|Andy|Góry Skaliste;Appalachy;Himalaje
+3|Jakie jest najgłębsze jezioro świata?|Bajkał|Loch Ness;Jezioro Górne;Titicaca
+3|Jakie państwo ma najdłuższą linię brzegową świata?|Kanada|Australia;Indonezja;Norwegia
+3|Z jakim jedynym państwem graniczy Portugalia?|Z Hiszpanią|Z Francją;Z Marokiem;Z Andorą
+3|Jakie dwa państwa Ameryki Południowej nie mają dostępu do morza?|Boliwia i Paragwaj|Peru i Urugwaj;Chile i Ekwador;Kolumbia i Gujana
+4|Jaki szczyt jest najwyższy w Ameryce Południowej?|Aconcagua|Chimborazo;Cotopaxi;Fitz Roy
+#Dyr
+1|Ile nóg ma pająk?|Osiem|Sześć;Dziesięć;Cztery
+1|Jakie zwierzę jest najwyższe na świecie?|Żyrafa|Słoń;Struś;Wielbłąd
+1|Jakie zwierzę jest największe na świecie?|Płetwal błękitny|Słoń;Kaszalot;Rekin wielorybi
+1|Co jedzą głównie pandy?|Bambus|Ryby;Trawę;Jagody
+1|Jakie zwierzę buduje tamy?|Bóbr|Wydra;Borsuk;Kret
+2|Ile serc ma ośmiornica?|Trzy|Jedno;Dwa;Osiem
+2|Jaki ptak potrafi latać do tyłu?|Koliber|Jaskółka;Zimorodek;Rudzik
+2|Jaki ssak naprawdę potrafi latać?|Nietoperz|Polatucha;Lemur;Wydra
+2|Jakie ssaki składają jaja?|Dziobak i kolczatka|Koala i wombat;Nietoperz i kret;Foka i mors
+2|Jaki wielki kot mruczy, ale nie ryczy?|Gepard|Lew;Tygrys;Jaguar
+2|Jakie zwierzę lądowe ma najdłuższą ciążę?|Słoń|Żyrafa;Nosorożec;Koń
+2|Co je głównie mięsożerca?|Mięso|Rośliny;Grzyby;Nasiona
+2|Jaki pingwin jest największy?|Cesarski|Królewski;Humboldta;Skalny
+2|Jak nazywa się samiec owcy?|Baran|Kozioł;Knur;Byk
+2|Jak nazywa się grupa wilków?|Wataha|Rój;Ławica;Klucz
+2|Jaki ptak jest w herbie Polski?|Orzeł bielik|Sokół wędrowny;Bocian biały;Jastrząb
+2|Jaki ptak przylatuje wiosną i według bajek przynosi dzieci?|Bocian|Żuraw;Łabędź;Skowronek
+2|Jaki jest największy ssak lądowy Europy?|Żubr|Łoś;Niedźwiedź;Jeleń
+2|Jak mieszkańcy Tatr nazywają zwierzę, które gwiżdże na alarm?|Świstak|Kozica;Ryś;Kuna
+2|W jakim lesie żyje najsłynniejsze stado żubrów w Polsce?|W Puszczy Białowieskiej|W Puszczy Noteckiej;W Borach Tucholskich;W Puszczy Kampinoskiej
+3|Które z tych zwierząt ma najsilniejszy uścisk szczęk?|Krokodyl różańcowy|Lew;Hiena;Niedźwiedź brunatny
+#Mat og drikke
+1|Z czego robi się wino?|Z winogron|Z jabłek;Ze śliwek;Z wiśni
+1|Z czego robi się hummus?|Z ciecierzycy|Z soczewicy;Z grochu;Z fasoli
+1|Co powstaje z ogórka w słonej wodzie z koprem?|Ogórek kiszony|Cukinia;Korniszon w miodzie;Mizeria
+1|Z jakiego warzywa robi się barszcz czerwony?|Z buraka|Z pomidora;Z papryki;Z marchwi
+1|Z czego robi się frytki?|Z ziemniaków|Z marchwi;Z ryżu;Z kukurydzy
+1|Co powstaje z wysuszonego winogrona?|Rodzynka|Daktyl;Figa;Suszona śliwka
+2|Co jest w pierogach ruskich?|Ziemniaki i twaróg|Kapusta i grzyby;Mięso i ryż;Jagody i śmietana
+2|Z jakiego mleka robi się tradycyjnie oscypek?|Z owczego|Z krowiego;Z koziego;Z kobylego
+2|Jaka przyprawa jest najdroższa na kilogram?|Szafran|Wanilia;Kardamon;Cynamon
+2|Jakie państwo produkuje najwięcej kawy?|Brazylia|Kolumbia;Etiopia;Włochy
+2|Dzięki czemu rośnie chleb?|Dzięki drożdżom lub zakwasowi|Dzięki soli;Dzięki cukrowi;Dzięki masłu
+2|Jaki alkohol jest w mojito?|Rum|Gin;Wódka;Tequila
+2|Z czego robi się tequilę?|Z niebieskiej agawy|Z trzciny cukrowej;Z jęczmienia;Z kaktusa
+2|Jak nazywa się zielona pasta do sushi?|Wasabi|Pesto;Guacamole;Chimichurri
+2|Z jakim miastem kojarzą się pierniki?|Z Toruniem|Z Krakowem;Z Lublinem;Z Łodzią
+2|Z jakim miastem kojarzą się rogale świętomarcińskie?|Z Poznaniem|Z Wrocławiem;Z Gdańskiem;Z Białymstokiem
+2|Z jakiego miasta pochodzi obwarzanek?|Z Krakowa|Z Warszawy;Z Kielc;Z Rzeszowa
+2|Co jest podstawą żurku?|Zakwas z mąki żytniej|Kwaśna śmietana;Sok z kapusty;Pomidory
+2|Co jest głównym składnikiem bigosu?|Kapusta|Ziemniaki;Fasola;Kasza
+2|Co jest charakterystyczne dla klusek śląskich?|Dziurka w środku|Kształt gwiazdy;Zielony kolor;Smak kawy
+3|Jaki owoc ma nasiona na zewnątrz?|Truskawka|Malina;Kiwi;Figa
+3|Jakiej witaminy brakowało marynarzom chorym na szkorbut?|Witaminy C|Witaminy A;Witaminy D;Witaminy B12
+#Film og serier
+1|Jak nazywa się kawiarnia w „Przyjaciołach”?|Central Perk|Monk’s;Café Nervosa;MacLaren’s
+1|Jak nazywa się kowboj z Toy Story?|Chudy|Buzz;Rex;Andy
+1|Do jakiej szkoły chodzi Harry Potter?|Hogwart|Durmstrang;Beauxbatons;Nibylandia
+1|Jakiego koloru są Smerfy?|Niebieskie|Zielone;Żółte;Fioletowe
+2|Jaki film dostał jedenaście Oscarów w 2004 roku?|Powrót króla|Gladiator;Avatar;Titanic
+2|Jaki numer ma James Bond?|007|006;009;077
+2|Kto napisał muzykę do Gwiezdnych wojen, Szczęk i Parku Jurajskiego?|John Williams|Hans Zimmer;Ennio Morricone;Wojciech Kilar
+2|W jakim mieście mieszkają Simpsonowie?|Springfield|Quahog;South Park;Bedrock
+2|Jak ma na imię hobbit, który niesie pierścień?|Frodo|Sam;Pippin;Merry
+2|Kto grał Jamesa Bonda w Casino Royale z 2006 roku?|Daniel Craig|Pierce Brosnan;Timothy Dalton;Roger Moore
+2|Jaki samochód jest wehikułem czasu w Powrocie do przyszłości?|DeLorean|Mustang;Corvette;Porsche
+2|Kto wyreżyserował „Misia”?|Stanisław Bareja|Juliusz Machulski;Marek Koterski;Andrzej Wajda
+2|Kto wyreżyserował „Seksmisję” i „Kilera”?|Juliusz Machulski|Stanisław Bareja;Wojciech Smarzowski;Marek Piwowski
+2|W jakim filmie Machulskiego dwóch mężczyzn budzi się w świecie samych kobiet?|Seksmisja|Vabank;Kingsajz;Vinci
+2|Jaki polski film dostał Oscara w 2015 roku?|Ida|Zimna wojna;Katyń;Pianista
+2|Kto wyreżyserował „Idę” i „Zimną wojnę”?|Paweł Pawlikowski|Krzysztof Kieślowski;Agnieszka Holland;Roman Polański
+2|Kto wyreżyserował „Człowieka z marmuru”?|Andrzej Wajda|Krzysztof Zanussi;Jerzy Hoffman;Krzysztof Kieślowski
+2|Kto nakręcił trylogię „Trzy kolory”?|Krzysztof Kieślowski|Andrzej Wajda;Andrzej Żuławski;Roman Polański
+2|Jak nazywa się pies z „Czterech pancernych”?|Szarik|Cywil;Reksio;Burek
+2|Jak nazywa się czołg z „Czterech pancernych”?|Rudy|Orzeł;Wojtek;Tygrys
+2|Kto grał kapitana Klossa w „Stawce większej niż życie”?|Stanisław Mikulski|Janusz Gajos;Franciszek Pieczka;Marek Perepeczko
+2|Z jakiego filmu pochodzą słowa „Ciemność, widzę ciemność”?|Z „Seksmisji”|Z „Misia”;Z „Rejsu”;Z „Psów”
+3|Jaki film nieanglojęzyczny jako pierwszy dostał Oscara dla najlepszego filmu?|Parasite|Życie jest piękne;Amelia;Roma
+3|Kto był pierwszym kinowym Jamesem Bondem?|Sean Connery|Roger Moore;George Lazenby;David Niven
+3|Jaki film Hitchcocka ma słynną scenę pod prysznicem?|Psychoza|Zawrót głowy;Okno na podwórze;Ptaki
+#Musikk
+1|Ilu było Beatlesów?|Czterech|Trzech;Pięciu;Sześciu
+1|W jakim zespole śpiewał Freddie Mercury?|Queen|Genesis;Pink Floyd;The Who
+1|Kogo nazywa się królem popu?|Michaela Jacksona|Elvisa Presleya;Prince’a;Justina Biebera
+1|Jaki instrument ma białe i czarne klawisze?|Fortepian|Gitara;Skrzypce;Flet
+2|Z jakiego miasta pochodzili Beatlesi?|Z Liverpoolu|Z Manchesteru;Z Londynu;Z Birmingham
+2|Ile strun mają skrzypce?|Cztery|Pięć;Sześć;Trzy
+2|Kto skomponował „Cztery pory roku”?|Vivaldi|Bach;Mozart;Beethoven
+2|Jaki kompozytor pisał dalej, choć tracił słuch?|Beethoven|Mozart;Chopin;Händel
+2|Co oznacza „piano” w nutach?|Grać cicho|Grać szybko;Grać głośno;Zatrzymać się
+2|Jaka trasa Taylor Swift biła rekordy w latach 2023 i 2024?|The Eras Tour|The Reputation Tour;The Red Tour;The Midnights Tour
+2|Jaki muzyk występował jako Ziggy Stardust?|David Bowie|Marc Bolan;Elton John;Iggy Pop
+2|Na jakim instrumencie grał Fryderyk Chopin?|Na fortepianie|Na skrzypcach;Na harfie;Na organach
+2|W jakiej miejscowości urodził się Fryderyk Chopin?|W Żelazowej Woli|W Krakowie;W Nohant;W Łowiczu
+2|Kto śpiewał „Dziwny jest ten świat”?|Czesław Niemen|Marek Grechuta;Krzysztof Krawczyk;Seweryn Krajewski
+2|Kto śpiewa „Małgośkę”?|Maryla Rodowicz|Irena Santor;Beata Kozidrak;Edyta Górniak
+2|Jaki zespół śpiewa „Autobiografię”?|Perfect|Lady Pank;Maanam;Budka Suflera
+2|Jaki zespół śpiewał „Whisky” o życiu na dworcach?|Dżem|Oddział Zamknięty;TSA;Republika
+2|Jaki zespół śpiewa „Mniej niż zero”?|Lady Pank|Perfect;Kombi;Kult
+2|Kto był wokalistką zespołu Maanam?|Kora|Kayah;Beata Kozidrak;Anna Jantar
+2|W jakim zespole śpiewa Beata Kozidrak?|Bajm|Maanam;Varius Manx;Łzy
+2|Kto śpiewał „Parostatek”?|Krzysztof Krawczyk|Zbigniew Wodecki;Andrzej Rosiewicz;Jerzy Połomski
+2|Kto śpiewał „Pszczółkę Maję”?|Zbigniew Wodecki|Krzysztof Krawczyk;Andrzej Zaucha;Marek Grechuta
+2|Jaki gatunek muzyki reprezentują Akcent i Boys?|Disco polo|Rap;Jazz;Metal
+3|Jak nazywa się dom Elvisa Presleya w Memphis?|Graceland|Neverland;Paisley Park;Sun House
+3|Jaki głos kobiecy jest najwyższy?|Sopran|Alt;Mezzosopran;Tenor
+#Sport
+1|Ile kół jest na fladze olimpijskiej?|Pięć|Cztery;Sześć;Siedem
+1|Jakiego koloru jest koszulka lidera Tour de France?|Żółta|Zielona;Różowa;Biała
+1|Jaki wielki turniej tenisowy gra się na trawie?|Wimbledon|Roland Garros;US Open;Australian Open
+1|W jakim sporcie zasłynął Adam Małysz?|W skokach narciarskich|W hokeju;W biathlonie;W narciarstwie alpejskim
+2|Jaki wielki turniej tenisowy gra się na mączce?|Roland Garros|Wimbledon;US Open;Australian Open
+2|Jaki sport uprawia Iga Świątek?|Tenis|Siatkówkę;Badminton;Golf
+2|Z jakiej miejscowości pochodzi Adam Małysz?|Z Wisły|Z Zakopanego;Ze Szczyrku;Z Karpacza
+2|Jaki polski skoczek zdobył trzy indywidualne złote medale olimpijskie?|Kamil Stoch|Adam Małysz;Dawid Kubacki;Piotr Żyła
+2|Jaka polska biegaczka narciarska zdobyła złoto w Vancouver?|Justyna Kowalczyk|Irena Szewińska;Otylia Jędrzejczak;Anita Włodarczyk
+2|W jakim sporcie rywalizuje Anita Włodarczyk?|W rzucie młotem|W pchnięciu kulą;W skoku o tyczce;W pływaniu
+2|W jakim sporcie zasłynął Robert Kubica?|W wyścigach samochodowych|W żużlu;W kolarstwie;W boksie
+2|W jakim sporcie zasłynął Bartosz Zmarzlik?|W żużlu|W boksie;W siatkówce;W szermierce
+2|W jakim sporcie Polacy byli mistrzami świata w 2014 i 2018 roku?|W siatkówce|W piłce ręcznej;W koszykówce;W hokeju
+2|W jakim sporcie zdobyła złoto Otylia Jędrzejczak?|W pływaniu|W wioślarstwie;W judo;W kajakarstwie
+2|Ile konkurencji ma dziesięciobój?|Dziesięć|Siedem;Osiem;Dwanaście
+2|Jak nazywają się w kręglach trzy strike’i z rzędu?|Turkey|Hat trick;Poker;Spare
+2|Jak nazywa się w golfie dołek z jednym uderzeniem mniej niż par?|Birdie|Eagle;Bogey;Albatros
+2|Jaki sport to Ryder Cup?|Golf|Żeglarstwo;Tenis;Wioślarstwo
+2|Kto jako pierwszy zdobył zimą Mount Everest z Leszkiem Cichym?|Krzysztof Wielicki|Jerzy Kukuczka;Adam Bielecki;Andrzej Zawada
+3|Kto jako pierwszy przebiegł milę poniżej czterech minut?|Roger Bannister|Sebastian Coe;Gunder Hägg;Jesse Owens
+3|Ile metrów ma basen olimpijski?|50 metrów|25 metrów;75 metrów;100 metrów
+#Historie
+1|Jaki statek zatonął w 1912 roku po zderzeniu z górą lodową?|Titanic|Lusitania;Vasa;Bismarck
+1|Kto jako pierwszy chodził po Księżycu?|Neil Armstrong|Buzz Aldrin;Jurij Gagarin;Michael Collins
+1|Jaki lud zbudował piramidy w Gizie?|Egipcjanie|Rzymianie;Grecy;Aztekowie
+1|Jaki mur upadł w 1989 roku?|Mur berliński|Wał Hadriana;Wielki Mur Chiński;Ściana Płaczu
+1|Kto był pierwszym historycznym władcą Polski?|Mieszko I|Bolesław Chrobry;Kazimierz Wielki;Władysław Jagiełło
+1|Jakie miasto było stolicą Polski przed Warszawą?|Kraków|Poznań;Lublin;Gdańsk
+2|Kto był pierwszym koronowanym królem Polski?|Bolesław Chrobry|Mieszko I;Bolesław Krzywousty;Władysław Łokietek
+2|Kto „zastał Polskę drewnianą, a zostawił murowaną”?|Kazimierz Wielki|Zygmunt Stary;Mieszko I;Stefan Batory
+2|Z kim walczyli Polacy i Litwini pod Grunwaldem?|Z Krzyżakami|Ze Szwedami;Z Turkami;Z Mongołami
+2|Kto dowodził wojskiem polskim pod Grunwaldem?|Władysław Jagiełło|Jan III Sobieski;Kazimierz Wielki;Tadeusz Kościuszko
+2|Jaki król pokonał Turków pod Wiedniem?|Jan III Sobieski|Stefan Batory;Zygmunt III Waza;August II Mocny
+2|Kto był ostatnim królem Polski?|Stanisław August Poniatowski|August III Sas;Jan Kazimierz;Zygmunt August
+2|Jak nazywa się szwedzki najazd na Polskę z 1655 roku?|Potop szwedzki|Kulturkampf;Rabacja;Rokosz
+2|Jakie trzy państwa dokonały rozbiorów Polski?|Rosja, Prusy i Austria|Rosja, Szwecja i Turcja;Prusy, Francja i Austria;Niemcy, Dania i Rosja
+2|Kto przywodził powstaniu z 1794 roku?|Tadeusz Kościuszko|Józef Piłsudski;Romuald Traugutt;Kazimierz Pułaski
+2|Kto objął władzę w Warszawie 11 listopada 1918 roku?|Józef Piłsudski|Roman Dmowski;Ignacy Paderewski;Wincenty Witos
+2|W jakim zakładzie Lech Wałęsa stał na czele strajku w sierpniu 1980 roku?|W Stoczni Gdańskiej|W Hucie Warszawa;W kopalni Wujek;W Ursusie
+2|Jaki angielski król miał sześć żon?|Henryk VIII|Karol I;Ryszard III;Jerzy III
+2|Jakie rzymskie miasto zasypał Wezuwiusz w 79 roku?|Pompeje|Ostia;Kartagina;Rawenna
+2|W jakim mieście zastrzelono Johna F. Kennedy’ego?|W Dallas|W Chicago;W Waszyngtonie;W Miami
+2|Jaka królowa Egiptu miała romans z Juliuszem Cezarem?|Kleopatra|Nefertiti;Hatszepsut;Izyda
+2|Gdzie Napoleon poniósł ostatnią klęskę w 1815 roku?|Pod Waterloo|Pod Trafalgarem;Pod Austerlitz;Pod Lipskiem
+2|Jak nazywa się zaraza z XIV wieku?|Czarna śmierć|Hiszpanka;Czerwona gorączka;Cholera
+2|Jakie państwo podarowało Stanom Zjednoczonym Statuę Wolności?|Francja|Wielka Brytania;Włochy;Niemcy
+3|Jak nazywał się pierwszy sztuczny satelita?|Sputnik|Explorer;Wostok;Łajka
+3|Na jakiej wyspie zmarł Napoleon?|Na Świętej Helenie|Na Elbie;Na Korsyce;Na Malcie
+3|Kto przeszedł Alpy ze słoniami?|Hannibal|Aleksander Wielki;Attyla;Spartakus
+#Teknologi
+1|Jaka firma robi iPhone’a?|Apple|Samsung;Google;Nokia
+1|Jak nazywa się po polsku znak @?|Małpa|Płotek;Gwiazdka;Ślimak
+2|Jak nazywa się asystentka głosowa Apple?|Siri|Alexa;Cortana;Bixby
+2|Kto wynalazł World Wide Web?|Tim Berners-Lee|Bill Gates;Steve Jobs;Alan Turing
+2|Ile bitów ma bajt?|Osiem|Cztery;Dziesięć;Szesnaście
+2|Jaką część nazywa się mózgiem komputera?|Procesor|Dysk;Ekran;Klawiaturę
+2|Jaka firma robi Windowsa?|Microsoft|Apple;IBM;Google
+2|Czego chce nadawca wiadomości phishingowej?|Ukraść dane|Sprzedać ryby;Przyspieszyć komputer;Uporządkować pocztę
+2|Jaka aplikacja z krótkimi filmami powstała w firmie ByteDance?|TikTok|Vine;Twitch;Snapchat
+2|Jaki komputer pokonał Garriego Kasparowa w szachy w 1997 roku?|Deep Blue|HAL;Watson;AlphaGo
+2|Jak nazywa się słynny chatbot OpenAI?|ChatGPT|Siri;Clippy;Watson
+2|Jaki europejski producent robi samolot A320?|Airbus|Boeing;Dassault;Embraer
+2|Jak nazywa się polski system szybkich płatności kodem z telefonu?|BLIK|PESEL;NFZ;ZUS
+2|Do czego służyła maszyna Mariana Rejewskiego, zwana bombą kryptologiczną?|Do łamania szyfru Enigmy|Do wysadzania mostów;Do liczenia podatków;Do prognozy pogody
+3|Czego dotyczy prawo Moore’a?|Liczby tranzystorów w układzie|Prędkości światła;Trwałości baterii;Cen internetu
+3|Jakiego systemu liczbowego używają komputery?|Dwójkowego|Dziesiętnego;Rzymskiego;Babilońskiego
+#Kroppen
+1|Jaki narząd pompuje krew?|Serce|Wątroba;Płuca;Nerki
+1|Czym oddychamy?|Płucami|Wątrobą;Żołądkiem;Nerkami
+2|Jaki jest największy narząd ciała?|Skóra|Wątroba;Mózg;Płuca
+2|Jaka kość jest najdłuższa?|Kość udowa|Piszczel;Obojczyk;Kość ramienna
+2|Jakie narządy filtrują krew i robią mocz?|Nerki|Serce i wątroba;Śledziona i żołądek;Płuca
+2|Jak nazywa się kolorowa część oka?|Tęczówka|Źrenica;Siatkówka;Soczewka
+2|Co przenosi tlen we krwi?|Czerwone krwinki|Białe krwinki;Płytki krwi;Osocze
+2|Jaką witaminę wytwarza skóra na słońcu?|Witaminę D|Witaminę C;Witaminę A;Witaminę K
+2|Co jest najtwardsze w ciele?|Szkliwo zębów|Kości;Paznokcie;Chrząstka
+2|Z ilu części, czyli komór i przedsionków, składa się serce?|Z czterech|Z dwóch;Z trzech;Z pięciu
+2|Jaki hormon obniża poziom cukru we krwi?|Insulina|Adrenalina;Melatonina;Estrogen
+3|Ile par chromosomów ma zwykle człowiek?|23|21;46;32
+3|Jaką grupę krwi można w nagłym wypadku podać prawie każdemu?|0 Rh−|AB Rh+;A Rh+;B Rh−
+3|Jak nazywa się najmniejsza kość ciała?|Strzemiączko|Młoteczek;Kowadełko;Kość ogonowa
+#Språk
+1|Ile samogłosek słychać w słowie „źdźbło”?|Jedną|Dwie;Trzy;Żadnej
+1|Jaka litera polskiego alfabetu nigdy nie zaczyna słowa?|Ń|Ż;Ś;Ł
+2|Jak nazywa się słowo czytane tak samo od tyłu, jak „kajak”?|Palindrom|Synonim;Anagram;Akronim
+2|Jak nazywają się słowa o tym samym znaczeniu?|Synonimy|Antonimy;Homonimy;Akronimy
+2|Jak nazywają się słowa o przeciwnym znaczeniu?|Antonimy|Synonimy;Anagramy;Przysłówki
+2|Jaki język ma najwięcej rodzimych użytkowników?|Mandaryński|Angielski;Hiszpański;Hindi
+2|Jakim językiem mówi się w Brazylii?|Portugalskim|Hiszpańskim;Tupi;Francuskim
+2|Do jakiej grupy języków należy polski?|Do języków słowiańskich|Do języków germańskich;Do języków romańskich;Do języków celtyckich
+2|Jaki język zapisuje się od prawej do lewej?|Arabski|Grecki;Rosyjski;Turecki
+2|Jakim alfabetem zapisuje się rosyjski?|Cyrylicą|Alfabetem łacińskim;Alfabetem greckim;Alfabetem arabskim
+2|Jaka jest liczba mnoga słowa „rok”?|Lata|Roki;Rocze;Rokowie
+2|Jaka forma jest poprawna?|Wziąć|Wziąść;Wziońć;Wziąc
+2|Jak pisze się to poprawnie?|Naprawdę|Na prawdę;Naprawde;Na prawde
+2|Na jaki przypadek odpowiadają pytania „kogo? czego?”|Na dopełniacz|Na mianownik;Na celownik;Na wołacz
+2|Jaki przypadek jest w okrzyku „Mamo!”?|Wołacz|Biernik;Narzędnik;Miejscownik
+2|Jakim językiem regionalnym mówi się na Kaszubach?|Kaszubskim|Łemkowskim;Łużyckim;Karaimskim
+3|Jak nazywa się nauka o pochodzeniu słów?|Etymologia|Entomologia;Fonologia;Ekologia
+3|Czego przykładami są „bum” i „miau”?|Onomatopei|Aliteracji;Metafor;Palindromów
+#Norge
+1|Jakie jest pięć państw nordyckich?|Dania, Norwegia, Szwecja, Finlandia i Islandia|Dania, Norwegia, Szwecja, Niemcy i Polska;Dania, Norwegia, Finlandia, Estonia i Łotwa;Dania, Islandia, Irlandia, Szkocja i Norwegia
+1|Co widać czasem zimą na nocnym niebie w północnej Norwegii?|Zorzę polarną|Krzyż Południa;Słońce o północy;Zielony Księżyc
+2|Co to jest norweski brunost?|Słodki brązowy ser|Wędzona kiełbasa;Gorzka czekolada;Cieniutki chleb
+2|Co oznacza szwedzkie słowo „lagom”?|W sam raz|Prawo;Powoli;Pyszne
+2|Jakie duńskie słowo oznacza miły, przytulny nastrój?|Hygge|Sisu;Sauna;Lagom
+2|Jakie fińskie słowo oznacza, że nigdy się nie poddajemy?|Sisu|Sauna;Kalsarikännit;Hygge
+2|Co to jest dzień polarny?|Czas, gdy latem słońce nie zachodzi|Święto niedźwiedzi;Najkrótszy dzień roku;Szwedzki napój
+2|Jakie dwa państwa nordyckie nie należą do Unii Europejskiej?|Norwegia i Islandia|Dania i Finlandia;Norwegia i Dania;Finlandia i Islandia
+2|Jak kończą się zwykle islandzkie nazwiska?|Na -son albo -dóttir|Na -ski albo -ska;Na -ez;Na -opoulos
+2|Jaką nagrodę wręcza się co roku w grudniu w Oslo?|Pokojową Nagrodę Nobla|Nagrodę Nobla z fizyki;Złotego Lwa;Polar Music Prize
+2|Jaki most łączy Kopenhagę i Malmö?|Most nad Sundem|Most nad Wielkim Bełtem;Most Svinesund;Most Fehmarn
+2|Z jakiego kraju jest IKEA?|Ze Szwecji|Z Danii;Z Norwegii;Z Finlandii
+2|Do jakiego państwa płynie prom ze Świnoujścia do Ystad?|Do Szwecji|Do Danii;Do Norwegii;Do Finlandii
+3|Kto przepłynął Pacyfik na tratwie Kon-Tiki?|Thor Heyerdahl|Roald Amundsen;Fridtjof Nansen;Leif Eriksson
+3|Jak nazywa się islandzki parlament?|Althing|Storting;Folketing;Riksdag
+#Rart
+2|Co dostał na końcu Kanadyjczyk, który zaczął wymiany od czerwonego spinacza?|Dom|Samolot;Konia wyścigowego;Wyspę
+2|Jak pieszczotliwie nazywa się potwora z Loch Ness?|Nessie|Lochy;Monty;Nora
+2|Za co płacono w Anglii tak zwanemu „knocker-up”?|Za budzenie rano|Za naprawę drzwi;Za kołatkę;Za grę na bębnie
+2|Jakie państwo ma muzeum penisów?|Islandia|Francja;Egipt;Brazylia
+2|Jakie zwierzę jako pierwsze okrążyło Ziemię?|Pies|Małpa;Kot;Mysz
+2|Kto przeszedł w 1974 roku po linie między wieżami World Trade Center?|Philippe Petit|Alain Robert;David Blaine;Harry Houdini
+2|Jaki owoc przyklejony taśmą do ściany to dzieło Maurizia Cattelana?|Banan|Jabłko;Pomarańcza;Cytryna
+2|Co rośnie krzywo w słynnym lesie pod Gryfinem?|Sosny|Dęby;Grzyby;Brzozy
+2|Co stoi do góry nogami w Szymbarku na Kaszubach?|Dom|Samochód;Kościół;Pomnik
+3|Jak nazywa się zapach deszczu na suchej ziemi?|Petrichor|Ozonia;Pluwiora;Terranol
+3|Jak nazywa się rowek między nosem a ustami?|Rynienka podnosowa|Gładzizna;Diastema;Obłączek
+#Lov og rett
+1|Kto prowadzi rozprawę?|Sędzia|Woźny;Prokurator;Świadek
+1|Co musi mówić świadek w sądzie?|Prawdę|Dowcip;Tylko swoje imię;Całe swoje życie
+1|Czym stuka sędzia w amerykańskich filmach?|Młotkiem|Dzwonkiem;Berłem;Linijką
+2|Jak nazywa się osoba, której sprawę sądzi sąd karny?|Oskarżony|Prokurator;Protokolant;Świadek
+2|Co to jest alibi?|Dowód, że było się gdzie indziej|Przyznanie się;Mandat;Tajny świadek
+2|Co robi świadek, który kłamie w sądzie?|Składa fałszywe zeznania|Popełnia kradzież;Dokonuje włamania;Ucieka z aresztu
+2|Co trzyma Temida oprócz miecza?|Wagę|Koronę;Pochodnię;Klucz
+2|Co ma często Temida na oczach?|Opaskę|Okulary;Welon;Maskę
+2|Jaki jest najważniejszy akt prawny w Polsce?|Konstytucja|Kodeks cywilny;Kodeks drogowy;Regulamin Sejmu
+2|Jaka izba parlamentu pracuje obok Sejmu?|Senat|Trybunał Stanu;Rada Ministrów;Najwyższa Izba Kontroli
+2|Kto broni oskarżonego?|Obrońca|Prokurator;Ława przysięgłych;Biegły
+2|Kto oskarża w imieniu państwa?|Prokurator|Notariusz;Protokolant;Komornik
+2|Jak nazywa się urzędnik, który ściąga długi po wyroku sądu?|Komornik|Notariusz;Kurator;Ławnik
+2|Jak nazywa się numer identyfikacyjny mieszkańców Polski?|PESEL|NIP;REGON;PIT
+3|Jaki gangster trafił do więzienia za podatki?|Al Capone|John Dillinger;Bugsy Siegel;Lucky Luciano
+3|W jakim mieście siedzibę ma Międzynarodowy Trybunał Sprawiedliwości?|W Hadze|W Brukseli;W Genewie;W Strasburgu
+#Verdensrommet
+1|Jak nazywa się nasza galaktyka?|Droga Mleczna|Andromeda;Wielka Niedźwiedzica;Orion
+1|Czym jest Słońce?|Gwiazdą|Planetą;Księżycem;Kometą
+1|Ile planet ma Układ Słoneczny?|Osiem|Siedem;Dziewięć;Dziesięć
+2|Co w 2006 roku zostało planetą karłowatą?|Pluton|Merkury;Mars;Neptun
+2|Kto jako pierwszy poleciał w kosmos?|Jurij Gagarin|Neil Armstrong;John Glenn;Alan Shepard
+2|Jaka kobieta jako pierwsza poleciała w kosmos?|Walentina Tierieszkowa|Sally Ride;Swietłana Sawicka;Mae Jemison
+2|Jaki program zabrał astronautów na Księżyc?|Apollo|Gemini;Mercury;Artemis
+2|W którą stronę zwrócony jest warkocz komety?|W stronę przeciwną do Słońca|W stronę Ziemi;W stronę Księżyca;W stronę Jowisza
+2|Czym jest spadająca gwiazda?|Okruchem, który płonie w powietrzu|Gwiazdą, która spada;Satelitą;Planetą
+2|Jaki teleskop kosmiczny wystrzelono w 1990 roku?|Hubble|Kepler;Webb;Galileo
+2|Kto „wstrzymał Słońce, ruszył Ziemię”?|Mikołaj Kopernik|Galileusz;Isaac Newton;Jan Heweliusz
+2|Kto był pierwszym Polakiem w kosmosie?|Mirosław Hermaszewski|Sławosz Uznański-Wiśniewski;Jan Heweliusz;Zenon Jankowski
+2|Jaki Polak poleciał na Międzynarodową Stację Kosmiczną w 2025 roku?|Sławosz Uznański-Wiśniewski|Mirosław Hermaszewski;Aleksander Wolszczan;Zenon Jankowski
+2|Co utrzymuje planety wokół Słońca?|Grawitacja|Magnetyzm;Wiatr;Światło
+3|Co odkrył Aleksander Wolszczan na początku lat 90.?|Pierwsze planety poza Układem Słonecznym|Wodę na Marsie;Pierścienie Saturna;Czarną dziurę
+3|Jaka gwiazda leży najbliżej Układu Słonecznego?|Proxima Centauri|Syriusz;Gwiazda Polarna;Betelgeza
+3|Ile mniej więcej trwa jedno okrążenie Ziemi przez stację kosmiczną?|90 minut|12 godzin;24 godziny;10 minut
+3|Na jakiej planecie doba jest najkrótsza?|Na Jowiszu|Na Merkurym;Na Ziemi;Na Wenus
+#Gåter
+1|Co trzeba rozbić przed użyciem?|Jajko|Okno;Obietnicę;Butelkę
+1|Co ma wskazówki, ale nie daje rad?|Zegar|Nauczyciel;Mapa;Kompas
+1|Co robi się mokre, gdy suszy?|Ręcznik|Słońce;Suszarka;Rzeka
+1|Co zawsze rośnie i nigdy nie maleje?|Wiek|Winda;Balon;Temperatura
+1|Co ma szyjkę, ale nie ma głowy?|Butelka|Żyrafa;Wąż;Węzeł
+1|Co można złapać, ale nie można rzucić?|Katar|Piłkę;Rybę;Bumerang
+1|Co ma zęby, ale nie je?|Grzebień|Rekin;Dentysta;Zebra
+2|Co się powiększa, gdy się z tego zabiera?|Dziura|Tort;Dług;Cień
+2|Co podróżuje po świecie, siedząc cały czas w rogu?|Znaczek pocztowy|Pilot;Globus;Pająk
+2|Co jest twoje, a częściej używają tego inni?|Twoje imię|Twój telefon;Twój samochód;Twoje łóżko
+2|Co jest pełne dziur, a trzyma wodę?|Gąbka|Sitko;Skarpetka;Siatka
+2|Mam miasta bez domów i rzeki bez wody. Czym jestem?|Mapą|Filmem;Pustynią;Snem
+2|Im więcej ich robisz, tym więcej zostaje za tobą. Co to jest?|Kroki|Pocałunki;Prezenty;Rady
+2|Powiesz moje imię i już mnie nie ma. Czym jestem?|Ciszą|Duchem;Tajemnicą;Echem
+2|Im dłużej stoję, tym jestem mniejsza, a przy tym płaczę. Czym jestem?|Świecą|Śniegową kulą;Dzwonnicą;Latarnią
+3|Człowiek pcha swój samochód do hotelu i traci wszystkie pieniądze. Co się stało?|Gra w Monopoly|Ktoś go okradł;Zepsuł mu się samochód;To sen
+3|Który miesiąc ma 28 dni?|Wszystkie|Tylko luty;Żaden;Kwiecień
+3|Rolnik ma 17 owiec i wszystkie oprócz dziewięciu uciekają. Ile zostaje?|Dziewięć|Osiem;17;Żadna
+#90- og 2000-tallet
+1|Jak nazywało się wirtualne zwierzątko, które trzeba było codziennie karmić?|Tamagotchi|Furby;Pokémon;Nintendogs
+1|Jaki prawie niezniszczalny telefon miał grę Snake?|Nokia 3310|iPhone 3G;BlackBerry;Motorola Razr
+2|Jaka puchata zabawka zaczęła gadać w 1998 roku?|Furby|Tamagotchi;Teletubisie;Gizmo
+2|Jaki polski komunikator miał żółte słoneczko?|Gadu-Gadu|Tlen;ICQ;Skype
+2|Jaki serwis łączył w Polsce dawnych kolegów z klasy?|Nasza Klasa|Grono;Fotka;MySpace
+2|Jaki serwis z piosenkami rozgniewał branżę muzyczną w 1999 roku?|Napster|Spotify;iTunes;Shazam
+2|Jak nazywała się sklonowana w Szkocji owca?|Dolly|Molly;Polly;Shaun
+2|Co trzeba było przewinąć przed oddaniem do wypożyczalni?|Kasetę wideo|Płytę DVD;Grę;Płytę CD
+2|Jaka piosenka Las Ketchup była hitem lata 2002?|Aserejé|Macarena;Bomba;Vamos a bailar
+2|Jaki zespół opuścił Robbie Williams w 1995 roku?|Take That|Boyzone;Westlife;East 17
+2|Jaka konsola Nintendo z ruchowym pilotem pojawiła się w 2006 roku?|Wii|GameCube;Switch;DS
+2|Jaki irytujący dzwonek był hitem w 2005 roku?|Crazy Frog|Baby Shark;Taniec kaczuszek;Hamster Dance
+2|Jaki proszek na napój jadło się w szkole na sucho?|Oranżadę w proszku|Kakao;Budyń;Kisiel
+2|Jakie krążki z paczek chipsów zbierały dzieci w latach 90.?|Tazo|Kapsle;Karteczki;Bierki
+#Norsk TV
+1|Jak nazywa się żółta gąbka mieszkająca na dnie morza?|SpongeBob|Patryk;Skalmar;Sandy
+1|Co obraca trener w The Voice, gdy podoba mu się głos?|Fotel|Mikrofon;Scenę;Lampę
+2|Jak ma na nazwisko Ned, sąsiad Simpsonów?|Flanders|Hibbert;Burns;Winchester
+2|W jakim serialu walczy się o tron z mieczy?|Gra o tron|Wikingowie;Wiedźmin;Upadek królestwa
+2|Kto jest narratorem wielu przyrodniczych filmów BBC?|David Attenborough|Brian Cox;Bear Grylls;Steve Irwin
+1|Jaki teleturniej prowadził przez lata Tadeusz Sznuk?|Jeden z dziesięciu|Familiada;Koło Fortuny;Milionerzy
+1|Jaki program słynie z sucharów Karola Strasburgera?|Familiada|Jeden z dziesięciu;Va banque;Jaka to melodia?
+2|Jaki teleturniej prowadził przez lata Hubert Urbański?|Milionerzy|Familiada;Wielka gra;Jeden z dziesięciu
+2|Jaki teleturniej prowadził przez lata Robert Janowski?|Jaka to melodia?|Koło Fortuny;Familiada;Milionerzy
+2|W jakim serialu rodzina Mostowiaków mieszka w Grabinie?|M jak miłość|Klan;Na dobre i na złe;Na Wspólnej
+2|W jakim serialu grają Lubiczowie?|Klan|Plebania;Złotopolscy;Barwy szczęścia
+2|Kto grał Ferdynanda Kiepskiego?|Andrzej Grabowski|Cezary Pazura;Bartosz Żukowski;Ryszard Kotys
+2|Gdzie rozgrywa się serial „Ranczo”?|W Wilkowyjach|W Grabinie;W Leśnej Górze;W Złotopolicach
+2|Jak nazywa się szpital w „Na dobre i na złe”?|Leśna Góra|Wilkowyje;Grabina;Zielone Wzgórze
+2|Gdzie rozwiązuje zagadki ojciec Mateusz?|W Sandomierzu|W Kazimierzu;W Zamościu;W Lublinie
+2|Kto zagrał ojca Mateusza?|Artur Żmijewski|Cezary Żak;Piotr Fronczewski;Paweł Małaszyński
+3|W jakim mieście rozgrywa się serial The Wire?|W Baltimore|W Bostonie;W Detroit;W Chicago
+#Rekorder
+1|Jaka góra jest najwyższa na świecie nad poziomem morza?|Mount Everest|K2;Kilimandżaro;Mont Blanc
+1|Jakie zwierzę lądowe jest najszybsze?|Gepard|Lew;Koń;Chart
+2|Jaki budynek był najwyższy na świecie w 2025 roku?|Burdż Chalifa|Shanghai Tower;One World Trade Center;Taipei 101
+2|Jaka gorąca pustynia jest największa na świecie?|Sahara|Gobi;Pustynia Arabska;Kalahari
+2|Kto zdobył najwięcej medali olimpijskich?|Michael Phelps|Usain Bolt;Łarysa Łatynina;Carl Lewis
+2|Jaki ptak jest największy na świecie?|Struś|Emu;Kondor;Albatros
+2|Jaki ptak jest najmniejszy na świecie?|Koliberek hawański|Strzyżyk;Wróbel;Mysikrólik
+2|Jakie państwo miało najwięcej mieszkańców w 2025 roku?|Indie|Chiny;Stany Zjednoczone;Indonezja
+2|Jaka gra komputerowa sprzedała się najlepiej?|Minecraft|Tetris;Wii Sports;Super Mario Bros.
+2|Jaka rafa jest największa na świecie?|Wielka Rafa Koralowa|Rafa Morza Czerwonego;Rafa w Belize;Rafa na Florydzie
+2|Jakie muzeum ma najwięcej gości na świecie?|Luwr|British Museum;Prado;Muzea Watykańskie
+2|Jaki budynek był najwyższy w Polsce w 2025 roku?|Varso Tower|Pałac Kultury i Nauki;Sky Tower;Warsaw Spire
+2|Jaki zamek pod względem powierzchni uchodzi za największy na świecie?|Zamek w Malborku|Wawel;Wersal;Zamek w Pradze
+3|Jaki wodospad jest najwyższy na świecie?|Salto Angel|Niagara;Wodospad Wiktorii;Iguazú
+3|Jakie państwo ma podobno najstarszą używaną flagę?|Dania|Japonia;Grecja;Brazylia
+#Penger
+1|Jaką walutą płaci się w Stanach Zjednoczonych?|Dolarem|Funtem;Euro;Peso
+1|Jak nazywają się pieniądze za pracę?|Pensja|Podatek;Czynsz;Pożyczka
+1|Ile groszy ma złoty?|100|10;50;1000
+2|Kto jest na banknocie jednodolarowym?|George Washington|Abraham Lincoln;Benjamin Franklin;Thomas Jefferson
+2|Jak nazywa się ogólny wzrost cen?|Inflacja|Deflacja;Odsetki;Dywidenda
+2|Co płaci się dodatkowo przy spłacie pożyczki?|Odsetki|Czynsz;Napiwek;Mandat
+2|Jaka ulica w Nowym Jorku kojarzy się z finansami?|Wall Street|Broadway;Fifth Avenue;Park Avenue
+2|Jaka była pierwsza słynna kryptowaluta?|Bitcoin|Ethereum;Dogecoin;Litecoin
+2|Jaka była podstawowa stawka VAT w Polsce w 2025 roku?|23 procent|8 procent;19 procent;25 procent
+2|Jak nazywa się część zysku wypłacana akcjonariuszom?|Dywidenda|Premia;Zaliczka;Prowizja
+2|Jaki władca jest na banknocie 10 zł?|Mieszko I|Bolesław Chrobry;Władysław Jagiełło;Kazimierz Wielki
+2|Jaki władca jest na banknocie 100 zł?|Władysław Jagiełło|Mieszko I;Zygmunt Stary;Jan III Sobieski
+2|Jaki władca jest na banknocie 500 zł?|Jan III Sobieski|Zygmunt Stary;Kazimierz Wielki;Stefan Batory
+2|W jakim mieście siedzibę ma Europejski Bank Centralny?|We Frankfurcie|W Brukseli;W Paryżu;W Luksemburgu
+2|W jakim mieście działa polska giełda papierów wartościowych?|W Warszawie|W Krakowie;W Łodzi;W Katowicach
+3|Jakie państwo pierwsze miało papierowe pieniądze?|Chiny|Włochy;Szwecja;Anglia
+#Natur og vær
+1|Co traci jesienią wiele drzew?|Liście|Korzenie;Korę;Gałęzie
+1|Czego rośliny potrzebują od Słońca?|Światła|Hałasu;Soli;Wiatru
+2|Jak nazywa się osoba badająca pogodę?|Meteorolog|Geolog;Astronom;Biolog
+2|Jakie chmury przynoszą burze?|Cumulonimbusy|Cirrusy;Stratusy;Altocumulusy
+2|Jak rośliny robią pokarm ze światła?|Dzięki fotosyntezie|Dzięki trawieniu;Dzięki fermentacji;Dzięki parowaniu
+2|Jak nazywa się stopiona skała, która wypływa z wulkanu?|Lawa|Magma;Granit;Popiół
+2|Jaka skala mierzy siłę wiatru?|Beauforta|Richtera;Kelvina;Scoville’a
+2|Jak nazywa się spokojny środek huraganu?|Oko|Nos;Serce;Dziura
+2|Jaki gaz pochłaniają drzewa?|Dwutlenek węgla|Hel;Wodór;Neon
+2|Co się liczy, żeby poznać wiek ściętego drzewa?|Słoje|Gałęzie;Liście;Korzenie
+2|Jak nazywa się ciepły i silny wiatr w Tatrach?|Halny|Bora;Mistral;Pasat
+2|Jak nazywa się ciepły okres wczesną jesienią z pajęczynami w powietrzu?|Babie lato|Zimna Zośka;Przedwiośnie;Odwilż
+2|Jak nazywają się zimne dni w połowie maja, z Pankracym, Serwacym i Bonifacym?|Zimni ogrodnicy|Babie lato;Trzej królowie;Zaduszki
+2|Co wywołuje przypływy i odpływy?|Przyciąganie Księżyca i Słońca|Wiatr;Podwodne wulkany;Wieloryby
+2|Co robią stalaktyty?|Zwisają ze stropu jaskini|Rosną z dna;Pływają po morzu;Spadają z chmur
+2|Jaka roślina kwitnie według legendy w noc świętojańską?|Paproć|Pokrzywa;Mech;Sosna
+3|Jak nazywa się najniższa warstwa atmosfery?|Troposfera|Stratosfera;Warstwa ozonowa;Mezosfera
+#Barndom
+1|W co się bawi, gdy jedna osoba liczy, a reszta się chowa?|W chowanego|W komórki do wynajęcia;W ciuciubabkę;W zbijaka
+1|Kto zostawia pieniądze za ząb pod poduszką?|Wróżka Zębuszka|Baba Jaga;Wilkołak;Święty Mikołaj
+1|Kto przynosi prezenty 6 grudnia?|Święty Mikołaj|Zając wielkanocny;Trzej Królowie;Bocian
+1|Co robi się w grze w gorące krzesła, gdy muzyka cichnie?|Siada|Stoi nieruchomo;Skacze;Klaszcze
+1|Jaki miś w czerwonej koszulce kocha miodek?|Kubuś Puchatek|Paddington;Uszatek;Coralgol
+1|Co Paddington lubi w kanapkach?|Marmoladę pomarańczową|Miód;Ser;Rybę
+1|W co gra się na polach narysowanych kredą na chodniku?|W klasy|W kapsle;W kulki;W gumę
+1|Jak nazywa się małpka Pippi?|Pan Nilsson|Pan Kleks;Zefirek;Ferdynand
+1|Jaki miś ma klapnięte uszko?|Miś Uszatek|Miś Coralgol;Kubuś Puchatek;Paddington
+1|Jaki piesek z łatami ratuje zwierzęta na podwórku?|Reksio|Szarik;Pluto;Cywil
+1|Kim są Bolek i Lolek dla siebie?|Braćmi|Sąsiadami;Ojcem i synem;Kosmitami
+1|Do jakiego miasta wędruje Koziołek Matołek, żeby go podkuli?|Do Pacanowa|Do Koziej Wólki;Do Krakowa;Do Poznania
+1|Co mówi się 1 kwietnia, gdy żart się uda?|Prima aprilis|Sto lat;Smacznego;Wesołych Świąt
+2|Kto prowadzi akademię na ulicy Czekoladowej?|Pan Kleks|Pan Tik-Tak;Profesor Pimko;Pan Kuleczka
+2|Co „stoi na stacji” w wierszu Juliana Tuwima?|Lokomotywa|Tramwaj;Rzepka;Autobus
+2|Co zjada bardzo głodna gąsienica w poniedziałek?|Jabłko|Dwie gruszki;Trzy śliwki;Tort
+2|Jak zaczynają się polskie bajki o dalekich krainach?|Za siedmioma górami, za siedmioma lasami|I żyli długo i szczęśliwie;Sezamie, otwórz się;Koniec i bomba
+2|Jak nazywały się w PRL-u wieczorne bajki w telewizji?|Dobranocki|Teleranek;Sonda;Pegaz
+#Hjemme
+1|Czym usuwa się zagniecenia z koszuli?|Żelazkiem|Tosterem;Czajnikiem;Mopem
+1|Gdzie trzyma się otwarte mleko, żeby było świeże?|W lodówce|W piekarniku;W szafie;W łazience
+1|Czym czyści się dywan?|Odkurzaczem|Zmywarką;Suszarką;Grabiami
+1|W czym gotuje się wodę na herbatę?|W czajniku|W wazonie;W durszlaku;W mikserze
+2|Czego nigdy nie wolno mieszać, bo powstaje trujący gaz?|Wybielacza z amoniakiem|Octu z wodą;Soli z cukrem;Mydła z wodą
+2|Do czego służy poziomica?|Do sprawdzania, czy coś jest równo|Do mierzenia ciepła;Do szukania rur;Do cięcia szkła
+2|Czym usuwa się kamień z czajnika?|Octem lub kwaskiem cytrynowym|Mlekiem;Olejem;Masłem
+2|Jakim narzędziem skręca się meble z IKEA?|Imbusem|Młotkiem;Dłutem;Łomem
+2|Co robi się, gdy zapali się olej na patelni?|Przykrywa się i wyłącza kuchenkę|Polewa się wodą;Wynosi się na dwór;Dmucha się
+2|Jak nazywa się wypełnienie między płytkami?|Fuga|Szpachla;Listwa;Tynk
+2|Co pomaga nie płakać przy krojeniu cebuli?|Zimna cebula i ostry nóż|Śpiew;Krojenie w słońcu;Obieranie łyżką
+2|Do którego pojemnika w Polsce wrzuca się papier?|Do niebieskiego|Do żółtego;Do zielonego;Do brązowego
+2|Do którego pojemnika w Polsce wrzuca się plastik i metal?|Do żółtego|Do niebieskiego;Do zielonego;Do czarnego
+#Naturfag
+1|W jakiej temperaturze wrze woda na poziomie morza?|100 °C|50 °C;80 °C;200 °C
+1|Czym jest H₂O?|Wodą|Solą;Tlenem;Cukrem
+2|Jakie są trzy najczęstsze stany skupienia?|Stały, ciekły i gazowy|Gorący, letni i zimny;Drewno, metal i szkło;Światło, dźwięk i ciepło
+2|Jakiego gazu z powietrza potrzebujemy do życia?|Tlenu|Azotu;Helu;Tlenku węgla
+2|Jakiego gazu jest w powietrzu najwięcej?|Azotu|Tlenu;Dwutlenku węgla;Argonu
+2|Jak nazywa się środek atomu?|Jądro|Elektron;Powłoka;Pierścień
+2|Jaka cząstka ma ładunek ujemny?|Elektron|Proton;Neutron;Jądro
+2|Jaka jest substancja o pH poniżej 7?|Kwaśna|Zasadowa;Obojętna;Metaliczna
+2|Jaki metal jest płynny w temperaturze pokojowej?|Rtęć|Ołów;Cyna;Srebro
+2|Co według opowieści spadło przy Isaacu Newtonie?|Jabłko|Pióro;Kamień;Kula armatnia
+2|Jaki naturalny materiał jest najtwardszy?|Diament|Granit;Kwarc;Żelazo
+2|Czym jest rdza na starym gwoździu?|Żelazem po reakcji z tlenem|Rodzajem farby;Pleśnią;Stopioną miedzią
+2|Jaki wzór kojarzy się z Albertem Einsteinem?|E = mc²|a² + b² = c²;F = m · a;U = I · R
+2|Jaki pierwiastek nazwała Maria Skłodowska-Curie na cześć Polski?|Polon|Rad;German;Frans
+3|Jaki pierwiastek jest najlżejszy?|Wodór|Hel;Tlen;Lit
+3|Kto ułożył pierwszy słynny układ okresowy?|Dmitrij Mendelejew|Maria Skłodowska-Curie;Niels Bohr;John Dalton
+3|Ile mniej więcej wynosi zero bezwzględne?|−273 °C|−100 °C;0 °C;−459 °C
+4|Jaką cząstkę odkryto w CERN w 2012 roku?|Bozon Higgsa|Neutrino;Kwark;Foton
+#Spill
+1|Ile osób gra zwykle w szachy?|Dwie|Trzy;Cztery;Sześć
+1|Co się woła, gdy w słynnej kolorowej grze zostaje jedna karta?|Uno|Szach;Bingo;Jenga
+1|Jakiego koloru jest Pac-Man?|Żółtego|Czerwonego;Niebieskiego;Zielonego
+2|Co mówi się w popularnej grze karcianej, gdy zostaje ostatnia karta, a potem „po makale”?|Makao|Pas;Bingo;Remik
+2|Jaka figura szachowa chodzi w kształcie litery L?|Skoczek|Goniec;Wieża;Hetman
+2|Jaka figura szachowa chodzi tylko na ukos?|Goniec|Wieża;Skoczek;Król
+2|Jaki układ jest najsilniejszy w pokerze?|Poker królewski|Kareta;Ful;Kolor
+2|W jakiej grze karcianej zbliża się do 21 punktów?|W blackjacka|W brydża;W tysiąca;W kanastę
+2|Ile punktów daje meldunek w kierach w tysiącu?|100|40;60;80
+2|Jak nazywa się brat Maria?|Luigi|Wario;Toad;Yoshi
+2|Czym łapie się Pokémony?|Pokéballem|Siatką;Wędką;Pułapką
+2|Iloma kośćmi gra się w Yahtzee?|Pięcioma|Dwiema;Trzema;Sześcioma
+2|W jakiej grze wyjmuje się klocki z drewnianej wieży?|W Jengę|W Czwórki;W bierki;W warcaby
+2|Ile liter ma gracz na stojaku w Scrabble?|Siedem|Sześć;Osiem;Dziesięć
+2|Jak ma na imię Wiedźmin z gier CD Projekt?|Geralt|Jaskier;Vesemir;Zoltan
+2|Jak nazywa się karciana gra ze świata Wiedźmina?|Gwint|Hearthstone;Magic;Tysiąc
+2|Jak nazywa się koń Wiedźmina?|Płotka|Kasztanka;Bucefał;Szarotka
+2|W jakiej polskiej grze cywile próbują przetrwać oblężenie miasta?|This War of Mine|Dying Light;Cyberpunk 2077;Frostpunk
+3|W którym roku ukazał się Nintendo Switch?|2017|2015;2013;2020
+#Jul
+1|W jakie kolory ubiera się Święty Mikołaj?|W czerwony i biały|W zielony i złoty;W niebieski i biały;W czarny i czerwony
+1|Co ma Rudolf, czego nie mają inne renifery?|Czerwony nos|Niebieskie oczy;Złote rogi;Długi ogon
+1|Kto próbuje ukraść święta w książce Dr. Seussa?|Grinch|Scrooge;Jack Frost;Królowa Śniegu
+1|Na co czeka się w Wigilię przed kolacją?|Na pierwszą gwiazdkę|Na północ;Na listonosza;Na śnieg
+1|Czym dzieli się rodzina przed kolacją wigilijną?|Opłatkiem|Pierogiem;Bombką;Jabłkiem
+1|Jaka ryba kojarzy się w Polsce z Wigilią?|Karp|Tuńczyk;Pstrąg;Sardynka
+2|Co kładzie się tradycyjnie pod obrusem w Wigilię?|Siano|Pieprz;Monety;Liście laurowe
+2|Dla kogo zostawia się puste miejsce przy stole?|Dla niespodziewanego gościa|Dla psa;Dla sąsiada;Dla Mikołaja
+2|Co według legendy robią zwierzęta w wigilijną noc?|Mówią ludzkim głosem|Śpią na stojąco;Tańczą;Latają
+2|Jak nazywa się msza o północy w Wigilię?|Pasterka|Roraty;Nieszpory;Gorzkie żale
+2|Jak nazywa się deser z pszenicy, maku i miodu?|Kutia|Kisiel;Sernik;Piernik
+2|Z czego słynie Kraków przed świętami?|Z szopek|Z kalendarzy;Z choinek z lodu;Z karpi
+2|Jakie małe uszka wrzuca się do barszczu?|Uszka z grzybami|Uszka z serem;Uszka z jagodami;Uszka z ryżem
+2|Jakie trzy dary przynieśli Trzej Królowie?|Złoto, kadzidło i mirrę|Złoto, srebro i brąz;Wino, chleb i oliwę;Jedwab, przyprawy i złoto
+2|Jaka piosenka Mariah Carey wraca co roku?|All I Want for Christmas Is You|Last Christmas;Santa Baby;Driving Home for Christmas
+2|Jaki film z Johnem McClane’em dzieje się podczas świątecznego przyjęcia?|Szklana pułapka|Zabójcza broń;Gremliny;To właśnie miłość
+2|Jak ma na imię chłopiec, który zostaje sam w domu?|Kevin|Buzz;Harry;Marv
+2|Z jakiego kraju pochodzi kolęda „Cicha noc”?|Z Austrii|Z Niemiec;Ze Szwajcarii;Z Polski
+#Tall og mål
+1|Ile jajek to tuzin?|Dwanaście|Dziesięć;Dwadzieścia;Sześć
+1|Ile centymetrów ma metr?|100|10;1000;50
+1|Ile boków ma sześciokąt?|Sześć|Pięć;Siedem;Osiem
+2|Ile zer ma milion?|Sześć|Pięć;Siedem;Dziewięć
+2|Ile zer ma miliard?|Dziewięć|Sześć;Dwanaście;Dziesięć
+2|Ile lat trwa tysiąclecie?|1000|100;10 000;500
+2|Ile to L w cyfrach rzymskich?|50|100;500;10
+2|Jak nazywa się połowa średnicy koła?|Promień|Obwód;Cięciwa;Łuk
+2|Ile wynosi liczba pi z dwoma miejscami po przecinku?|3,14|3,41;2,72;1,62
+2|Ile gramów to 20 dekagramów?|200|20;2000;120
+2|Ile mililitrów ma centylitr?|10|100;1000;5
+2|Ile sztuk to mendel?|15|12;20;60
+2|Co mierzy się w decybelach?|Dźwięk|Ciężar;Ciepło;Światło
+#Biler
+1|Ile kół zwykłego samochodu dotyka drogi?|Cztery|Trzy;Pięć;Sześć
+1|Jaki pedał zatrzymuje samochód?|Hamulec|Sprzęgło;Gaz;Klakson
+2|Czemu zapobiega ABS przy ostrym hamowaniu?|Blokowaniu kół|Gaśnięciu świateł;Zatrzymaniu silnika;Otwarciu drzwi
+2|Jak nazywa się figurka na masce Rolls-Royce’a?|Spirit of Ecstasy|Srebrny Anioł;Skrzydlata Nike;Phantom
+2|Jakie zwierzę jest w logo Ferrari?|Koń|Byk;Lew;Jaguar
+2|Jakie zwierzę jest w logo Lamborghini?|Byk|Koń;Wąż;Baran
+2|Jakie zwierzę jest w logo Peugeota?|Lew|Kogut;Koń;Orzeł
+2|Jak pieszczotliwie nazywano w Polsce fiata 126p?|Maluch|Garbus;Ogórek;Biedronka
+2|W jakich miastach produkowano malucha?|W Bielsku-Białej i Tychach|W Warszawie i Łodzi;W Poznaniu i Gnieźnie;W Lublinie i Radomiu
+2|Gdzie w maluchu był silnik?|Z tyłu|Z przodu;Pod fotelem;Na dachu
+2|Jaki samochód produkowano na Żeraniu w Warszawie od 1978 roku?|Poloneza|Malucha;Trabanta;Tarpana
+2|W jakim polskim mieście produkowano syrenę, zanim przeniesiono ją do Bielska-Białej?|W Warszawie|W Poznaniu;W Gdańsku;W Krakowie
+2|Po której stronie drogi jeździ się w Japonii?|Po lewej|Po prawej;Po obu;Środkiem
+2|Jakim samochodem jest Herbie z filmów Disneya?|Garbusem|Mini;Fiatem 500;Trabantem
+2|Jakim samochodem jeździ Jaś Fasola?|Mini|Garbusem;Fiatem Panda;Trabantem
+2|Co oczyszcza katalizator?|Spaliny|Powietrze w kabinie;Olej;Szybę
+2|Jakim samochodem jeździ James Bond w Goldfingerze?|Astonem Martinem DB5|Lotusem Esprit;Jaguarem E-Type;BMW Z3
+3|Jaka firma rozsławiła ruchomą taśmę montażową w produkcji aut?|Ford|General Motors;Benz;Renault
+#Fotball
+1|Ile trwa zwykły mecz piłki nożnej?|90 minut|60 minut;80 minut;100 minut
+1|Jaka kartka oznacza zejście z boiska?|Czerwona|Żółta;Niebieska;Zielona
+1|Ile goli to hat trick?|Trzy|Dwa;Cztery;Pięć
+1|Kto może łapać piłkę rękami?|Bramkarz|Kapitan;Napastnik;Obrońca
+1|Jaki polski napastnik strzelał gole dla Bayernu i Barcelony?|Robert Lewandowski|Arkadiusz Milik;Krzysztof Piątek;Zbigniew Boniek
+2|Jakie państwo wygrało najwięcej mundiali mężczyzn?|Brazylia|Niemcy;Włochy;Argentyna
+2|Które miejsce zajęła Polska na mundialu w 1974 roku?|Trzecie|Drugie;Czwarte;Piąte
+2|Kto był trenerem „Orłów Górskiego”?|Kazimierz Górski|Antoni Piechniczek;Leo Beenhakker;Adam Nawałka
+2|Kto został królem strzelców mundialu w 1974 roku?|Grzegorz Lato|Zbigniew Boniek;Włodzimierz Lubański;Andrzej Szarmach
+2|Jaki polski bramkarz zatrzymał Anglię na Wembley w 1973 roku?|Jan Tomaszewski|Józef Młynarczyk;Jerzy Dudek;Artur Boruc
+2|Jaki Polak bronił karne tańcząc w finale Ligi Mistrzów w 2005 roku?|Jerzy Dudek|Artur Boruc;Wojciech Szczęsny;Jan Tomaszewski
+2|W jakim włoskim klubie Zbigniew Boniek grał z Platinim?|W Juventusie|W Milanie;W Interze;W Napoli
+2|Kto strzelił gola „ręką Boga”?|Diego Maradona|Pelé;Thierry Henry;Mario Kempes
+2|Kto uderzył głową Materazziego w finale w 2006 roku?|Zinédine Zidane|Thierry Henry;Patrick Vieira;Franck Ribéry
+2|Jaki klub wygrał najwięcej Lig Mistrzów?|Real Madryt|Milan;Liverpool;Bayern Monachium
+2|Jaki klub sensacyjnie wygrał ligę angielską w 2016 roku?|Leicester City|Burnley;Watford;Southampton
+2|Z jakiego miasta jest Lech?|Z Poznania|Z Gdańska;Z Gniezna;Z Lublina
+2|Z jakiego miasta jest Jagiellonia?|Z Białegostoku|Z Krakowa;Z Lublina;Z Wilna
+2|Jakie dwa krakowskie kluby grają „świętą wojnę”?|Wisła i Cracovia|Hutnik i Garbarnia;Lech i Legia;Ruch i Górnik
+2|Kto ma najwięcej Złotych Piłek?|Lionel Messi|Cristiano Ronaldo;Michel Platini;Johan Cruijff
+2|Jak nazywa się podanie piłki między nogami rywala?|Siatka|Przewrotka;Wrzutka;Ściana
+3|Jakie państwo zorganizowało pierwszy mundial w 1930 roku?|Urugwaj|Brazylia;Włochy;Francja
+#Eventyr
+1|W co zmienia się o północy kareta Kopciuszka?|W dynię|W jabłko;W mysz;W but
+1|Jakie zwierzę zmienia się w baśni w księcia?|Żaba|Ryba;Łabędź;Mysz
+1|Czym kłuje się Śpiąca Królewna?|Wrzecionem|Różą;Nożem;Kaktusem
+1|Z czego budują domki trzy świnki?|Ze słomy, z drewna i z cegieł|Z drewna, z błota i z lodu;Z papieru, z błota i ze szkła;Z błota, z siana i ze złota
+1|Co dzieje się z nosem Pinokia, gdy kłamie?|Rośnie|Czerwienieje;Odpada;Gwiżdże
+1|Jakie zwierzę nosi buty w słynnej baśni?|Kot|Pies;Lis;Kogut
+1|Czym szewczyk Skuba nakarmił smoka wawelskiego?|Baranem z siarką|Beczką miodu;Zatrutym jabłkiem;Workiem soli
+2|Jacy bracia zebrali niemieckie baśnie?|Bracia Grimm|Bracia Lumière;Bracia Karamazow;Bracia Marx
+2|Co zapala dziewczynka z baśni Andersena, żeby się ogrzać?|Zapałki|Ognisko;Świeczkę;Piec
+2|Jakimi słowami Ali Baba otwiera jaskinię?|Sezamie, otwórz się|Abrakadabra;Dawno, dawno temu;Bibbidi-bobbidi-bu
+2|Kto opowiada baśnie z tysiąca i jednej nocy?|Szeherezada|Aladyn;Sindbad;Dżasmina
+2|Jak ma na imię przyjaciel Gerdy z „Królowej Śniegu”?|Kaj|Hans;Peter;Emil
+2|Kto mieszkał w Kruszwicy i został zjedzony przez myszy?|Popiel|Krak;Piast;Lech
+2|Jakie zwierzę strzegło według legendy skarbów w warszawskiej piwnicy?|Bazyliszek|Smok;Wilk;Gryf
+2|Z kim zawarł umowę pan Twardowski?|Z diabłem|Z królem;Ze smokiem;Z czarownicą
+2|Kim był Janosik?|Zbójnikiem|Królem;Czarodziejem;Rycerzem Okrągłego Stołu
+#Gått ut på dato
+1|Czym był mixtape?|Kasetą z wybranymi piosenkami|Taśmą klejącą;Filmem w dwóch językach;Gumką
+1|Gdzie wrzucało się żetony, żeby zadzwonić?|Do budki telefonicznej|Do skrzynki na listy;Do parkometru;Do automatu z gumą
+1|Jaka płyta gra dzięki igle?|Winylowa|CD;DVD;Dyskietka
+2|Co robiło się w wypożyczalni wideo?|Wypożyczało filmy|Wywoływało zdjęcia;Kupowało telewizory;Grało w sieci
+2|Co było słychać w latach 90. przy łączeniu z internetem?|Piski modemu|Trąbkę;Ptaki;Nic
+2|Co robił latarnik uliczny?|Zapalał latarnie|Sprzedawał świece;Budował lampy;Pilnował statków
+2|Co robił zdun?|Budował piece|Ostrzył noże;Szył buty;Piekł chleb
+2|Co robił bednarz?|Robił beczki|Robił garnki;Podkuwał konie;Szył żagle
+2|Co to był MiniDisc?|Mała płyta muzyczna Sony|Mała pizza;Telefon;Aparat słuchowy
+2|Co pisało się między zdaniami telegramu?|STOP|KONIEC;ŚREDNIK;OK
+2|Co było widać w telewizji po zakończeniu programu?|Obraz kontrolny|Kryminał;Kominek;Pogodę
+2|Co otwierało się w samochodzie przed erą nawigacji?|Atlas samochodowy|Książkę telefoniczną;Książeczkę czekową;Obrus
+2|Co było w PRL-u potrzebne do kupienia mięsa lub cukru?|Kartki|Paszport;Legitymacja szkolna;Zaproszenie
+2|Jak nazywał się sklep, w którym płaciło się dolarami lub bonami?|Pewex|Społem;Cepelia;Moda Polska
+2|Co sprzedawano latem na ulicy z saturatora?|Wodę z sokiem|Lody;Gorące kiełbaski;Gazety
+#Oppfinnelser
+1|Co zbudowali bracia Wright?|Samolot z silnikiem, który naprawdę latał|Samochód;Rower;Telefon
+1|Co opatentował Alexander Graham Bell w 1876 roku?|Telefon|Radio;Żarówkę;Aparat fotograficzny
+2|Co wynalazł Alfred Nobel?|Dynamit|Zapałkę;Proch strzelniczy;Karabin
+2|Co stworzył Louis Braille?|Pismo dla osób niewidomych|Język migowy;Alfabet Morse’a;Stenografię
+2|Z czego zasłynął Levi Strauss?|Z dżinsów|Z trampek;Z koszulek;Z płaszczy
+2|Czym można było polecieć dzięki braciom Montgolfier w 1783 roku?|Balonem na ogrzane powietrze|Latawcem;Rakietą;Szybowcem
+2|Co zbudował Carl Benz w latach 1885 i 1886?|Samochód na benzynę|Parowóz;Rower;Radio
+2|Co pokazali bracia Lumière w Paryżu w 1895 roku?|Kino|Prąd;Telewizję;Telefon
+2|Co wynalazł Alessandro Volta?|Baterię|Żarówkę;Telegraf;Silnik parowy
+2|Co wynalazł Ignacy Łukasiewicz?|Lampę naftową|Rower;Zapałkę;Telefon
+2|Co opracował Jan Czochralski?|Metodę hodowli kryształów do elektroniki|Szczepionkę;Pierwszy aparat;Silnik rakietowy
+2|Co wynalazł Józef Kosacki podczas drugiej wojny światowej?|Ręczny wykrywacz min|Radar;Czołg;Spadochron
+2|Co odkrył Kazimierz Funk i jak to nazwał?|Witaminy|Bakterie;Hormony;Wirusy
+2|Do czego służył łazik, przy którym pracował Mieczysław Bekker?|Do jazdy po Księżycu|Do pływania pod wodą;Do lotu na Marsa;Do kopania tuneli
+2|Co wydrukował Johannes Gutenberg około 1455 roku?|Biblię|Pierwszą gazetę;Banknoty;Książkę kucharską
+3|Kto zaprojektował mechaniczny komputer w XIX wieku?|Charles Babbage|Alan Turing;Thomas Edison;Michael Faraday
+#Kunst
+1|Na czym miesza się farby?|Na palecie|Na sztaludze;Na płótnie;Na ramie
+1|Jakie kolory po zmieszaniu dają zielony?|Niebieski i żółty|Czerwony i niebieski;Czerwony i żółty;Czarny i biały
+1|Jaki malarz odciął sobie część ucha?|Vincent van Gogh|Claude Monet;Pablo Picasso;Salvador Dalí
+2|W jakim muzeum wisi Mona Lisa?|W Luwrze|W Prado;W Uffizi;W British Museum
+2|W jakim mieście wisi „Dama z gronostajem” Leonarda da Vinci?|W Krakowie|W Warszawie;W Paryżu;We Florencji
+2|Kto namalował sklepienie Kaplicy Sykstyńskiej?|Michał Anioł|Rafael;Leonardo da Vinci;Caravaggio
+2|Kto wyrzeźbił ołtarz w kościele Mariackim w Krakowie?|Wit Stwosz|Michał Anioł;Bernardo Bellotto;Ksawery Dunikowski
+2|Kto zaprojektował witraż „Bóg Ojciec” i napisał „Wesele”?|Stanisław Wyspiański|Jan Matejko;Wojciech Kossak;Zdzisław Beksiński
+2|Jaki malarz z Sanoka słynie z mrocznych, sennych pejzaży?|Zdzisław Beksiński|Jerzy Duda-Gracz;Jacek Malczewski;Nikifor
+2|Jak nazywa się obraz z owocami i przedmiotami?|Martwa natura|Portret;Fresk;Pejzaż
+2|Do jakiego nurtu należy Claude Monet?|Do impresjonizmu|Do kubizmu;Do surrealizmu;Do pop-artu
+2|Jaki nurt kojarzy się z Picassem i Braque’em?|Kubizm|Impresjonizm;Barok;Romantyzm
+2|Jaki tajemniczy artysta uliczny pochodzi podobno z Bristolu?|Banksy|Basquiat;Keith Haring;Invader
+2|Jaka meksykańska malarka słynie z autoportretów ze zrośniętymi brwiami?|Frida Kahlo|Tamara Łempicka;Georgia O’Keeffe;Yayoi Kusama
+2|Jak nazywa się japońska sztuka składania papieru?|Origami|Ikebana;Manga;Haiku
+2|Jak nazywa się obraz z kawałków kamienia lub szkła?|Mozaika|Kolaż;Fresk;Rycina
+2|Co stało się z „Dziewczynką z balonikiem” Banksy’ego na aukcji w 2018 roku?|Częściowo się pocięła|Została skradziona;Spłonęła;Została oddana
+3|Jak nazywa się malowanie na mokrym tynku?|Fresk|Batik;Gwasz;Relief
+#Superhelter
+1|Jakiego miasta broni Batman?|Gotham|Metropolis;Nowego Jorku;Star City
+1|Co osłabia Supermana?|Kryptonit|Srebro;Woda;Czosnek
+1|Jakie zwierzę ugryzło Petera Parkera?|Pająk|Wąż;Nietoperz;Pies
+1|Jakiego koloru jest Hulk?|Zielonego|Czerwonego;Niebieskiego;Różowego
+1|Co trzyma w ręku Thor?|Młot|Miecz;Łuk;Tarczę
+1|Jak ma na imię lokaj Batmana?|Alfred|Jarvis;Hudson;Robin
+2|Co robi lasso Wonder Woman?|Zmusza do mówienia prawdy|Daje moc latania;Usypia;Leczy rany
+2|Jakim krajem rządzi Czarna Pantera?|Wakandą|Zamundą;Genoshą;Latverią
+2|Z jakiego metalu jest tarcza Kapitana Ameryki?|Z vibranium|Z adamantium;Z tytanu;Z mithrilu
+2|Z jakiej planety pochodzi Superman?|Z Kryptona|Z Asgardu;Z Marsa;Z Tytana
+2|Ile kamieni nieskończoności zbiera Thanos?|Sześć|Pięć;Siedem;Trzy
+2|Kto gra Jokera w „Mrocznym Rycerzu”?|Heath Ledger|Jack Nicholson;Joaquin Phoenix;Jared Leto
+2|Co zawsze mówi Groot?|Jestem Groot|Cześć;Jesteśmy jednością;Bum
+2|Jakich dwóch harcerzy i małpę Tytusa narysował Papcio Chmiel?|Romka i A’Tomka|Bolka i Lolka;Kajka i Kokosza;Jacka i Agatkę
+2|Kto narysował komiksy o Kajku i Kokoszu?|Janusz Christa|Papcio Chmiel;Grzegorz Rosiński;Bohdan Butenko
+#Steder og severdigheter
+1|Pod jaką nazwą znana jest wieża zegarowa brytyjskiego parlamentu?|Big Ben|The Shard;Kolumna Nelsona;Marble Arch
+1|Jaki zabytek Paryża zbudowano na wystawę światową w 1889 roku?|Wieżę Eiffla|Sacré-Cœur;Łuk Triumfalny;Panteon
+1|Co wrzuca się do fontanny di Trevi?|Monetę|Kamień;Kwiat;List
+1|Jak nazywa się krakowskie wzgórze z zamkiem królewskim?|Wawel|Kazimierz;Kopiec Kościuszki;Giewont
+2|Jak nazywa się wielka skała w środku Australii?|Uluru|Góra Stołowa;Głowa Cukru;Half Dome
+2|Jakiego prezydenta nie ma na Mount Rushmore?|Johna F. Kennedy’ego|George’a Washingtona;Thomasa Jeffersona;Abrahama Lincolna
+2|Jak nazywa się londyński pałac brytyjskiego króla?|Buckingham|Windsor;Balmoral;Hampton Court
+2|Na jakim placu Nowy Jork wita Nowy Rok?|Na Times Square|Na Union Square;Na Columbus Circle;Na Trafalgar Square
+2|Jaka więzienna wyspa leży przy San Francisco?|Alcatraz|Robben Island;Rikers Island;If
+2|Dlaczego wieża w Pizie jest krzywa?|Grunt jest za miękki|Przez trzęsienie ziemi w 1990 roku;Tak ją zaprojektowano;Przez wiatr
+2|Jakie mauzoleum w Agrze zbudowano dla ukochanej żony?|Tadż Mahal|Czerwony Fort;Świątynię Lotosu;Złotą Świątynię
+2|W jakim mieście stoi zamek krzyżacki uznawany za największy na świecie?|W Malborku|W Toruniu;W Olsztynie;W Kwidzynie
+2|Co gra się co godzinę z wieży kościoła Mariackiego?|Hejnał|Mazurek Dąbrowskiego;Poloneza;Marsz weselny
+2|W jakim mieście można szukać na ulicach figurek krasnali?|We Wrocławiu|W Poznaniu;W Lublinie;W Rzeszowie
+2|Co pokazuje się w samo południe na ratuszu w Poznaniu?|Dwa trykające się koziołki|Dwa smoki;Orzeł i lew;Syrenka
+2|W jakim mieście przy ulicy Piotrkowskiej są dawne pałace fabrykantów?|W Łodzi|W Piotrkowie;W Katowicach;W Bydgoszczy
+2|W jakim mieście stoi Neptun na Długim Targu?|W Gdańsku|W Gdyni;W Szczecinie;W Elblągu
+2|Jakie miasto nazywa się perłą renesansu i ma rynek z ormiańskimi kamienicami?|Zamość|Lublin;Sandomierz;Tarnów
+2|Jaki zjazd rzeką na tratwach słynie w Pieninach?|Spływ Dunajcem|Spływ Wisłą;Spływ Krutynią;Spływ Odrą
+3|Kto zaprojektował kopułę katedry we Florencji?|Filippo Brunelleschi|Michał Anioł;Gian Lorenzo Bernini;Andrea Palladio
+#Bøker
+1|Kto mieszka przy Baker Street 221B?|Sherlock Holmes|Hercules Poirot;Panna Marple;Doktor Jekyll
+1|Jak nazywa się lew z książek o Narnii?|Aslan|Simba;Mufasa;Leo
+2|Jak nazywa się przyjaciel Sherlocka Holmesa?|Doktor Watson|Lestrade;Moriarty;Mycroft
+2|Jakiego belgijskiego detektywa stworzyła Agatha Christie?|Herculesa Poirota|Jules’a Maigreta;Tommy’ego Beresforda;Tintina
+2|W jakiej sztuce padają słowa „Być albo nie być”?|W „Hamlecie”|W „Makbecie”;W „Otellu”;W „Królu Learze”
+2|Jakim zwierzęciem jest Moby Dick?|Kaszalotem|Rekinem;Ośmiornicą;Koniem
+2|Jaka jest odpowiedź na wszystko w „Autostopem przez galaktykę”?|42|7;13;101
+2|W jakiej książce jest świnia o imieniu Napoleon?|W „Folwarku zwierzęcym”|W „Trzech świnkach”;W „Kubusiu Puchatku”;W „Hobbicie”
+2|Jaki kapitan dowodzi Nautilusem?|Nemo|Ahab;Haddock;Hak
+2|Jakie jest hasło muszkieterów?|Jeden za wszystkich, wszyscy za jednego|Wolność, równość, braterstwo;Bóg, honor, ojczyzna;Dziel i rządź
+2|Jakimi słowami zaczyna się „Pan Tadeusz”?|Litwo! Ojczyzno moja!|Bogurodzica, dziewica;Litwo, ziemio obiecana;Kto ty jesteś?
+2|O co kłócą się Horeszkowie i Soplicowie w „Panu Tadeuszu”?|O zamek|O konia;O szablę;O las grzybów
+2|Kto jest właścicielem sklepu w „Lalce” Prusa?|Stanisław Wokulski|Ignacy Rzecki;Tomasz Łęcki;Julian Ochocki
+2|W kim zakochuje się Wokulski?|W Izabeli Łęckiej|W Oleńce Billewiczównie;W Zosi;W Ligii
+2|Kto jest głównym bohaterem „Potopu”?|Andrzej Kmicic|Jan Skrzetuski;Michał Wołodyjowski;Zbyszko z Bogdańca
+2|Komu Zbyszko z Bogdańca ślubuje pawie czuby?|Danusi|Oleńce;Helenie;Basi
+2|Jakim ptakiem jest Mateusz z „Akademii pana Kleksa”?|Szpakiem|Krukiem;Wróblem;Papugą
+2|Kto napisał książki o Panu Samochodziku?|Zbigniew Nienacki|Alfred Szklarski;Edmund Niziurski;Adam Bahdaj
+2|Jaki podróżnik jest bohaterem książek Alfreda Szklarskiego?|Tomek Wilmowski|Staś Tarkowski;Pan Samochodzik;Kajtek Czarodziej
+2|Kto przemierza Afrykę w „W pustyni i w puszczy”?|Staś i Nel|Jaś i Małgosia;Bolek i Lolek;Tomek i Sally
+2|O jakiej planecie z myślącym oceanem napisał Stanisław Lem?|Solaris|Arrakis;Pandora;Krypton
+3|Kto napisał wiersz „Nic dwa razy”?|Wisława Szymborska|Czesław Miłosz;Julian Tuwim;Zbigniew Herbert
+3|Za jaką powieść Władysław Reymont dostał Nobla?|Za „Chłopów”|Za „Ziemię obiecaną”;Za „Quo vadis”;Za „Lalkę”
+#Merkevarer
+1|Jaka firma robi PlayStation?|Sony|Nintendo;Microsoft;Sega
+1|Jaka firma robi Xboxa?|Microsoft|Sony;Nintendo;Apple
+1|Co sprzedaje głównie IKEA?|Meble|Ubrania;Samochody;Telefony
+2|Do jakiej firmy należą Instagram i WhatsApp?|Do Mety|Do Google;Do Apple;Do Microsoftu
+2|Do jakiej firmy należy YouTube?|Do Google|Do Mety;Do Amazona;Do Netflixa
+2|Jaki napój ma tajny przepis w sejfie w Atlancie?|Coca-Cola|Pepsi;Dr Pepper;Fanta
+2|Jakie zwierzę jest na koszulkach Lacoste?|Krokodyl|Koń;Pingwin;Jeleń
+2|Co Netflix wysyłał na początku pocztą?|Płyty DVD|Książki;Gry;Popcorn
+2|Jaka marka robi buty Air Jordan?|Nike|Adidas;Puma;Reebok
+2|Jaka warszawska firma słynie z ptasiego mleczka?|Wedel|Wawel;Goplana;Mieszko
+2|Jaki sklep ma w logo owada w kropki?|Biedronka|Żabka;Lidl;Stokrotka
+2|Jaki sklep na rogu ma w nazwie zielone zwierzę?|Żabka|Biedronka;Jaskółka;Lewiatan
+2|Jaka polska firma stworzyła Wiedźmina i Cyberpunka 2077?|CD Projekt|Techland;11 bit studios;People Can Fly
+2|Jaka firma ma żółte samoobsługowe automaty paczkowe zwane Paczkomatami?|InPost|Poczta Polska;DHL;Allegro
+2|W jakim kraju wymyślono Fantę?|W Niemczech|W Stanach Zjednoczonych;W Hiszpanii;We Włoszech
+#Kjendiser
+1|Jak ma na imię piosenkarka Swift?|Taylor|Tara;Tori;Tina
+1|Z kim ożenił się David Beckham?|Z Victorią|Z Cheryl;Z Coleen;Z Geri
+2|Jaki kucharz słynie z wybuchów złości w brytyjskiej telewizji?|Gordon Ramsay|Jamie Oliver;Marco Pierre White;Heston Blumenthal
+2|W jakim zespole śpiewał Harry Styles?|One Direction|Take That;Westlife;The Wanted
+2|Jaka piosenkarka ma siostrę Solange?|Beyoncé|Rihanna;Alicia Keys;Janet Jackson
+2|Kogo nazywa się The Rock?|Dwayne’a Johnsona|Johna Cenę;Vina Diesla;Jasona Stathama
+2|Kto napisał książkę „Ten drugi” (Spare)?|Książę Harry|Książę Andrzej;Król Karol;Boris Johnson
+2|Kto stworzył markę Fenty?|Rihanna|Kylie Jenner;Selena Gomez;Beyoncé
+2|Kto prowadzi „Kuchenne rewolucje”?|Magda Gessler|Ewa Wachowicz;Dorota Szelągowska;Martyna Wojciechowska
+2|Kto prowadzi podróżniczy program „Kobieta na krańcu świata”?|Martyna Wojciechowska|Beata Pawlikowska;Magda Gessler;Kinga Rusin
+2|Kto jest żoną Roberta Lewandowskiego?|Anna|Agnieszka;Marina;Sara
+2|Kto woła „Róbta, co chceta” i zakłada czerwone spodnie na finał WOŚP?|Jurek Owsiak|Kuba Wojewódzki;Szymon Majewski;Krzysztof Skiba
+#Land og hovedsteder
+2|Jakie miasto jest stolicą Australii?|Canberra|Sydney;Melbourne;Perth
+2|Jakie miasto jest stolicą Turcji?|Ankara|Stambuł;Izmir;Antalya
+2|Jakie miasto jest stolicą Kanady?|Ottawa|Toronto;Montreal;Vancouver
+2|Jakie miasto jest stolicą Szwajcarii?|Berno|Zurych;Genewa;Bazylea
+2|Jakie miasto jest stolicą Litwy?|Wilno|Kowno;Ryga;Kłajpeda
+2|Jakie miasto jest stolicą Brazylii?|Brasília|Rio de Janeiro;São Paulo;Salvador
+2|Jakie miasto jest stolicą Maroka?|Rabat|Casablanca;Marrakesz;Fez
+2|Jakie miasto jest stolicą województwa podkarpackiego?|Rzeszów|Przemyśl;Krosno;Lublin
+2|Jakie miasto jest stolicą województwa śląskiego?|Katowice|Gliwice;Częstochowa;Opole
+3|RPA ma trzy stolice. Jakie miasto do nich nie należy?|Johannesburg|Pretoria;Kapsztad;Bloemfontein
+#Flagg
+1|Co jest na fladze Walii?|Czerwony smok|Por;Lew;Żonkil
+1|Jaki liść jest na fladze Kanady?|Klonowy|Dębowy;Koniczyny;Paproci
+1|Jaki kolor na fladze Polski jest na górze?|Biały|Czerwony;Złoty;Niebieski
+2|Jakie państwo ma flagę jak Polska, ale odwróconą?|Monako|Austria;Dania;Łotwa
+2|Jakie kolory ma flaga Belgii?|Czarny, żółty i czerwony|Niebieski, biały i czerwony;Zielony, biały i czerwony;Czerwony, biały i żółty
+2|Ile gwiazd jest na fladze Stanów Zjednoczonych?|50|13;48;52
+2|Ile pasów jest na fladze Stanów Zjednoczonych?|13|50;11;15
+2|Ile gwiazd jest na fladze Unii Europejskiej?|Dwanaście|27;15;Dziesięć
+2|Jakie zwierzęta są na fladze Meksyku?|Orzeł i wąż|Kondor i lama;Jaguar i papuga;Byk i kogut
+2|Jaki kształt widać na fladze Czech przy drzewcu?|Niebieski trójkąt|Czerwone koło;Biały krzyż;Złotą gwiazdę
+3|Jakie jedyne państwo ma flagę, która nie jest czworokątem?|Nepal|Szwajcaria;Bhutan;Katar
+#Myter og sagn
+1|Co ma jednorożec na czole?|Róg|Gwiazdę;Koronę;Trzecie oko
+1|Kto w legendzie wyciągnął miecz z kamienia?|Król Artur|Robin Hood;Lancelot;Merlin
+1|Kto zabierał bogatym i dawał biednym?|Robin Hood|Król Artur;Lancelot;Czarnobrody
+1|Jaki potwór mieszkał w jamie pod Wawelem?|Smok|Bazyliszek;Troll;Wilkołak
+2|Co Meduza miała zamiast włosów?|Węże|Płomienie;Pióra;Wodorosty
+2|Co działo się z tym, kto spojrzał na Meduzę?|Zamieniał się w kamień|Zasypiał;Tracił rozum;Zamieniał się w świnię
+2|Jak nazywał się potwór z labiryntu, pół człowiek, pół byk?|Minotaur|Centaur;Cyklop;Satyr
+2|W jakim drewnianym zwierzęciu Grecy wjechali do Troi?|W koniu|W byku;W lwie;W sowie
+2|Kto wzleciał za blisko Słońca?|Ikar|Pegaz;Feniks;Merkury
+2|Jaki ptak odradza się z popiołów?|Feniks|Gryf;Kruk;Orzeł
+2|Jaki słaby punkt miał Achilles?|Piętę|Łokieć;Kark;Oko
+2|Jaki słowiański bóg władał piorunami?|Perun|Weles;Swaróg;Mokosz
+2|Jakie trzy postacie założyły według legendy Polskę, Czechy i Ruś?|Lech, Czech i Rus|Krak, Popiel i Piast;Bolek, Lolek i Tola;Kaj, Gerda i Emil
+2|Kto wolał rzucić się do Wisły, niż wyjść za Niemca?|Wanda|Jadwiga;Dobrawa;Bona
+2|Kto w słowiańskich podaniach wciąga ludzi pod wodę?|Utopiec|Skrzat;Domowik;Płanetnik
+2|Jaki statek widmo wiecznie pływa po morzach?|Latający Holender|Czarna Perła;Mary Celeste;Batavia
+2|Jak nazywa się ośmionogi koń Odyna?|Sleipnir|Pegaz;Fenrir;Grani
+4|Jaki trójgłowy pies pilnuje świata zmarłych?|Cerber|Fenrir;Anubis;Hydra
+#Ordtak
+2|Co znaczy „robić z igły widły”?|Wyolbrzymiać|Naprawiać narzędzia;Szyć ubrania;Pracować w polu
+2|Co znaczy „mieć muchy w nosie”?|Być w złym humorze|Mieć katar;Lubić owady;Być głodnym
+2|Co znaczy „nabijać w butelkę”?|Oszukiwać|Robić przetwory;Wysyłać list;Pić za dużo
+2|Co znaczy „bułka z masłem”?|Coś bardzo łatwego|Biedne śniadanie;Coś tłustego;Dobra pensja
+2|Co znaczy „rzucać grochem o ścianę”?|Mówić na próżno|Remontować dom;Marnować jedzenie;Grać w piłkę
+2|Co znaczy „spiec raka”?|Zarumienić się|Przypalić obiad;Opalić się;Złowić skorupiaka
+2|Co znaczy „mieć węża w kieszeni”?|Być skąpym|Być odważnym;Kłamać;Bać się zwierząt
+2|Co znaczy „leje jak z cebra”?|Mocno pada|Ktoś płacze;Pękła rura;Ktoś dużo mówi
+2|Co znaczy „puścić farbę”?|Zdradzić tajemnicę|Pomalować ścianę;Zarumienić się;Zrobić pranie
+2|Co znaczy „trzymać kciuki”?|Życzyć powodzenia|Marznąć;Bić się;Kłamać
+2|Co znaczy „spaść z nieba”?|Pojawić się w samą porę|Mieć wypadek;Stracić pracę;Obudzić się
+2|Co znaczy „drzeć koty”?|Kłócić się|Hodować zwierzęta;Głośno śpiewać;Sprzątać
+2|Co znaczy „nie mój cyrk, nie moje małpy”?|To nie moja sprawa|Nie lubię zwierząt;Nie mam biletu;Jestem na urlopie
+2|Co znaczy „kupować kota w worku”?|Kupować w ciemno|Robić duże zakupy;Płacić za dużo;Adoptować zwierzę
+2|Co znaczy „owijać w bawełnę”?|Nie mówić wprost|Pakować prezent;Kłaść się spać;Dbać o kogoś
+#Disney og animasjon
+1|Jak nazywa się bałwan z „Krainy lodu”?|Olaf|Sven;Kristoff;Hans
+1|Jak nazywa się pies Myszki Miki?|Pluto|Goofy;Piorun;Max
+1|Kto jest ojcem Simby?|Mufasa|Skaza;Rafiki;Zazu
+1|Co znaczy „Hakuna matata”?|Bez zmartwień|Dzień dobry;Niech żyje król;Do stołu
+1|Jakim zwierzęciem jest Dumbo?|Słoniem|Myszą;Misiem;Osłem
+1|W jakim filmie bohaterami są emocje?|W głowie się nie mieści|Co w duszy gra;Odlot;Coco
+1|Kim jest Shrek?|Ogrem|Olbrzymem;Krasnoludem;Smokiem
+1|Jak nazywa się bogaty wujek Kaczora Donalda?|Sknerus|Kwakerfeller;Goguś;Diodak
+2|Jaki był pierwszy pełnometrażowy film animowany Disneya?|Królewna Śnieżka i siedmiu krasnoludków|Pinokio;Kopciuszek;Bambi
+2|Jakie studio zrobiło film „Mój sąsiad Totoro”?|Studio Ghibli|Pixar;Aardman;DreamWorks
+2|Jakiego koloru są Minionki?|Żółte|Niebieskie;Zielone;Pomarańczowe
+2|Kto mówi głosem Osła w polskim „Shreku”?|Jerzy Stuhr|Zbigniew Zamachowski;Cezary Pazura;Wojciech Malajkat
+2|W jakim mieście działało studio, które zrobiło Reksia oraz Bolka i Lolka?|W Bielsku-Białej|W Łodzi;W Krakowie;W Warszawie
+#Slagord og logoer
+1|Jakie kolory ma logo Google?|Niebieski, czerwony, żółty i zielony|Niebieski i biały;Czerwony i żółty;Czarny i pomarańczowy
+2|Co ukrywa logo FedEx między E i x?|Strzałkę|Gwiazdę;Serce;Samolot
+2|Od której do której litery biegnie uśmiech w logo Amazona?|Od A do Z|Od M do N;Od O do N;Od A do N
+2|Jaki sklep ma hasło „codziennie niskie ceny”?|Biedronka|Żabka;Piotr i Paweł;Alma
+#Eurovision
+1|Ile punktów najwięcej może dać jedno jury?|Dwanaście|Dziesięć;Osiem;Piętnaście
+2|Jakie państwo z drugiego końca świata startuje od 2015 roku?|Australia|Nowa Zelandia;Japonia;Brazylia
+2|Z jaką piosenką Edyta Górniak zajęła drugie miejsce w 1994 roku?|To nie ja|Dotyk;Jestem kobietą;List
+2|Kto śpiewał „My Słowianie” z Donatanem w 2014 roku?|Cleo|Doda;Margaret;Kasia Moś
+2|Kto reprezentował Polskę w 2022 roku z piosenką „River”?|Krystian Ochman|Rafał Brzozowski;Michał Szpak;Gromee
+2|Jaka polska piosenkarka zaśpiewała „Solo” w 2023 roku?|Blanka|Luna;Justyna Steczkowska;Cleo
+2|Kto reprezentował Polskę w 1995 i 2025 roku?|Justyna Steczkowska|Edyta Górniak;Kasia Kowalska;Anna Maria Jopek
+2|Kto wygrał dla Włoch w 2021 roku?|Måneskin|Mahmood;Diodato;Il Volo
+2|Jaki zespół potworów wygrał dla Finlandii?|Lordi|The Rasmus;Käärijä;Nightwish
+2|Kto wygrał dla Austrii w 2014 roku piosenką „Rise Like a Phoenix”?|Conchita Wurst|Udo Jürgens;JJ;Cesár Sampson
+2|Jaka gwiazda wygrała dla Szwajcarii w 1988 roku?|Céline Dion|Shakira;Kylie Minogue;Cher
+2|W jakim angielskim mieście wygrała ABBA?|W Brighton|W Londynie;W Harrogate;W Birmingham
+3|Kto do 2023 roku był jedyną osobą z dwoma zwycięstwami jako wykonawca?|Johnny Logan|Loreen;Cliff Richard;Dana
+#Nynorsk
+1|Co oznacza włoskie słowo „grazie”?|Dziękuję|Przepraszam;Cześć;Proszę
+1|Co oznacza włoskie „buongiorno”?|Dzień dobry|Dobranoc;Do widzenia;Szczęśliwej podróży
+2|Co oznacza włoskie słowo „divano”?|Kanapa|Dywan;Wanna;Boski
+2|Co oznacza włoskie słowo „caldo”?|Gorący|Zimny;Słodki;Kaloryfer
+2|Co oznacza włoskie słowo „burro”?|Masło|Osioł;Biuro;Burza
+2|Co oznacza włoskie „al dente”?|Lekko twardy makaron|U dentysty;Z zębem czosnku;Bardzo miękki makaron
+#Spansk
+1|Co oznacza hiszpańskie „buenos días”?|Dzień dobry|Dobranoc;Smacznego;Szczęśliwego Nowego Roku
+2|Co oznacza hiszpańskie słowo „burro”?|Osioł|Masło;Biurko;Ser
+2|Co oznacza hiszpańskie słowo „mañana”?|Jutro|Banan;Mania;Wczoraj
+2|Co oznacza hiszpańskie słowo „cerveza”?|Piwo|Jeleń;Sernik;Mózg
+2|Co oznacza hiszpańskie słowo „vaso”?|Szklanka|Wazon;Wanna;Wąs
+2|Co oznacza hiszpańskie słowo „largo”?|Długi|Powolny;Szeroki;Duży
+2|Co oznacza hiszpańskie słowo „curva”?|Zakręt|Kura;Krowa;Krew
+2|Co oznacza hiszpańskie słowo „droga”?|Narkotyk|Ulica;Sklep;Cena
+#Visste du?
+2|Dlaczego nasadka długopisu Bic ma dziurkę?|Żeby przepuścić powietrze, gdy ktoś ją połknie|Żeby oszczędzić plastik;Żeby wypuścić tusz;Żeby przewlec sznurek
+2|Jakiego koloru jest zachód słońca na Marsie?|Niebieskiego|Zielonego;Czerwonego;Fioletowego
+2|Jak nazywa się nagłe drgnięcie ciała tuż przed zaśnięciem?|Zryw miokloniczny|Lunatykowanie;Chrapanie;Hibernacja
+2|Bez czego Jerzy Kukuczka wchodził na prawie wszystkie ośmiotysięczniki?|Bez tlenu z butli|Bez butów;Bez namiotu;Bez liny
+#Dårlig forklart
+1|Co to za bajka? Dwoje dzieci zjada dom obcej osoby, która potem chce zjeść je|Jaś i Małgosia|Kopciuszek;Roszpunka;Królewna Śnieżka
+2|Co to za sport? 22 osoby biegają za piłką i skarżą się na kogoś z gwizdkiem|Piłka nożna|Golf;Tenis;Curling
+2|Co to za sport? Dużo się chodzi, żeby wrzucić małą piłkę do małej dziury|Golf|Krokiet;Hokej;Bilard
+2|Co to za gra? Rodzina kłóci się przez cztery godziny o czynsz, który nie istnieje|Monopoly|Cluedo;Ryzyko;Scrabble
+2|Co to za dzień? Obcy ludzie oblewają się wodą i nikt nie dzwoni na policję|Śmigus-dyngus|Andrzejki;Tłusty czwartek;Boże Ciało
+2|Co to za dzień? Cały kraj stoi w kolejce po okrągłe tłuste ciasto|Tłusty czwartek|Wielki Piątek;Andrzejki;Dzień Kobiet
+2|Co to za urządzenie? Skrzynka, która piszczy i zostawia zimny środek obiadu|Kuchenka mikrofalowa|Lodówka;Toster;Zmywarka
+2|Co to za sport? Człowiek zjeżdża z góry, macha rękami i udaje ptaka|Skoki narciarskie|Bobsleje;Saneczkarstwo;Łyżwiarstwo
+#Engelsk
+2|Co oznacza angielskie słowo „actually”?|Właściwie|Aktualnie;Aktywnie;Wkrótce
+2|Co oznacza angielskie słowo „ordinary”?|Zwykły|Ordynarny;Uporządkowany;Zamówiony
+2|Co oznacza angielskie słowo „sympathetic”?|Współczujący|Sympatyczny;Smutny;Symfoniczny
+2|Co oznacza angielskie słowo „eventually”?|W końcu|Ewentualnie;Co wieczór;Natychmiast
+2|Co oznacza angielskie słowo „lunatic”?|Szaleniec|Lunatyk;Astronom;Księżyc
+2|Co oznacza angielskie słowo „pathetic”?|Żałosny|Patetyczny;Sympatyczny;Chory
+2|Co oznacza angielskie słowo „preservative”?|Konserwant|Prezerwatywa;Rezerwat;Prezent
+2|Co oznacza angielskie słowo „hazard”?|Zagrożenie|Gra w karty;Szczęście;Kasyno
+2|Co oznacza angielskie słowo „fabric”?|Tkanina|Fabryka;Cegła;Maszyna
+2|Co oznacza angielskie „a piece of cake”?|Łatwizna|Urodziny;Łapówka;Mała porcja
+2|Co oznacza angielskie „to kick the bucket”?|Kopnąć w kalendarz|Grać w piłkę;Zezłościć się;Posprzątać
+2|Co oznacza angielskie „once in a blue moon”?|Raz na ruski rok|Nocą;Co miesiąc;Gdy jest zimno
+3|Co oznacza angielskie słowo „queue”?|Kolejka|Królowa;Cisza;Klucz
+3|Co oznacza angielskie słowo „thorough”?|Dokładny|Przez;Chociaż;Twardy
+>MAL
+sang|Kto ma na koncie przebój „{}”?
+regi|Kto wyreżyserował film „{}”?
+skuespiller|Kto grał tę postać: {}?
+serie|W jakim serialu występuje ta postać: {}?
+maske|Kto kryje się za tą maską: {}?
+erkefiende|Kto jest największym wrogiem tej postaci: {}?
+emojifilm|Jaki to film lub serial? {}
+emojiby|Jakie to miasto? {}
+idrett|Z jakiego sportu znana jest ta osoba: {}?
+ol|W jakim mieście odbyły się letnie igrzyska olimpijskie w {} roku?
+vinterol|W jakim mieście odbyły się zimowe igrzyska olimpijskie w {} roku?
+klubb|Z jakiego kraju jest ten klub piłkarski: {}?
+vm|Jakie państwo wygrało mundial mężczyzn w {} roku?
+stadion|Jaka drużyna gra na tym stadionie: {}?
+landslag|W jakiej reprezentacji gra lub grał ten piłkarz: {}?
+merke|Z jakiego kraju pochodzi ta marka: {}?
+grunnlegger|Kto założył tę firmę: {}?
+slagord|Jaka marka używa lub używała hasła „{}”?
+by|W jakim państwie leży to miasto: {}?
+delstat|Jakie miasto jest stolicą tego amerykańskiego stanu: {}?
+norden|W jakim państwie leży to miejsce: {}?
+nordboer|Z jakiego kraju pochodzi ta osoba: {}?
+symbol|Jaki pierwiastek ma symbol {}?|Jaki symbol ma ten pierwiastek: {}?
+spillfigur|Z jakiej gry lub serii pochodzi ta postać: {}?
+spillselskap|Jaka firma stworzyła tę grę: {}?
+bil|Jaka marka produkuje lub produkowała ten model auta: {}?
+kjendisland|Z jakiego kraju pochodzi ta gwiazda: {}?
+fodtnavn|Kto naprawdę nazywa się {}?
+animert|Z jakiego filmu pochodzi ta postać: {}?
+nettadresse|W jakim państwie adresy stron kończą się na {}?
+landskode|Jakie państwo ma numer kierunkowy {}?
+valutakode|Jakie państwo ma walutę o kodzie {}?
+forkortelse|Co oznacza skrót {}?
+chat|Co oznacza na czacie {}?
+escland|Jakie państwo wygrało Eurowizję w tym roku: {}?
+escsang|Jaką piosenką ta osoba lub ten zespół wygrali Eurowizję: {}?
+laanord|Z jakiego języka pochodzi słowo „{}”?
+takk|W jakim języku dziękuje się słowem „{}”?
+skaal|W jakim języku wznosi się toast słowem „{}”?
+hei|W jakim języku wita się słowem „{}”?
+>ORD
+Engelsk|en|Co oznacza angielskie słowo „{}”?
+Tysk|de|Co oznacza niemieckie słowo „{}”?
+Fransk|fr|Co oznacza francuskie słowo „{}”?
+Spansk|es|Co oznacza hiszpańskie słowo „{}”?
+Nynorsk|it|Co oznacza włoskie słowo „{}”?
+>TABELLER
+Bøker|2|Kto napisał utwór „{}”?
+Duma i uprzedzenie=Jane Austen;Oliver Twist=Charles Dickens;Hamlet=William Shakespeare;Romeo i Julia=William Shakespeare;Rok 1984=George Orwell;Folwark zwierzęcy=George Orwell;Hobbit=J. R. R. Tolkien;Matylda=Roald Dahl;Frankenstein=Mary Shelley;Drakula=Bram Stoker;Wyspa skarbów=Robert Louis Stevenson;Alicja w Krainie Czarów=Lewis Carroll;Morderstwo w Orient Expressie=Agatha Christie;Kod Leonarda da Vinci=Dan Brown;Lśnienie=Stephen King;Igrzyska śmierci=Suzanne Collins;Stary człowiek i morze=Ernest Hemingway;Wojna i pokój=Lew Tołstoj;Zbrodnia i kara=Fiodor Dostojewski;Mistrz i Małgorzata=Michaił Bułhakow;Świat Zofii=Jostein Gaarder;Faust=Johann Wolfgang von Goethe;Nędznicy=Victor Hugo;Trzej muszkieterowie=Aleksander Dumas;W 80 dni dookoła świata=Juliusz Verne;Mały Książę=Antoine de Saint-Exupéry;Proces=Franz Kafka;Don Kichot=Miguel de Cervantes;Sto lat samotności=Gabriel García Márquez;Boska Komedia=Dante Alighieri;Imię róży=Umberto Eco;Pan Tadeusz=Adam Mickiewicz;Dziady=Adam Mickiewicz;Balladyna=Juliusz Słowacki;Zemsta=Aleksander Fredro;Quo vadis=Henryk Sienkiewicz;Krzyżacy=Henryk Sienkiewicz;Potop=Henryk Sienkiewicz;Lalka=Bolesław Prus;Faraon=Bolesław Prus;Chłopi=Władysław Reymont;Ziemia obiecana=Władysław Reymont;Przedwiośnie=Stefan Żeromski;Wesele=Stanisław Wyspiański;Ferdydurke=Witold Gombrowicz;Solaris=Stanisław Lem;Cyberiada=Stanisław Lem;Ostatnie życzenie=Andrzej Sapkowski;Bieguni=Olga Tokarczuk;Cesarz=Ryszard Kapuściński;Akademia pana Kleksa=Jan Brzechwa;Nad Niemnem=Eliza Orzeszkowa;Dzieci z Bullerbyn=Astrid Lindgren;Sklepy cynamonowe=Bruno Schulz;Mikołajek=René Goscinny;Dolina Muminków w listopadzie=Tove Jansson
+Slagord og logoer|1|Jaką markę można rozpoznać po tym: {}?
+nadgryzione jabłko=Apple;trzy paski=Adidas;zielony krokodyl=Lacoste;czarny koń na żółtym tle=Ferrari;syrena z dwoma ogonami=Starbucks;żółte łuki=McDonald’s;cztery pierścienie w rzędzie=Audi;strzałka w kształcie uśmiechu=Amazon;panda=WWF;biały duszek=Snapchat;skaczący wielki kot=Puma;gwiazda z trzema ramionami=Mercedes-Benz;żółta muszla=Shell;dwa czerwone byki przed słońcem=Red Bull;zielona sowa=Duolingo;dwie splecione litery C=Chanel;biały kotek z czerwoną kokardą=Hello Kitty;człowiek z białą bródką=KFC;ludzik z opon=Michelin;zielony robot=Android;fioletowa krowa=Milka;złoty miś z czerwoną kokardą=Haribo;romb=Renault;lew=Peugeot;biały orzeł na czerwonym tle na stacji paliw=Orlen;czerwony owad w czarne kropki=Biedronka;zielony płaz na sklepie z hot dogami=Żabka;biały ptak w kole na ogonie samolotu=LOT
+Mat og drikke|2|Z jakiego kraju pochodzi {}?
+carbonara=@IT;tiramisu=@IT;sushi=@JP;ramen=@JP;paella=@ES;gazpacho=@ES;taco=@MX;guacamole=@MX;boeuf bourguignon=@FR;ratatouille=@FR;musaka=@GR;tzatziki=@GR;gulasz=@HU;langosz=@HU;haggis=#skottland;żurek=@PL;oscypek=@PL;currywurst=@DE;kimchi=@KR;bibimbap=@KR;pho=@VN;pad thai=@TH;butter chicken=@IN;poutine=@CA;feijoada=@BR;chaczapuri=@GE;rösti=@CH;sznycel wiedeński=@AT;tort Sachera=@AT;trdelník=@CZ;smażony ser z frytkami, czyli smažený sýr=@CZ;bryndzové halušky=@SK;brunost=@NO;smørrebrød=@DK;pastel de nata=@PT;fish and chips=#england;ceviche=@PE;asado z chimichurri=@AR;kaczka po pekińsku=@CN;stroopwafel=@NL;rendang=@ID;tadżin=@MA;kibinai z Trok=@LT;ćevapi=@BA
+Mat og drikke|2|Co jest głównym składnikiem: {}?
+pesto=Bazylia;tzatziki=Jogurt;falafel=Ciecierzyca;tahini=Sezam;sake=Ryż;polenta=Kukurydza;guacamole=Awokado;marcepan=Migdały;kapusta kiszona=Kapusta;baba ganoush=Bakłażan;tofu=Soja;cydr=Jabłka;dal=Soczewica;placki ziemniaczane=Ziemniaki;chłodnik litewski=Botwina i kefir;mizeria=Ogórki;twaróg=Mleko;kaszanka=Kasza i krew;powidła=Śliwki;masło orzechowe=Orzeszki ziemne;ćwikła=Buraki i chrzan;tatar=Surowa wołowina;kogel-mogel=Żółtka z cukrem;kisiel=Skrobia ziemniaczana;chałwa=Sezam i cukier
+Geografi|2|W jakim mieście jest {}?
+Koloseum=%IT;Big Ben=%GB;Statua Wolności=$newyork;Sagrada Família=$barcelona;Akropol=%GR;pomnik Małej Syrenki=%DK;plac Czerwony=%RU;Burdż Chalifa=$dubai;opera w kształcie białych żagli=$sydney;most Golden Gate=$sanfrancisco;Błękitny Meczet=$istanbul;most Karola=%CZ;Rijksmuseum=%NL;pałac Schönbrunn=%AT;Atomium=%BE;napis Hollywood=$losangeles;Biały Dom=%US;Zakazane Miasto=%CN;Marina Bay Sands=%SG;galeria Uffizi=$firenze;plac Świętego Marka=$venezia;muzeum statku Vasa=%SE;Brama Brandenburska=%DE;muzeum Prado=%ES;Ostra Brama=%LT;Wawel=$krakow;Sukiennice=$krakow;Kopalnia Guido=Zabrze;Zamek Królewski z kolumną Zygmunta=%PL;pałac w Łazienkach=%PL;Hala Stulecia=Wrocław;Ostrów Tumski z mostem kłódek=Wrocław;fontanna Neptuna i Żuraw=Gdańsk;molo, najdłuższe drewniane w Europie=Sopot;dom Kopernika=Toruń;Manufaktura i ulica Piotrkowska=Łódź;ratusz z koziołkami=Poznań;Jasna Góra=Częstochowa;Spodek=Katowice;Wały Chrobrego=Szczecin;zamek z kaplicą Trójcy Świętej i Brama Krakowska=Lublin;statek muzeum Dar Pomorza=Gdynia;katedra ze słynnymi drzwiami i grobem świętego Wojciecha=Gniezno
+Steder og severdigheter|2|W jakim państwie jest {}?
+Machu Picchu=@PE;Petra=@JO;Angkor Wat=@KH;Chichén Itzá=@MX;Stonehenge=#england;Tadż Mahal=@IN;piramida Cheopsa=@EG;Alhambra=@ES;zamek Neuschwanstein=@DE;Krzywa Wieża=@IT;góra Fudżi=@JP;Błękitna Laguna=@IS;Uluru=@AU;Loch Ness=#skottland;Mont-Saint-Michel=@FR;Hagia Sophia=@TR;terakotowa armia=@CN;Preikestolen=@NO;Wyspa Wielkanocna=@CL;zamek Bran, zwany zamkiem Drakuli=@RO;Serengeti=@TZ;Jeziora Plitwickie=@HR;lodowy hotel w Jukkasjärvi=@SE;wioska Świętego Mikołaja w Rovaniemi=@FI;Matterhorn w szwajcarskim Zermatt=@CH;wiatraki w Kinderdijk=@NL;solnisko Uyuni=@BO;wyspy Galapagos=@EC;lodowiec Perito Moreno=@AR;Borobudur=@ID;kopalnia soli w Wieliczce=@PL;zamek w Trokach=@LT;Spiski Zamek=@SK;Cmentarz Łyczakowski=@UA;Góra Krzyży=@LT;skalne miasto w Adrszpachu=@CZ
+Naturfag|2|Co mierzy {}?
+barometr=Ciśnienie powietrza;higrometr=Wilgotność;sejsmograf=Trzęsienia ziemi;termometr=Temperaturę;prędkościomierz=Prędkość;kątomierz=Kąty;taśma miernicza=Długość;licznik Geigera=Promieniowanie;stoper=Czas;waga=Masę
+Naturfag|3|Czego jednostką jest {}?
+niuton=Siły;wat=Mocy;dżul=Energii;amper=Natężenia prądu;wolt=Napięcia;om=Oporu;paskal=Ciśnienia;herc=Częstotliwości;kelwin=Temperatury;rok świetlny=Odległości;decybel=Poziomu dźwięku
+Naturfag|3|Jaka substancja ma wzór {}?
+CO₂=Dwutlenek węgla;NaCl=Sól kuchenna;O₃=Ozon;CH₄=Metan;NH₃=Amoniak;H₂SO₄=Kwas siarkowy;H₂O₂=Woda utleniona;N₂O=Gaz rozweselający;CO=Czad;H₂O=Woda
+Naturfag|2|Czym zajmuje się {}?
+meteorologia=Pogodą;geologia=Skałami i Ziemią;zoologia=Zwierzętami;botanika=Roślinami;archeologia=Śladami dawnych kultur;ornitologia=Ptakami;entomologia=Owadami;kardiologia=Sercem;dermatologia=Skórą;neurologia=Układem nerwowym;astronomia=Kosmosem;paleontologia=Skamieniałościami;mykologia=Grzybami;etymologia=Pochodzeniem słów;genetyka=Dziedziczeniem i genami;psychologia=Umysłem i zachowaniem
+Dyr|2|Do jakiej grupy zwierząt należy {}?
+delfin=Ssaki;pingwin=Ptaki;krokodyl=Gady;żaba=Płazy;rekin=Ryby;nietoperz=Ssaki;struś=Ptaki;żółw=Gady;konik morski=Ryby;biedronka=Owady;mrówka=Owady;wieloryb=Ssaki;dziobak=Ssaki;gekon=Gady;salamandra=Płazy;węgorz=Ryby;maskonur=Ptaki;jeż=Ssaki;żmija=Gady;ćma=Owady
+Dyr|1|Jak nazywa się młode, gdy mama to {}?
+krowa=Cielę;owca=Jagnię;klacz=Źrebię;suka=Szczenię;kotka=Kocię;żaba=Kijanka;świnia=Prosię;kura=Kurczę;koza=Koźlę;kaczka=Kaczątko;gęś=Gąsiątko;lwica=Lwiątko;niedźwiedzica=Niedźwiadek;zajęczyca=Zajączek
+Dyr|2|Jakie zwierzę {}?
+trąbi=Słoń;rży=Koń;gdacze=Kura;beczy=Owca;rechocze=Żaba;kracze=Wrona;grucha=Gołąb;pohukuje=Sowa;ryczy iha=Osioł;miauczy=Kot;muczy=Krowa;wyje do księżyca=Wilk;kuka=Kukułka;cyka=Świerszcz;chrumka=Świnia;pieje=Kogut;szczeka=Pies;klekocze=Bocian;gęga=Gęś;bzyczy i robi miód=Pszczoła;kwacze=Kaczka
+Kroppen|2|Gdzie w ciele jest {}?
+strzemiączko=W uchu;łopatka=W górnej części pleców;ścięgno Achillesa=Nad piętą;siatkówka=W oku;kość ogonowa=Na dole kręgosłupa;biceps=W ramieniu;rzepka=W kolanie;kość udowa=W udzie;ząb mądrości=W ustach;obojczyk=Między szyją a barkiem;jabłko Adama=Na szyi;mięsień brzuchaty łydki=W łydce
+Historie|2|Jakim państwem rządził {}?
+Winston Churchill=@GB;Tony Blair=@GB;Nelson Mandela=@ZA;John F. Kennedy=@US;Abraham Lincoln=@US;Francisco Franco=@ES;Charles de Gaulle=@FR;Józef Stalin=Związek Radziecki;Michaił Gorbaczow=Związek Radziecki;Fidel Castro=@CU;Mao Zedong=@CN;Konrad Adenauer=@DE;Helmut Kohl=@DE;Jawaharlal Nehru=@IN;Dawid Ben Gurion=@IL;Ho Chi Minh=@VN;Kemal Atatürk=@TR;Olof Palme=@SE;Juan Perón=@AR;Salvador Allende=@CL;António Salazar=@PT;Václav Havel=@CZ;Lech Wałęsa=@PL;Józef Piłsudski=@PL;Nicolae Ceaușescu=@RO;Josip Broz Tito=Jugosławia;Silvio Berlusconi=@IT
+Historie|2|Z kim kojarzy się {}?
+pierwszy patent na telefon=Alexander Graham Bell;druk ruchomymi czcionkami w Europie=Johannes Gutenberg;teoria względności=Albert Einstein;teoria ewolucji=Charles Darwin;prawo grawitacji=Isaac Newton;odkrycie penicyliny=Alexander Fleming;pierwszy krok na Księżycu=Neil Armstrong;wyprawa do Ameryki w 1492 roku=Krzysztof Kolumb;niepodległość Indii bez przemocy=Gandhi;przemówienie „I have a dream”=Martin Luther King;opieka nad rannymi na Krymie=Florence Nightingale;odkrycie polonu i radu=Maria Skłodowska-Curie;złamanie szyfru Enigmy w 1932 roku=Marian Rejewski;dziennik pisany w kryjówce w Amsterdamie=Anne Frank;miejsce w autobusie, którego nie ustąpiono=Rosa Parks;pierwsza szczepionka na ospę=Edward Jenner;zdobycie bieguna południowego=Roald Amundsen;95 tez=Marcin Luter;teoria, że Ziemia krąży wokół Słońca=Mikołaj Kopernik;słowa Mazurka Dąbrowskiego=Józef Wybicki;insurekcja z 1794 roku=Tadeusz Kościuszko;lampa naftowa=Ignacy Łukasiewicz;strajk w Stoczni Gdańskiej w 1980 roku=Lech Wałęsa;pontyfikat papieża z Wadowic=Jan Paweł II;ratowanie dzieci z warszawskiego getta=Irena Sendlerowa;Stary Doktor i dom sierot=Janusz Korczak;Bitwa Warszawska w 1920 roku=Józef Piłsudski;podróż do Chin opisana w średniowieczu=Marco Polo;„A jednak się kręci”=Galileusz;pewna metoda wychowania przedszkolnego=Maria Montessori
+Kunst|2|Kto jest autorem dzieła: {}?
+Krzyk=Edvard Munch;Mona Lisa=Leonardo da Vinci;Dama z gronostajem=Leonardo da Vinci;Gwiaździsta noc=Vincent van Gogh;Słoneczniki=Vincent van Gogh;Guernica=Pablo Picasso;miękkie zegary=Salvador Dalí;Nenufary=Claude Monet;Dziewczyna z perłą=Johannes Vermeer;Straż nocna=Rembrandt;złoty Pocałunek=Gustav Klimt;florencki Dawid=Michał Anioł;Pieta z Bazyliki Świętego Piotra=Michał Anioł;Myśliciel=Auguste Rodin;Narodziny Wenus=Sandro Botticelli;puszki zupy Campbell=Andy Warhol;Wielka fala=Hokusai;Dziewczynka z balonikiem=Banksy;mężczyzna z jabłkiem przed twarzą=René Magritte;Nocne marki=Edward Hopper;Wolność wiodąca lud na barykady=Eugène Delacroix;Panny dworskie=Diego Velázquez;Szkoła ateńska=Rafael;Bitwa pod Grunwaldem=Jan Matejko;Stańczyk=Jan Matejko;Hołd pruski=Jan Matejko;Babie lato=Józef Chełmoński;Bociany=Józef Chełmoński;Szał uniesień=Władysław Podkowiński;Melancholia i portrety z faunami=Jacek Malczewski;Autoportret w zielonym bugatti=Tamara Łempicka;Dziewczynka z chryzantemami=Olga Boznańska;ogromne tkaniny zwane abakanami=Magdalena Abakanowicz;ołtarz mariacki w Krakowie=Wit Stwosz
+Ordtak|1|Jak kończy się przysłowie? {} …
+Gdzie kucharek sześć,=tam nie ma co jeść;Bez pracy=nie ma kołaczy;Kto rano wstaje,=temu Pan Bóg daje;Jaki ojciec,=taki syn;Gdy kota nie ma,=myszy harcują;Nie wszystko złoto,=co się świeci;Lepiej późno=niż wcale;Darowanemu koniowi=w zęby się nie zagląda;Ten się śmieje,=kto się śmieje ostatni;Co z oczu,=to z serca;Wszystkie drogi=prowadzą do Rzymu;Kto sieje wiatr,=zbiera burzę;Jedna jaskółka=wiosny nie czyni;Lepiej zapobiegać=niż leczyć;Nie szata=zdobi człowieka;Lepszy wróbel w garści=niż gołąb na dachu;Niedaleko pada jabłko=od jabłoni;Kłamstwo=ma krótkie nogi;Prawdziwych przyjaciół=poznaje się w biedzie;Mądry Polak=po szkodzie;Czym skorupka za młodu nasiąknie,=tym na starość trąci;Kto pod kim dołki kopie,=ten sam w nie wpada;Nie chwal dnia=przed zachodem słońca;Kwiecień plecień,=bo przeplata trochę zimy, trochę lata;W marcu=jak w garncu;Gość w dom,=Bóg w dom;Apetyt rośnie=w miarę jedzenia;Tonący=brzytwy się chwyta;Jak sobie pościelesz,=tak się wyśpisz;Mowa jest srebrem,=a milczenie złotem;Co ma wisieć,=nie utonie;Krowa, która dużo ryczy,=mało mleka daje;Wilk syty=i owca cała;Nosił wilk razy kilka,=ponieśli i wilka;Do trzech razy=sztuka;Ziarnko do ziarnka,=a zbierze się miarka;Nie taki diabeł straszny,=jak go malują;Pierwsze śliwki=robaczywki;Wszędzie dobrze,=ale w domu najlepiej;Co dwie głowy,=to nie jedna;Uderz w stół,=a nożyce się odezwą;Kto pyta,=nie błądzi;Nie kijem go,=to pałką;Gdzie drwa rąbią,=tam wióry lecą;Dzieci i ryby=głosu nie mają;Bez ryzyka=nie ma zabawy
+Rart|2|Czego dotyczy lęk, który nazywa się {}?
+klaustrofobia=Ciasnych pomieszczeń;akrofobia=Wysokości;ofidiofobia=Węży;kulrofobia=Klaunów;kynofobia=Psów;arachnofobia=Pająków;aerofobia=Latania;triskaidekafobia=Liczby 13;nyktofobia=Ciemności;trypanofobia=Igieł i zastrzyków;nomofobia=Braku telefonu;brontofobia=Burzy
+Jul|1|W jakim państwie jest taki świąteczny zwyczaj: {}?
+kurczak z KFC na Wigilię=@JP;strzelające cukierki z papierowymi koronami=@GB;Kaczor Donald w telewizji o piętnastej=@SE;czarownica Befana w styczniu=@IT;wielka loteria El Gordo=@ES;grill na plaży=@AU;dwanaście potraw na stole i opłatek=@PL;jazda na wrotkach na mszę=@VE;trzynastu psotnych elfów, każdej nocy jeden=@IS;wigilijna sauna=@FI;taniec wokół choinki z prawdziwymi świeczkami=@DK;procesje posadas i rozbijanie piniaty=@MX;prezenty od Sinterklaasa, który przypływa statkiem=@NL
+Norsk TV|2|Jaki serial opowiada o tym: {}?
+bogata rodzina i służba w wielkim domu=Downton Abbey;życie Elżbiety II=The Crown;nauczyciel chemii, który produkuje narkotyki=Breaking Bad;sześcioro przyjaciół w Nowym Jorku i ich kawiarnia=*friends;kosmita w niebieskiej budce policyjnej=Doktor Who;gang z Birmingham po pierwszej wojnie światowej=Peaky Blinders;śmiertelne dziecięce zabawy w Korei=Squid Game;żółta rodzina ze Springfield=*simpsons;rozbitkowie z samolotu na tajemniczej wyspie=Zagubieni;dzieci z Hawkins i inny wymiar=Stranger Things;amerykański trener w angielskiej piłce=Ted Lasso;rodzina, która kłóci się o medialne imperium=Sukcesja;zombie i ocaleni w Atlancie=The Walking Dead;bale i plotki w Londynie w XIX wieku=Bridgertonowie;niebieska suczka w Australii=Bluey;trup na moście między Danią a Szwecją=Most nad Sundem;napad w czerwonych kombinezonach i maskach Dalego=Dom z papieru;roztargniony porucznik w płaszczu=Columbo;załoga czołgu Rudy=Czterej pancerni i pies;polski agent J-23 w niemieckim mundurze=Stawka większa niż życie;lokatorzy bloku i sprytny gospodarz Anioł=Alternatywy 4;Karwowski, jego rodzina i awanse=Czterdziestolatek;bezrobotny z Wrocławia w podkoszulku i jego sąsiad Boczek=Świat według Kiepskich;amerykańska spadkobierczyni dworku na polskiej wsi=Ranczo;ksiądz na rowerze, który rozwiązuje zagadki=Ojciec Mateusz;łowca potworów z białymi włosami=Wiedźmin
+Verdensrommet|2|Jaka planeta {}?
+leży najbliżej Słońca=Merkury;jest największa w Układzie Słonecznym=Jowisz;zwana jest Czerwoną Planetą=Mars;jest najgorętsza=Wenus;ma najsłynniejsze pierścienie=Saturn;kręci się prawie na boku=Uran;leży najdalej od Słońca=Neptun;ma Wielką Czerwoną Plamę=Jowisz;ma wulkan Olympus Mons=Mars;jako jedyna na pewno ma życie=Ziemia;ma księżyc Tytan=Saturn;ma księżyc Europa=Jowisz;jest też gwiazdą poranną=Wenus
+Myter og sagn|2|Czym u Greków władało to bóstwo: {}?
+Zeus=Niebem i piorunem;Posejdon=Morzem;Hades=Światem zmarłych;Afrodyta=Miłością;Atena=Mądrością;Ares=Wojną;Dionizos=Winem i zabawą;Artemida=Łowami;Demeter=Urodzajem;Hefajstos=Ogniem i kowalstwem;Nike=Zwycięstwem;Hypnos=Snem
+Myter og sagn|3|Jak Grecy nazywali rzymskie bóstwo: {}?
+Jowisz=Zeus;Neptun=Posejdon;Mars=Ares;Wenus=Afrodyta;Merkury=Hermes;Diana=Artemida;Wulkan=Hefajstos;Minerwa=Atena;Junona=Hera;Bachus=Dionizos;Pluton=Hades;Kupidyn=Eros
+Myter og sagn|2|Kto w mitologii nordyckiej {}?
+ma młot Mjölnir=Thor;oddał oko za mądrość=Odyn;jeździ wozem zaprzężonym w koty=Freja;słynie z podstępów i przemian=Loki;ginie od gałązki jemioły=Baldur;pilnuje tęczowego mostu=Heimdall;traci rękę w paszczy wilka Fenrira=Tyr;ma złote włosy=Sif;strzeże jabłek młodości=Idun
+Oppfinnelser|2|Z jakiego państwa pochodzi ten wynalazek: {}?
+nóż do sera, który ścina plasterki=@NO;klocki Lego=@DK;proch strzelniczy=@CN;papier=@CN;Tetris=Związek Radziecki;dynamit=@SE;trzypunktowy pas bezpieczeństwa=@SE;kostka Rubika=@HU;rzep=@CH;kod QR=@JP;karaoke=@JP;balon na ogrzane powietrze=@FR;alfabet Braille’a=@FR;lizak Chupa Chups=@ES;parowóz=@GB;koszykówka=@US;kaseta magnetofonowa=@NL;aspiryna=@DE;samochód na benzynę Carla Benza=@DE;bateria Volty=@IT;kawiarka moka=@IT;fortepian=@IT;saksofon=@BE;kostka cukru z Dačic=@CZ;lampa naftowa=@PL
+Eventyr|1|Jaka baśń opowiada o tym: {}?
+dziewczyna, która gubi pantofelek=Kopciuszek;wilk przebrany za babcię=Czerwony Kapturek;chatka z piernika=Jaś i Małgosia;dziewczyna z bardzo długimi włosami w wieży=Roszpunka;księżniczka, która śpi sto lat=Śpiąca Królewna;siedmiu krasnoludków i zatrute jabłko=Królewna Śnieżka;wilk, który dmucha na domki=Trzy małe świnki;władca bez ubrania=Nowe szaty cesarza;łabędź, którego nikt nie poznaje=Brzydkie kaczątko;księżniczka, której przeszkadza warzywo pod materacem=Księżniczka na ziarnku grochu;muzyk, który wyprowadza szczury=Flecista z Hameln;drewniany chłopiec z rosnącym nosem=Pinokio;żołnierz z jedną nogą=Dzielny ołowiany żołnierz;człowieczek z tajnym imieniem=Rumpelsztyk;sprytne zwierzę w obuwiu=Kot w butach;mąż, który zakazuje otwierać jedne drzwi=Sinobrody;dziewczynka mniejsza niż kciuk=Calineczka;siostra, która szuka Kaja w mrozie=Królowa Śniegu;miłość do potwora o dobrym sercu=Piękna i Bestia;podwodna księżniczka, która oddaje głos za nogi=Mała Syrenka
+Dårlig forklart|2|Jaki to film, tylko źle opowiedziany? {}
+Bogata pani i biedny pan mają kłopot z lodem=*titanic;Zapomniane dziecko robi krzywdę dwóm złodziejom=*hjemme;Ojciec pyta o drogę rybę bez pamięci=*nemo;Grupa idzie przez trzy filmy, żeby wyrzucić biżuterię=*ringene;Kobieta wprowadza się do gbura, bo ma dobrą bibliotekę=*udyret;Dinozaury psują dzień w bardzo drogim parku=*jurassic;Dziewczyna ucieka o północy i zostawia but=*askepott;Szczur robi karierę, ciągnąc kogoś za włosy=*ratatouille;Starszy pan przeprowadza się bez pakowania=*oppe;Kosmita chce tylko zadzwonić=*et;Zabawka zazdrości nowszej zabawce=*toystory;Kobieta psuje pogodę, gdy gubi rękawiczki=*frost;Ryba psuje sezon na plaży=*haisommer;Wujek zabija dla tronu, a bratanek je robaki=*lovenes;Mężczyzna na ławce opowiada obcym, że dużo biegał=*forrest;Pracownik biura bierze czerwoną tabletkę od nieznajomego=*matrix;Dziewczyna zgniata kogoś domem i zabiera buty=*oz;Miś z Peru zalewa łazienkę w Londynie=*paddington;Niania przylatuje z parasolem i daje cukier do lekarstwa=*poppins;Ogr chce odzyskać bagno i kończy z żoną=*shrek;Lalka wychodzi z domu i odkrywa patriarchat=*barbie;Dziewczyna szuka ojca wśród trzech panów przed własnym ślubem=*mamma;Dwaj panowie zasypiają i budzą się tam, gdzie są same kobiety=Seksmisja;Prezes klubu musi lecieć do Londynu, ale ktoś wyrwał mu kartki z paszportu=Miś;Taksówkarz zostaje wzięty za płatnego zabójcę=Kiler;Dwie rodziny kłócą się o miedzę i płot, a potem szukają kota=Sami swoi;Rejs statkiem po Wiśle zamienia się w głupie zebranie=Rejs;Nauczyciel polskiego nienawidzi swojego dnia=Dzień świra;Muzyk ukrywa się w ruinach Warszawy=Pianista;Wesele, na którym wszystko idzie źle, i to z błotem=Wesele
+Gått ut på dato|2|Do czego służył ten przedmiot: {}?
+książka telefoniczna=Do szukania numerów telefonu;dyskietka=Do zapisywania plików;faks=Do wysyłania kartek przez telefon;ołówek wsadzony w kasetę=Do przewijania taśmy;walkman=Do słuchania muzyki w drodze;pager=Do odbierania krótkich wezwań;maszyna do pisania=Do pisania listów klawiszami;kalka=Do robienia kopii przy pisaniu;magnetowid=Do nagrywania programów;ciemnia=Do wywoływania zdjęć;kałamarz=Do trzymania atramentu;suwak logarytmiczny=Do liczenia;maselnica=Do robienia masła;tara=Do prania ręcznego;zegar słoneczny=Do sprawdzania godziny;rzutnik folii=Do pokazywania folii w klasie;żeton telefoniczny=Do dzwonienia z budki;syfon=Do robienia wody gazowanej;kołowrotek=Do przędzenia nici
+Penger|2|Jakie państwo ma lub miało taką walutę: {}?
+rubel=@RU;jen=@JP;juan=@CN;rupia z Gandhim na banknocie=@IN;złoty=@PL;baht=@TH;rand=@ZA;won=@KR;forint=@HU;hrywna=@UA;korona z hasłem „Pravda vítězí” na monecie=@CZ;real=@BR;drachma przed euro=@GR;lir przed euro=@IT;peseta przed euro=@ES;escudo przed euro=@PT;gulden przed euro=@NL;szyling przed euro=@AT;marka przed euro=@DE;frank z Małym Księciem na banknocie=@FR;nowy szekel=@IL;sol=@PE;quetzal=@GT;tolar przed euro=@SI;lit przed euro=@LT;lek=@AL;kuna przed euro=@HR
+Hjemme|2|Co oznacza na metce ubrania {}?
+miska z wodą=Można prać;trójkąt=Mowa o wybielaniu;żelazko=Można prasować;koło w kwadracie=Mowa o suszarce;dłoń w misce=Prać ręcznie;samo koło=Mowa o czyszczeniu chemicznym
+Barndom|1|Jaka postać {}?
+jest najsilniejszą dziewczynką świata=Pippi;mieszka w ananasie na dnie morza=SpongeBob;ma wujka, który pływa w pieniądzach=Kaczor Donald;zmienia kształt i jest różowa=Barbapapa;jest reporterem z czubem na głowie=Tintin;strzela szybciej niż własny cień=Lucky Luke;nosi menhiry i kocha dziki=Obelix;jest świnką, która skacze po kałużach=Peppa;jest misiem z Peru w niebieskim płaszczyku=Paddington;jest pszczółką z łąki pełnej kwiatów=Pszczółka Maja;mieszka w Alpach z dziadkiem=Heidi;opowiada bajki i ma klapnięte uszko=Miś Uszatek;szuka Pacanowa=Koziołek Matołek;jest psem i pilnuje podwórka=Reksio;jest krecikiem z Czech=Krecik
+Matte|2|Jak nazywa się {}?
+wynik dodawania=Suma;wynik odejmowania=Różnica;wynik mnożenia=Iloczyn;wynik dzielenia=Iloraz;liczba, którą można podzielić tylko przez jeden i przez nią samą=Liczba pierwsza;trójkąt o trzech równych bokach=Trójkąt równoboczny;odcinek przez środek koła od brzegu do brzegu=Średnica;długość brzegu koła=Obwód

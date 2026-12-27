@@ -108,5 +108,16 @@
   "kopier": "Copia l’indirizzo",
   "lukk": "Chiudi",
   "vent": "Tocca “Mostra sulla TV” sul telefono"
+ },
+ "pl": {
+  "nettTittel": "Fasit nie widzi innych telefonów",
+  "nett": "Włącz „Sieć lokalna” dla Fasit w Ustawieniach, a pokój zadziała.",
+  "aapneInnst": "Otwórz Ustawienia",
+  "ikkeNaa": "Nie teraz",
+  "postTittel": "Nie znaleziono aplikacji poczty",
+  "post": "Napisz na {0}",
+  "kopier": "Skopiuj adres",
+  "lukk": "Zamknij",
+  "vent": "Dotknij „Pokaż na TV” na telefonie"
  }
 }

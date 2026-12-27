@@ -110,7 +110,7 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(Sprak.forvalg(["nb-NO"], "US"), "nb")
         XCTAssertEqual(Sprak.forvalg(["en-GB"], "NO"), "nb")
         XCTAssertEqual(Sprak.forvalg(["en-US"], "US"), "en")
-        XCTAssertEqual(Sprak.forvalg(["de-DE", "nb-NO"], "DE"), "en")
+        XCTAssertEqual(Sprak.forvalg(["de-DE", "nb-NO"], "DE"), "de")
         let web = mobil.web!
         try await forsiden(web)
         XCTAssertEqual(Nettside.adresse().absoluteString, "fasit://spill/index.html")

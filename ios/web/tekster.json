@@ -42,5 +42,16 @@
   "kopier": "Kopiér adressen",
   "lukk": "Luk",
   "vent": "Tryk på »Vis på tv« på telefonen"
+ },
+ "de": {
+  "nettTittel": "Fasit erreicht die anderen Handys nicht",
+  "nett": "Schalte in den Einstellungen „Lokales Netzwerk“ für Fasit ein, dann klappt der Raum.",
+  "aapneInnst": "Einstellungen öffnen",
+  "ikkeNaa": "Nicht jetzt",
+  "postTittel": "Keine Mail-App gefunden",
+  "post": "Schreib an {0}",
+  "kopier": "Adresse kopieren",
+  "lukk": "Schließen",
+  "vent": "Tippe auf dem Handy auf „Auf dem TV zeigen“"
  }
 }

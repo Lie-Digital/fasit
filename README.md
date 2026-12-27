@@ -12,16 +12,25 @@ Spill på én telefon virker fullt ut lokalt. Rom mellom flere enheter og lagrin
 ## iPhone og iPad
 Appen ligger i `ios/` og bruker de samme filene som nettspillet. Se `ios/README.md`.
 
-## Engelsk utgave
-`en.html` og mappa `en/` er den engelske utgaven. De lages av `sprak/bygg.js`, så ikke rediger dem for hånd.
-- `sprak/en/tekst.json`: knapper, regler og beskjeder, norsk til engelsk
-- `sprak/en/innhold/`: engelske spørsmål og kort, skrevet for et internasjonalt publikum, ikke oversatt fra de norske
-- `sprak/en/oppsett.js`: tallformat og setninger koden setter sammen
-- Har du endret `app.js` eller en annen fil i spillet, kjør `npm install --no-save typescript && node sprak/bygg.js en`. Skriptet sier fra om norsk tekst som mangler oversettelse. Nye norske spørsmål trenger ingen oversettelse.
+## Andre språk
+Spillet finnes på tolv språk i tillegg til norsk: engelsk (`en`), svensk (`sv`), dansk (`da`), finsk (`fi`), nederlandsk (`nl`), tysk (`de`), fransk (`fr`), spansk (`es`), italiensk (`it`), polsk (`pl`), gresk (`el`) og tyrkisk (`tr`). `<kode>.html` og mappa `<kode>/` lages av `sprak/bygg.js`, så ikke rediger dem for hånd.
+- `sprak/<kode>/tekst.json`: knapper, regler og beskjeder, norsk til språket. `{0}` er noe spillet setter inn, `{0:én:flere}` velger bøyning etter tallet (polsk har tre: `{0:én:få:mange}`)
+- `sprak/<kode>/innhold.txt`: spørsmål og kort, skrevet for dem som snakker språket, ikke oversatt fra de norske. Skriptet stopper og sier hvor det er feil
+- `sprak/<kode>/oppsett.js`: tallformat, navn på bildene og setninger koden setter sammen
+- `sprak/<kode>/skrift/`: egne skrifter, bare for gresk
+- `sprak/felles/`: det som er likt for alle, som land, hovedsteder, valuta, filmer og ord. Tekstfilene har én kolonne per språk. Land- og språknavn kommer fra `Intl.DisplayNames`
+- Engelsk er eldre og har spørsmålene i `sprak/en/innhold/` i stedet for `innhold.txt`
 
-I iOS-appen byttes språket i Innstillinger. Første gang velger appen norsk for dem som har norsk på telefonen eller Norge som område, ellers engelsk. På nettet åpnes `en.html` direkte. Hvert språk har egne valg, spill og brukte spørsmål. Den norske utgaven er uendret, bortsett fra språkvalget i appen.
+Har du endret `app.js` eller en annen fil i spillet, må alle språkene bygges på nytt:
 
-**Ingen med engelsk som morsmål har lest spørsmålene, kortene eller menyene ennå.**
+    npm install --no-save typescript
+    for k in en sv da fi nl de fr es it pl el tr; do node sprak/bygg.js $k; done
+
+Skriptet sier fra om norsk tekst som mangler oversettelse. Nye norske spørsmål trenger ingen oversettelse.
+
+I iOS-appen byttes språket i Innstillinger. Første gang velger appen telefonens språk hvis spillet finnes på det, ellers engelsk. Står telefonen på engelsk i Norge, blir det norsk. Tekstene appen viser selv ligger i `ios/web/tekster.json` og `ios/Fasit/<kode>.lproj`. På nettet åpnes for eksempel `sv.html` direkte. Hvert språk har egne valg, spill og brukte spørsmål. Sletter noen bilder av spillerne, blir de borte fra alle språkene.
+
+**Ingen med språkene som morsmål har lest spørsmålene, kortene eller menyene ennå, heller ikke på engelsk.**
 
 ## Regler Emilian har satt
 - Lett å forstå. Rød tråd. Det samme skal ikke vises flere steder.

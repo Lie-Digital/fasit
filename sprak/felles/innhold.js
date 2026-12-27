@@ -46,7 +46,7 @@ module.exports = (kode, ordbok, oppsett = {}) => {
   const O = les('ord.txt'); for (const [t, fra, m] of rader('ORD', [3, 3], 5)) { const f = KOL.indexOf(fra), sett = new Set(); if (f < 0 || f === k) feil.push('ORD: ' + fra); tab.push([T(t), 2, m, O.filter(r => r[f].toLowerCase() !== r[k].toLowerCase() && !sett.has(r[f]) && sett.add(r[f])).map(r => r[f] + '=' + stor(r[k])).join(';'), null, null]); }
   const egne = D.TABELLER?.flat() ?? []; for (let i = 0; i < egne.length; i += 2) { const [t, niv, m, om, apen] = egne[i].split('|'); if (!m?.includes('{}')) feil.push('TABELLER: ' + egne[i]); tab.push([T(t), tall(niv), m, ut(egne[i + 1] ?? '').split(';').join(';'), om || null, apen || null]); }
   for (const x of tab) for (const p of x[3].split(';')) if (!/[^=]=[^=]/.test(p) ) feil.push(`tabell «${x[2]}»: ${p}`);
-  U.push(`TABELLER.push(${tab.map(x => js(x).replace(/null/g, 'undefined')).join(',\n')});`);
+  U.push(`TABELLER.push(${tab.map(x => js(x).replace(/(?<=[\[,])null(?=[,\]])/g, 'undefined')).join(',\n')});`);
   const Q = []; let qt; for (const l of del('QUIZ', 200)) { if (l[0] === '#') { qt = T(l.slice(1)); continue; } const [niv, q, a, g, om = '', mer] = l.split('|'); if (!qt || !/^[1-4]$/.test(niv) || !a || g?.split(';').length < 2 || mer !== undefined || g === undefined) { feil.push('QUIZ: ' + l); continue; } if (g.split(';').some(x => x.toLowerCase() === a.toLowerCase())) feil.push('QUIZ, fasit blant de gale: ' + l); Q.push([qt, +niv, q, a, om, g.split(';')]); }
   fyll('QUIZ', Q);
   return { js: U.join('\n') + '\n', feil, tall: { QUIZ: Q.length, tab: tab.reduce((s, x) => s + x[3].split(';').length, 0) } };

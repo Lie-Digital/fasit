@@ -2,7 +2,7 @@
 const SLIK = {
   bilde: { m: 'Legg mobilen midt på bordet. Slå på deg selv når du ser hva det er.', t: 'Slå klubba på mobilen når du ser hva det er.' },
   quiz: { m: 'Trykk på profilen din, og så på svaret ditt. Appen gir poengene.', t: 'Følg mobilen din. Den viser knapper, skrivefelt eller klubbe.' },
-  sats: { m: 'Hver side blir enige om en innsats og svarer høyt når spørsmålet er lest.', t: 'Spørsmålet står på TV⁠-⁠en. Hver side svarer høyt, og dommeren gir poeng.', k: 'Hver side sier svaret høyt' },
+  sats: { m: 'Velg lett, vanlig eller vondt. De som velger likt, svarer høyt på det samme spørsmålet.', t: 'Spørsmålet står på TV⁠-⁠en. De som valgte nivået, svarer høyt, og dommeren gir poeng.', k: 'Svar høyt' },
   stjel: { m: 'Den som har tur, svarer høyt. Bommer de, kan hvem som helst prøve.', t: 'Den som har tur, slår klubba og svarer høyt. Bommer de, kan alle prøve.', k: 'Den som har tur, svarer høyt', kt: 'Den som har tur, slår klubba' },
   jury: { m: 'Trykk på profilen din, og så på svaret ditt.', t: 'Trykk på et av de fire svarene på mobilen din.', k: 'Vis 1 til 4 fingre samtidig', kt: 'Trykk på svaret på mobilen' },
   lop: { m: 'Hvert svar er et hjørne i rommet. Løp dit når tiden starter.', t: 'Se på TV⁠-⁠en hvilket hjørne som er ditt svar, og løp.', k: 'Løp til hjørnet du tror på' },

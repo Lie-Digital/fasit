@@ -38,6 +38,8 @@ function oversett(src, fil) {
   return kode(0, src.length, sf);
 }
 fs.rmSync(ut, { recursive: true, force: true }); fs.mkdirSync(ut, { recursive: true });
+// Språk med andre bokstaver har egne skrifter i sprak/<kode>/skrift
+if (fs.existsSync(path.join(her, 'skrift'))) fs.cpSync(path.join(her, 'skrift'), ut, { recursive: true });
 const merk = `// Laget av sprak/bygg.js. Ikke rediger her.\n`;
 for (const f of oppsett.oversettes) fs.writeFileSync(path.join(ut, f), merk + oversett(fs.readFileSync(path.join(rot, f), 'utf8'), f));
 // Navnene på bildene byttes for seg, fordi gruppa ved siden av er en id

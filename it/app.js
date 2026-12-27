@@ -46,7 +46,7 @@ const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
 // Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
-const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', fi: 'Suomi', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pl: 'Polski' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', fi: 'Suomi', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pl: 'Polski', el: 'Ελληνικά' }, MITT = NOKKEL.split('.')[2] || 'nb';
 const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
 const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
@@ -137,7 +137,7 @@ function perSp(navn, v = 1, jok = []) {
 function bokfor(d, tittel) { const k = gi(d); S.k = { d: k, tittel }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => k[s.id]).map(s => [s.n, k[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); return k; }
 function ferdig(d, tittel, over = 'La risposta giusta è', under = '') { S.k = { d: gi(d), tittel, over, under }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => S.k.d[s.id]).map(s => [s.n, S.k.d[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); const kvitt = !K.kode && !S.r.innskutt && !S.r.finale && (S.r.t + 1 < S.r.turer || S.r.id === 'quiz') && ['quiz', 'stjel', 'jury', 'hint', 'felles', 'hvem'].includes(S.r.id); S.scr = 'kjennelse'; delete S.r.slutt; klubbe(); if (kvitt) { const p = Object.entries(S.k.d).filter(x => x[1]).map(([i, v]) => `${side(i).n} ${v > 0 ? '+' : ''}${v}`).join(', '); S.kvitt = { t: String(tittel), p: hemP() ? 'Risposta giusta: ' + (Object.entries(S.k.d).filter(x => x[1] > 0).map(x => side(x[0]).n).join(', ') || 'ingen') : p || 'Nessun punto' }; neste(); } }
 function neste() {
-  const r = S.r; r.t++;
+  const r = S.r; if (!r) return; r.t++;
   if (r.t < r.turer) { R[r.id].start(r); S.scr = 'runde'; return; }
   if (r.innskutt) { S.r = S.lager; S.lager = null; S.scr = 'runde'; if (S.r.rest) { S.r.slutt = Date.now() + S.r.rest; delete S.r.rest; } return; }
   if (S.byttet) { bytt(...S.byttet); S.byttet = null; }
@@ -976,7 +976,7 @@ const ARK = {
   sprak: () => H('Lingua', 'h liten') + P('Ogni lingua ha le sue domande, le sue scelte e le sue serate passate.') + `<div class="chips">${Object.entries(SPRAAK).map(([k, n]) => `<button class="chip" lang="${k}" aria-pressed="${k === MITT}" ${a('sprak', k)}>${n}</button>`).join('')}</div>` + knapp('Chiudi', 'ark', '', 'o'),
   slettBilder: () => H('Eliminare le foto dei giocatori?', 'h liten') + P('Sparisce anche la tua foto del profilo. Nomi, quiz e serate passate restano.') + knapp('Elimina le foto', 'slettBilder') + knapp('Tieni', 'ark', '', 'o'),
   avslutt() { const r = S.r, egen = !(r?.innskutt || r?.finale), q = erSp(S.i) && S.scr !== 'intro', n = S.saker[S.i + 1]; return H('Volete fermarvi?', 'h liten') + (egen ? knapp(q ? n && n !== 'quiz' ? 'Vai al round speciale' : 'Salta le altre domande' : 'Termina questo round', 'hopp') + P(`Tenete i punti e passate a ${q ? n && n !== 'quiz' ? rnavn(n) : 'stillingen' : 'stillingen'}.`, 'dus sm') : '') + knapp('Termina tutto il quiz', 'sluttNaa', undefined, egen ? 'o' : '') + P(S.logg?.length ? 'Vedete subito chi vince, e la serata viene salvata.' : 'Nessuno ha ancora punti, quindi non viene salvato niente.', 'dus sm') + knapp('Continua a giocare', 'ark', '', 'o'); },
-  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('In finale potete puntare tutto quello che avete.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('In questo caso tutti i punti valgono doppio.', 'b') : '') + knapp('Torna alla partita', 'ark', ''); },
+  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; if (!R[id]) return ''; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('In finale potete puntare tutto quello che avete.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('In questo caso tutti i punti valgono doppio.', 'b') : '') + knapp('Torna alla partita', 'ark', ''); },
   alleRegler() {
     const kort = id => `<details><summary>${r3(id, 46)}<span><b>${E(R[id].n)}</b><small>${R[id].tv ? 'Solo sulla TV' : LOVBRUDD[id]?.[0] || E(R[id].t)}</small></span>${I.pil}</summary>${R[id].tv ? P(E(R[id].regel)) + `<table class="ptab">${POENG[id].p.map(([t, v]) => `<tr class="${v[0] === '−' ? 'tap' : ''}"><td>${t}</td><td>${v}</td></tr>`).join('')}</table>` : kortHtml(id)}</details>`;
     const l = spesialer();

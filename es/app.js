@@ -46,7 +46,7 @@ const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
 // Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
-const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', fi: 'Suomi', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pl: 'Polski' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', fi: 'Suomi', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pl: 'Polski', el: 'Ελληνικά' }, MITT = NOKKEL.split('.')[2] || 'nb';
 const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
 const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
@@ -137,7 +137,7 @@ function perSp(navn, v = 1, jok = []) {
 function bokfor(d, tittel) { const k = gi(d); S.k = { d: k, tittel }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => k[s.id]).map(s => [s.n, k[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); return k; }
 function ferdig(d, tittel, over = 'La respuesta correcta es', under = '') { S.k = { d: gi(d), tittel, over, under }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => S.k.d[s.id]).map(s => [s.n, S.k.d[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); const kvitt = !K.kode && !S.r.innskutt && !S.r.finale && (S.r.t + 1 < S.r.turer || S.r.id === 'quiz') && ['quiz', 'stjel', 'jury', 'hint', 'felles', 'hvem'].includes(S.r.id); S.scr = 'kjennelse'; delete S.r.slutt; klubbe(); if (kvitt) { const p = Object.entries(S.k.d).filter(x => x[1]).map(([i, v]) => `${side(i).n} ${v > 0 ? '+' : ''}${v}`).join(', '); S.kvitt = { t: String(tittel), p: hemP() ? 'Correcta: ' + (Object.entries(S.k.d).filter(x => x[1] > 0).map(x => side(x[0]).n).join(', ') || 'ingen') : p || 'Sin puntos' }; neste(); } }
 function neste() {
-  const r = S.r; r.t++;
+  const r = S.r; if (!r) return; r.t++;
   if (r.t < r.turer) { R[r.id].start(r); S.scr = 'runde'; return; }
   if (r.innskutt) { S.r = S.lager; S.lager = null; S.scr = 'runde'; if (S.r.rest) { S.r.slutt = Date.now() + S.r.rest; delete S.r.rest; } return; }
   if (S.byttet) { bytt(...S.byttet); S.byttet = null; }
@@ -545,7 +545,7 @@ const R = {
     fell(r) { const m = Math.min(...Object.values(r.g).map(x => Math.abs(x - r.ant))), d = {}; for (const id in r.g) if (Math.abs(r.g[id] - r.ant) === m) d[id] = 2; ferdig(d, r.ant === 0 ? 'Nadie' : r.ant === 1 ? 'Un culpable' : r.ant + ' culpables', 'El juzgado ha hablado', 'Todos los que puedan decir: ' + r.q); } },
 
   mistenkt: { tv: 1, n: 'El sospechoso', ik: 'folk', t: 'Social', min: 3, regel: 'Todos veis la misma pregunta y elegís en secreto a quien mejor le va. Quienes coincidan ganan puntos.', turer: () => 4,
-    start(r) { r.steg = 0; r.kø = flettet(); r.i = 0; r.st = {}; r.jok = []; r.q = 'Quién ' + trekk('lineup', bunker().flatMap(i => LINEUP[i])) + '?'; },
+    start(r) { r.steg = 0; r.kø = flettet(); r.i = 0; r.st = {}; r.jok = []; r.q = '¿Quién ' + trekk('lineup', bunker().flatMap(i => LINEUP[i])) + '?'; },
     vis(r) {
       const alle = R.hvem.alle(), n = r.kø[r.i];
       if (!r.steg) return { bg: 'gardin lys', midt: H(E(r.q)) + `<div class="tur">${segl(n, 44)}<span><b>Elige ${E(n)}</b><small>${r.i ? 'Pasad el móvil. ' : ''}Que no mire nadie más.</small></span><span class="sm dus">${r.i + 1} de ${r.kø.length}</span></div>` + vegg(alle, x => portrett(x, { act: 'mist', v: x })) + (S.jokerM?.includes(n) ? '' : `<button class="chip" style="align-self:center" aria-pressed="${r.jok.includes(n)}" ${a('mistJok', n)}>${r.jok.includes(n) ? 'Bajo juramento: vale doble' : 'Jurar y que valga doble (una vez por noche)'}</button>`) };
@@ -976,7 +976,7 @@ const ARK = {
   sprak: () => H('Lengua', 'h liten') + P('Cada idioma tiene sus propias preguntas, ajustes y noches anteriores.') + `<div class="chips">${Object.entries(SPRAAK).map(([k, n]) => `<button class="chip" lang="${k}" aria-pressed="${k === MITT}" ${a('sprak', k)}>${n}</button>`).join('')}</div>` + knapp('Cerrar', 'ark', '', 'o'),
   slettBilder: () => H('¿Borrar las fotos de los jugadores?', 'h liten') + P('También se borra tu foto de perfil. Los nombres, los quizzes y las noches anteriores se quedan.') + knapp('Borrar las fotos', 'slettBilder') + knapp('Conservar', 'ark', '', 'o'),
   avslutt() { const r = S.r, egen = !(r?.innskutt || r?.finale), q = erSp(S.i) && S.scr !== 'intro', n = S.saker[S.i + 1]; return H('¿Queréis parar?', 'h liten') + (egen ? knapp(q ? n && n !== 'quiz' ? 'Ir a la ronda especial' : 'Saltar el resto de las preguntas' : 'Terminar esta ronda', 'hopp') + P(`Conserváis los puntos y pasáis a ${q ? n && n !== 'quiz' ? rnavn(n) : 'stillingen' : 'stillingen'}.`, 'dus sm') : '') + knapp('Terminar todo el quiz', 'sluttNaa', undefined, egen ? 'o' : '') + P(S.logg?.length ? 'Veis al momento quién gana, y la noche se guarda.' : 'Aún no tiene puntos nadie, así que no se guarda nada.', 'dus sm') + knapp('Seguir jugando', 'ark', '', 'o'); },
-  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('En la final podéis apostar todo lo que tenéis.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('En este caso todos los puntos valen doble.', 'b') : '') + knapp('Volver al juego', 'ark', ''); },
+  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; if (!R[id]) return ''; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('En la final podéis apostar todo lo que tenéis.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('En este caso todos los puntos valen doble.', 'b') : '') + knapp('Volver al juego', 'ark', ''); },
   alleRegler() {
     const kort = id => `<details><summary>${r3(id, 46)}<span><b>${E(R[id].n)}</b><small>${R[id].tv ? 'Solo en la tele' : LOVBRUDD[id]?.[0] || E(R[id].t)}</small></span>${I.pil}</summary>${R[id].tv ? P(E(R[id].regel)) + `<table class="ptab">${POENG[id].p.map(([t, v]) => `<tr class="${v[0] === '−' ? 'tap' : ''}"><td>${t}</td><td>${v}</td></tr>`).join('')}</table>` : kortHtml(id)}</details>`;
     const l = spesialer();
@@ -1567,7 +1567,7 @@ function demoBilder() {
   const kv = x => [R[x].n, R[x].ik || 'klubbe', LOVBRUDD[x][0], LOVBRUDD[x][1], GRUPPE[typeAv(x)]]; ut.push([{ ...g([6, 0]), lp: [5, 0, 5, 0, 4], ln: [1, 0], k: 'velg', o: 'Va en último lugar, así que elige', t: 'Sur elige', hf: ['Sara', 'Pablo'], l: ['tegner', 'mistenkt', 'mermindre'].map(kv) }, 8000]);
   const bq = tilf(ROLLER), bn = tilf(F); ut.push([{ ...g([6, 0]), k: 'brett', s: '¿Quién de nosotros?', o: tilf(bq[2]), t: bq[1].replace('{n}', bn), br: bq[0], n: bn, pek: F.filter(n => n !== bn).slice(0, 2) }, 8500]);
   ut.push([{ ...g([6, 0]), k: 'sak', lb: 'Ronda especial', nr: 1, av: 3, lo: LOVBRUDD.mistenkt[0], sc: LOVBRUDD.mistenkt[1], ty: 'sosialt', t: R.mistenkt.n, u: R.mistenkt.regel, sl: SLIK.mistenkt.t, pg: poengR('mistenkt'), i: R.mistenkt.ik }, 9500]);
-  const q = 'Quién ' + tilf(LINEUP[0]) + '?'; ut.push([{ ...g([6, 0]), k: 'vegg', sc: 'oppstilling', o: '¿Quién es el sospechoso?', t: q, l: F }, 4500], [{ ...g([6, 0]), k: 'vegg', sc: 'oppstilling', o: 'El juzgado señala a', t: q, l: F, v: { Ida: 1, Jonas: 3 } }, 5000]);
+  const q = '¿Quién ' + tilf(LINEUP[0]) + '?'; ut.push([{ ...g([6, 0]), k: 'vegg', sc: 'oppstilling', o: '¿Quién es el sospechoso?', t: q, l: F }, 4500], [{ ...g([6, 0]), k: 'vegg', sc: 'oppstilling', o: 'El juzgado señala a', t: q, l: F, v: { Ida: 1, Jonas: 3 } }, 5000]);
   ut.push([{ ...g([7, 3]), k: 'film', film: { id: 'd2', k: 'juks', n: 'Pablo', t: '¡Pillado haciendo trampas!', p: -2, ms: 4500 } }, 4300], [{ ...g([7, 3]), k: 'still', o: 'Después de la ronda especial 1 de 3', t: 'Norte gana por cuatro' }, 6000], [{ ...g([7, 3]), lp: [5, 0, 5, 0, 4], ln: [3, 0], k: 'duell', o: 'Responde Norte. 2 seguidas', t: '¿Qué es lo más pesado?', e: 'kilo', l: [['Oso polar', '450'], ['Hipopótamo', '?']] }, 5000], [{ ...g([7, 3]), lp: [5, 0, 5, 0, 4], ln: [3, 0], k: 'duell', o: 'Responde Norte. 2 seguidas', t: '¿Qué es lo más pesado?', e: 'kilo', l: [['Oso polar', '450'], ['Hipopótamo', '1500']], ok: 1 }, 4000], [{ ...g([31, 24]), k: 'slutt' }, 12000]);
   return ut;
 }

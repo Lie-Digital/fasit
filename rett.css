@@ -253,3 +253,16 @@ main:not(.tvs) .topp{margin-top:max(4px,env(safe-area-inset-top,0px));min-height
 .v-fire.bil .brikker.tv .brikke.rett{border-image-width:calc(var(--vh)*2.1);padding-block:calc(var(--vh)*1.9)}
 .v-slutt .finp span,.v-hint .tvpk small{padding:.15em .7em .2em;border-radius:99px;background:rgba(46,4,10,.82)}.v-slutt .finp{margin-top:calc(var(--vh)*2.4)}
 @media(max-height:720px){.s-runde .midt:has(.bildr):has(.brikker,.tommel){gap:7px}.s-runde .midt:has(.bildr):has(.brikker,.tommel) h1{padding:16px 20px 18px;border-image-width:14px;font-size:23px}.midt:has(.brikker,.tommel)>.bildr{width:min(100%,18dvh)}.s-runde .midt:has(.bildr) .brikke{min-height:50px;padding-block:7px}}
+
+/* Når svarene ikke får plass: --t går fra 1 (som vanlig) til 0 (så tett det går), satt av pass() i app.js */
+.midt.tett{gap:calc(6px + 4px*var(--t));padding-top:calc(4px + 10px*var(--t));padding-bottom:calc(8px + 12px*var(--t))}
+.midt.tett h1{font-size:calc(18px + (var(--f) - 18px)*var(--t))!important;padding:calc(13px + 10px*var(--t)) calc(16px + 7px*var(--t)) calc(15px + 10px*var(--t))!important;border-image-width:calc(12px + 5px*var(--t))!important}
+.midt.tett .brikke{min-height:calc(44px + (var(--b0) - 44px)*var(--t))!important;padding-block:calc(8px + 2px*var(--t))!important}
+.midt.tett .brikke .tx{font-size:calc(15px + 3px*var(--t))}
+.midt.tett .tommel{width:calc(176px + (var(--t0) - 176px)*var(--t))!important;margin:0}
+.midt.tett .tommel button{font-size:calc(21px + 6px*var(--t));gap:8px}.midt.tett .tommel svg{width:30%}
+/* Små telefoner: tommelen blir to knapper ved siden av hverandre, og topp og bunn tar mindre plass */
+.lav>.midt .tommel{width:100%!important;max-width:none;aspect-ratio:auto;height:76px;border-radius:44px;background:var(--metall);grid-template:1fr/1fr 1fr;padding:7px}
+.lav>.midt .tommel .opp{border-radius:40px 0 0 40px}.lav>.midt .tommel .ned{border-radius:0 40px 40px 0}.lav>.midt .tommel button{padding:0 8px;font-size:18px;gap:6px}.lav>.midt .tommel svg{width:30px}
+.lav .prikk{display:none}.lav .stand{padding-block:0}.lav>.midt .qtopp{font-size:13px}.lav>.midt .brikke .tx{font-size:14px;line-height:1.12}.lav>.midt .brikker{gap:6px}.lav>.midt .brikke{padding-block:6px!important}
+.lav>.fot{padding-top:28px;margin-top:0;padding-bottom:max(8px,env(safe-area-inset-bottom,0px));gap:4px}.lav .svl{padding:0}.lav .svl .segl{width:30px!important;height:30px!important}.lav>.fot>.k{min-height:44px}.lav .svl>.b{margin-bottom:0;font-size:15px}.lav .svr button{padding-block:3px 2px;gap:2px}

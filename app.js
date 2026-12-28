@@ -44,9 +44,10 @@ let U = { scr: 'hjem', kveld: 'blandet', tid: 45, stoy: 1, temaer: [], tone: 1, 
 const lagK = () => U.modus === 'lag' ? [...LK].slice(0, U.ant || 2) : ['a'];
 const folkAlle = () => lagK().flatMap(k => V.navn[k]);
 let O = null; // ark som ligger over skjermen
-// Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra begge når noen sletter dem
-const ANNET = (NOKKEL === 'fasit.v1' ? 'fasit.v1.en' : 'fasit.v1') + '.valg';
-const slettAnnet = f => { const v = les(ANNET, null); if (v?.bilder || v?.smaa) { f(v); skriv(ANNET, v); } };
+// Hvert språk har sine egne valg. Bilder av folk skal likevel bort fra alle når noen sletter dem
+const SPRAAK = { nb: 'Norsk', en: 'English', sv: 'Svenska', da: 'Dansk', fi: 'Suomi', nl: 'Nederlands', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pl: 'Polski', el: 'Ελληνικά', tr: 'Türkçe' }, MITT = NOKKEL.split('.')[2] || 'nb';
+const ANDRE = Object.keys(SPRAAK).filter(k => k !== MITT).map(k => `fasit.v1${k === 'nb' ? '' : '.' + k}.valg`);
+const slettAnnet = f => { for (const k of ANDRE) { const v = les(k, null); if (v?.bilder || v?.smaa) { f(v); skriv(k, v); } } };
 const lagre = () => { skriv(NOKKEL + '.valg', V); skriv(NOKKEL + '.spill', S); };
 
 // ---------- lyd ----------
@@ -135,7 +136,7 @@ function perSp(navn, v = 1, jok = []) {
 function bokfor(d, tittel) { const k = gi(d); S.k = { d: k, tittel }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => k[s.id]).map(s => [s.n, k[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); return k; }
 function ferdig(d, tittel, over = 'Riktig svar er', under = '') { S.k = { d: gi(d), tittel, over, under }; (S.logg ??= []).push({ n: R[S.r.id].n, t: String(tittel), d: S.sider.filter(s => S.k.d[s.id]).map(s => [s.n, S.k.d[s.id]]) }); if (S.logg.length > 80) S.logg.shift(); const kvitt = !K.kode && !S.r.innskutt && !S.r.finale && (S.r.t + 1 < S.r.turer || S.r.id === 'quiz') && ['quiz', 'stjel', 'jury', 'hint', 'felles', 'hvem'].includes(S.r.id); S.scr = 'kjennelse'; delete S.r.slutt; klubbe(); if (kvitt) { const p = Object.entries(S.k.d).filter(x => x[1]).map(([i, v]) => `${side(i).n} ${v > 0 ? '+' : ''}${v}`).join(', '); S.kvitt = { t: String(tittel), p: hemP() ? 'Rett: ' + (Object.entries(S.k.d).filter(x => x[1] > 0).map(x => side(x[0]).n).join(', ') || 'ingen') : p || 'Ingen poeng' }; neste(); } }
 function neste() {
-  const r = S.r; r.t++;
+  const r = S.r; if (!r) return; r.t++;
   if (r.t < r.turer) { R[r.id].start(r); S.scr = 'runde'; return; }
   if (r.innskutt) { S.r = S.lager; S.lager = null; S.scr = 'runde'; if (S.r.rest) { S.r.slutt = Date.now() + S.r.rest; delete S.r.rest; } return; }
   if (S.byttet) { bytt(...S.byttet); S.byttet = null; }
@@ -927,10 +928,10 @@ const SKJERM = {
   innst() { // Personvernsiden gjelder bare iOS-appen, så lenken vises bare der
     const rad = (t, u, h, navn, v, x = '') => `<button class="innr" ${x} ${a(navn, v)}><span class="f"><b>${t}</b>${u ? `<small>${u}</small>` : ''}</span>${h}</button>`;
     const bryter = (t, u, pa, navn) => rad(t, u, '<i class="bryter"></i>', navn, undefined, `role="switch" aria-checked="${!!pa}"`);
-    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = new Set([...spBilder(), ...Object.keys(les(ANNET, null)?.bilder || {}).filter(k => k !== '__ny')]).size;
+    const del = (t, x) => `<section class="inng"><h2>${t}</h2><div>${x}</div></section>`, tall = n => n.toLocaleString('nb-NO'), brukt = Object.keys(V.minne).length, bilder = new Set([...spBilder(), ...ANDRE.flatMap(n => Object.keys(les(n, null)?.bilder || {})).filter(k => k !== '__ny')]).size;
     return { bg: 'papir', topp: topp('Profil', { tilb: ['ga', V.profil ? 'profil' : 'nyProfil'] }), midt: H('Innstillinger') +
       del('I spillet', bryter('Lyd', 'Klubbe, nedtelling og fanfarer', V.lyd, 'lyd') + (navigator.vibrate && matchMedia('(pointer:coarse)').matches ? bryter('Vibrering', 'Når klubba slår og dere trykker', V.vib !== false, 'vib') : '') +
-        (window.FASIT_SPRAK ? rad('Språk', 'Norsk', '<span class="innh" lang="en">English</span>', 'sprak', 'en') : '')) +
+        (window.FASIT_SPRAK ? rad('Språk', SPRAAK[MITT], '<span class="innh">Bytt</span>', 'ark', 'sprak') : '')) +
       del('Lagret', rad('Brukte spørsmål', `${tall(brukt)} av ${tall(antallInnhold())} er brukt. De kommer ikke igjen før du har fått resten.${skyD ? ' Huskes på kontoen din.' : ''}`, '<span class="innh">Nullstill</span>', 'ark', 'nullstill', brukt ? '' : 'disabled') +
         rad('Bilder av spillerne', bilder ? `${bilder} ${bilder === 1 ? 'bilde' : 'bilder'}, bare på denne enheten.` : 'Ingen bilder er lagret.', '<span class="innh">Slett</span>', 'ark', 'slettBilder', bilder ? '' : 'disabled')) +
       del('Om Fasit', rad('Kilder og lisenser', '', I.pil, 'ark', 'kilder') + `${window.FASIT_APP ? `<a class="innr personvern" href="https://liedigital.com/fasit/personvern" target="_blank" rel="noopener"><span class="f"><b>Personvern</b></span>${I.pil}</a>` : ''}<a class="innr kontakt" href="mailto:fasit@liedigital.com"><span class="f"><b>Kontakt</b><small>fasit@liedigital.com</small></span>${I.pil}</a>`) + LAGETAV };
@@ -984,9 +985,10 @@ const ARK = {
   pbilde() { const n = O.n, b = bildeAv(n), navn = n.startsWith('__') ? 'deg' : n; return H(navn === 'deg' ? 'Profilbildet ditt' : `Profilbilde av ${E(n)}`, 'h liten') + `<div class="bforh">${b ? `<img src="${b}" alt="">` : segl(n.startsWith('__') ? 'deg' : n, 120)}</div><label class="ta k">${ik('kamera', 22)}<span>Ta bilde</span><input type="file" accept="image/*" capture="user" class="skjult" data-bilde="${E(n)}"></label><label class="ta k o">${ik('palett', 22)}<span>Velg fra biblioteket</span><input type="file" accept="image/*" class="skjult" data-bilde="${E(n)}"></label>` + (U.feil ? P(E(U.feil), 'b') : '') + (b ? `<button class="lenke" ${a('bildeBort')}>Fjern bildet</button>` : '') + knapp('Ferdig', 'ark', '', 'o') + P('Bildet lagres på denne enheten. I et rom sendes det også til TV⁠-⁠en og de andre mobilene.', 'dus sm'); },
   kilder: () => H('Kilder og lisenser', 'h liten') + P('Landdata er fra world-countries (ODbL), og flaggene fra flag-icons (MIT). Skriftene er Gloock og Instrument Sans (SIL OFL). 3D-bildene er laget for Fasit.') + (BILDER.length ? '<div class="b">Hvem har tatt bildene?</div>' + P('Dyr og natur er fra iNaturalist, rommet er fra NASA. De er beskåret, og lisensen står bak hvert navn.') + `<div class="kilder">${KREDITT.map(k => `<p><b>${E(k[0])}</b> ${E(k[1])}, ${E(k[2])}<br><small>${E(k[3])}</small></p>`).join('')}</div>` : '') + knapp('Lukk', 'ark', ''),
   nullstill: () => H('Nullstille brukte spørsmål?', 'h liten') + P('Da kan alle spørsmål komme igjen, også de dere nettopp har hatt.') + knapp('Nullstill', 'nullstill') + knapp('Avbryt', 'ark', '', 'o'),
+  sprak: () => H('Språk', 'h liten') + P('Hvert språk har sine egne spørsmål, valg og tidligere kvelder.') + `<div class="chips">${Object.entries(SPRAAK).map(([k, n]) => `<button class="chip" lang="${k}" aria-pressed="${k === MITT}" ${a('sprak', k)}>${n}</button>`).join('')}</div>` + knapp('Lukk', 'ark', '', 'o'),
   slettBilder: () => H('Slette bildene av spillerne?', 'h liten') + P('Profilbildet ditt blir også borte. Navn, quizer og tidligere kvelder blir værende.') + knapp('Slett bildene', 'slettBilder') + knapp('Behold', 'ark', '', 'o'),
   avslutt() { const r = S.r, egen = !(r?.innskutt || r?.finale), q = erSp(S.i) && S.scr !== 'intro', n = S.saker[S.i + 1]; return H('Vil dere avslutte?', 'h liten') + (egen ? knapp(q ? n && n !== 'quiz' ? 'Hopp til spesialrunden' : 'Hopp over resten av spørsmålene' : 'Avslutt denne runden', 'hopp') + P(`Dere beholder poengene og går videre til ${q ? n && n !== 'quiz' ? rnavn(n) : 'stillingen' : 'stillingen'}.`, 'dus sm') : '') + knapp('Avslutt hele quizen', 'sluttNaa', undefined, egen ? 'o' : '') + P(S.logg?.length ? 'Dere ser vinneren med en gang, og kvelden lagres.' : 'Ingen har fått poeng ennå, så ingenting lagres.', 'dus sm') + knapp('Spill videre', 'ark', '', 'o'); },
-  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('I finalen gir spørsmålene 3, 6 eller 9 poeng.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('Alle poeng teller dobbelt i denne saken.', 'b') : '') + knapp('Tilbake til spillet', 'ark', ''); },
+  regler() { const id = S.scr === 'runde' ? S.r.id : S.saker[S.i]; if (!R[id]) return ''; return H(rnavn(id), 'h liten') + (S.r?.finale && S.scr === 'runde' ? P('I finalen gir spørsmålene 3, 6 eller 9 poeng.', 'b') : '') + kortHtml(id, id === 'quiz' && S.scr === 'runde' ? S.r.type : '') + (S.dobbelSak === S.i ? P('Alle poeng teller dobbelt i denne saken.', 'b') : '') + knapp('Tilbake til spillet', 'ark', ''); },
   alleRegler() {
     const kort = id => `<details><summary>${r3(id, 46)}<span><b>${E(R[id].n)}</b><small>${R[id].tv ? 'Bare på TV' : LOVBRUDD[id]?.[0] || E(R[id].t)}</small></span>${I.pil}</summary>${R[id].tv ? P(E(R[id].regel)) + `<table class="ptab">${POENG[id].p.map(([t, v]) => `<tr class="${v[0] === '−' ? 'tap' : ''}"><td>${t}</td><td>${v}</td></tr>`).join('')}</table>` : kortHtml(id)}</details>`;
     const l = spesialer();
@@ -1108,7 +1110,7 @@ const A = {
   lagFerdig() { const m = minKv('mine' + U.rediger); if (!m.navn.trim() && U.lt.length) m.navn = (U.lt.length < 3 && U.lt.join(' og ').length < 25 ? U.lt.join(' og ') : U.lt[0]); m.temaer = [...new Set([...(m.temaer || []), ...U.lt])]; const plan = Object.entries(U.mx).flatMap(([k, n]) => Array(n).fill(k)), ny = plan.length ? plukkBland(U.lt, plan.length, U.ln, plan, m.sp.filter(e => !erRunde(e))) : []; husk(...ny.map(nokE)); if (U.mp === 'stokk' || !m.sp.length) m.sp = stokk([...m.sp, ...ny]); else m.sp.push(...ny); U.scr = 'rediger'; if (m.sr === undefined && m.sp.length > 1) O = { t: 'srSpor' }; klubbe(); skyLagre(); },
   skrivEget() { U.ei = undefined; U.feil = ''; U.sp = { type: 'valg', q: '', s: ['', '', '', ''], r: 0, a: '', enh: '', tid: 30, p: 2 }; U.scr = 'spm'; U.fokus = 'q'; },
   apneSpm(v) { const e = minKv('mine' + U.rediger).sp[+v]; const t = svarmaate(e); U.ei = +v; U.feil = ''; U.sp = { type: t, q: e.q, s: t === 'valg' ? [e.a, ...e.g, '', '', ''].slice(0, 4) : ['', '', '', ''], r: t === 'sant' && e.a === 'Usant' ? 1 : 0, a: ['valg', 'sant'].includes(t) ? '' : e.a, enh: e.enh || '', tid: e.tid || 30, p: e.p || 2, bi: e.bi ? { ...e.bi } : undefined }; U.scr = 'spm'; },
-  ga(v) { if (v === 'saker' && U.fraPakker === 'saker' && S) { S.tone = U.tone; S.temaer = [...U.temaer]; U.fraPakker = null; } if (v === 'hjem' || v === 'spillere') { O = null; musikk(false); if (S?.r) frys();  } if (['spillere', 'kvelder'].includes(v) && U.scr === 'saker') S = null; if (v !== 'pakker') U.fraPakker = null; U.scr = v; U.feil = ''; },
+  ga(v) { if (v === 'saker' && U.fraPakker === 'saker' && S) { S.tone = U.tone; S.temaer = [...U.temaer]; U.fraPakker = null; } if (v === 'hjem' || v === 'spillere') { O = null; musikk(false); if (S?.r) frys();  } if (['spillere', 'kvelder'].includes(v) && U.scr === 'saker') S = O = null; if (v !== 'pakker') U.fraPakker = null; U.scr = v; U.feil = ''; },
   scr(v) { S.scr = v; },
   fortsett() { U.scr = null; tin(); },
   kveld(v) { const k = KVELDER[v]?.[6] || {}, m = minKv(v)?.kveld; if (k.tone === 3 && !U.atten) { O = { t: 'atten', v }; return; } U.kveld = v; U.tone = k.tone ?? m?.tone ?? 1; U.temaer = [...(k.temaer || m?.temaer || [])]; }, velgEgen() { U.kveld = 'egen'; U.scr = 'bygg'; },
@@ -1198,8 +1200,8 @@ const A = {
   juster(v) { const [id, d] = v.split(':'), s = side(id); s.p = Math.max(0, s.p + +d); },
   snylt(v) { S.snylt = v; },
   straff() { let x; do x = tilf(STRAFF); while (x === S.straff); S.straff = x; S.scr = 'straff'; klubbe(); },
-  omigjen() { U.scr = 'spillere'; U.kveld = S.kveld; U.modus = S.modus; if (S.modus === 'lag') U.ant = S.sider.length; if (S.kveld !== 'over') { U.tone = S.tone; U.temaer = [...S.temaer]; } S = null; },
-  sprak(v) { lagre(); window.FASIT_SPRAK(v); }, // finnes bare i appen, se ios/web/skall.js
+  omigjen() { U.scr = 'spillere'; U.kveld = S.kveld; U.modus = S.modus; if (S.modus === 'lag') U.ant = S.sider.length; if (S.kveld !== 'over') { U.tone = S.tone; U.temaer = [...S.temaer]; } O = null; S = null; },
+  sprak(v) { O = null; if (v === MITT) return; lagre(); window.FASIT_SPRAK(v); }, // finnes bare i appen, se ios/web/skall.js
   lyd() { V.lyd = !V.lyd; if (V.lyd) klubbe(); }, vib() { V.vib = V.vib === false; vibrer(60); }, nullstill() { O = null; V.minne = {}; V.minneT = naaM(); skyMinne(); },
   juryVis() { const r = S.r; delete r.slutt; r.steg = 1; const sv = svarene(r); r.pek = Object.keys(sv).filter(n => r.alt[sv[n]] === r.q.a); r.rask = (r.svO || []).find(n => r.pek.includes(n)); klubbe(); },
   jok(n) { S.r.jok = vip(S.r.jok, n); },
@@ -1239,7 +1241,7 @@ const A = {
   medGale() { U.gale = true; },
   slettEget(v) { minKv('mine' + U.rediger).sp.splice(+v, 1); skyLagre(); },
   spSlettQ(v) { O = { t: 'slettMine', id: v }; }, spSlettH(v) { O = { t: 'slettHist', i: +v }; },
-  slettMine() { const id = O.id; V.mine = V.mine.filter(m => m.id !== id); V.slettet = [...(V.slettet || []), id].slice(-300); if (U.kveld === 'mine' + id) U.kveld = 'blandet'; O = null; if (U.scr === 'rediger') U.scr = U.fraKv ? 'kvelder' : 'mine'; skyLagre(); },
+  slettMine() { const id = O.id; V.mine = V.mine.filter(m => m.id !== id); V.slettet = [...(V.slettet || []), id].slice(-300); if (U.kveld === 'mine' + id) U.kveld = 'blandet'; O = null; if (['rediger', 'hent'].includes(U.scr)) U.scr = U.fraKv ? 'kvelder' : 'mine'; skyLagre(); },
   slettHist() { const [h] = V.hist.splice(O.i, 1); V.slettet = [...(V.slettet || []), h.id].slice(-300); O = null; skyLagre(); },
   spillMine() { const m = minKv('mine' + U.rediger); if (m.sp && m.sr === undefined && m.sp.length > 1) { O = { t: 'srSpor', spill: 1 }; return; } m.navn = m.navn.trim() || 'Min quiz'; A.kveld('mine' + m.id); U.valgt = true; U.scr = U.fraKv && folkN() > 1 ? 'kvelder' : 'sted'; U.fraKv = false; if (U.scr === 'kvelder') A.lagKveld(); },
   lagreKv() { const n = (U.lk || '').trim() || 'Min kveld'; V.mine.unshift({ id: Date.now().toString(36), navn: n, kveld: { saker: [...S.saker], temaer: [...S.temaer], tone: S.tone } }); U.lk = ''; O = null; S.melding = 'Lagret under Mine quizer'; skyLagre(); klubbe(); },
@@ -1453,7 +1455,7 @@ const TVR = {
   quiz: r => { const bi = bildeS(r) || undefined, o = S.takt ? SLIKM[r.type].kt : `${SLIKM[r.type].kt}. Spørsmål ${quizFor() + r.t + 1} av ${S.quiz.length}`, t = r.q.q, fl = r.q.fl; if (r.type === 'klubba') return r.steg ? { o: 'Først til klubba', t: r.hvem, stor: 1, u: t, bi } : { o, t, fl, bi, inn: { k: 'slag', ute: r.ute } }; const rett = r.alt?.indexOf(r.q.a); if (r.alt) return { k: 'fire', o, t, fl, bi, alt: r.alt, rett: r.steg ? rett : undefined, inn: r.steg ? null : r.type === 'sant' ? { k: 'jn', alt: r.alt } : { k: 'alt', alt: r.alt } }; return r.steg ? { k: 'svar', o: 'Riktig svar: ' + r.q.a + (r.e.enh ? ' ' + r.e.enh : ''), t, l: flettet().slice(0, 16).map(n => [n, String(r.sv?.v?.[n] ?? '–').slice(0, 40), r.pek.includes(n) ? 1 : 0]) } : { o, t, fl, bi, inn: r.type === 'tall' ? { k: 'tall' } : { k: 'tekst', p: 'Svaret ditt' } }; },
   skriv: r => r.steg ? { k: 'svar', o: 'Riktig svar: ' + r.q.a, t: r.q.q, l: flettet().slice(0, 16).map(n => [n, String(r.sv?.v?.[n] ?? '–').slice(0, 40), r.pek.includes(n) ? 1 : 0]) } : { o: 'Skriv svaret på mobilen', t: r.q.q, fl: r.q.fl, inn: { k: 'tekst', p: 'Svaret ditt' } },
   brems: r => r.steg ? { o: 'Først til klubba', t: r.hvem, stor: 1, u: r.q.q } : { o: `Slå klubba, ${r.q.niva + 1} poeng`, t: r.q.q, fl: r.q.fl, u: r.ute.length ? 'Ute: ' + r.ute.join(', ') : '', inn: { k: 'slag', ute: r.ute } },
-  bloff: r => { const t = r.q[0].replace('____', '. . .'); return !r.steg ? { o: 'Skriv en løgn som kan være sann', t, inn: { k: 'tekst', p: 'Løgnen din', maks: 40 } } : r.steg === 1 ? { k: 'liste', o: t, t: 'Hva er sant?', l: r.valg.map(x => x.t.slice(0, 44)), inn: { k: 'liste', eg: 1, l: r.valg.map(x => [x.t.slice(0, 44), []]) } } : { k: 'svar', o: 'Sannheten er ' + r.q[1], t, l: r.valg.map((x, i) => [x.s ? 'Sant' : x.av.join(' og ') || 'Retten', x.t.slice(0, 44) + (Object.values(r.stemt).filter(v => v === i).length ? `, ${Object.values(r.stemt).filter(v => v === i).length} stemte` : ''), x.s ? 1 : 0]) }; },
+  bloff: r => { const t = r.q[0].replace('____', '. . .'); return !r.steg ? { o: 'Skriv en løgn som kan være sann', t, inn: { k: 'tekst', p: 'Løgnen din', maks: 40 } } : r.steg === 1 ? { k: 'liste', o: t, t: 'Hva er sant?', l: r.valg.map(x => x.t.slice(0, 44)), inn: { k: 'liste', eg: 1, l: r.valg.map(x => [x.t.slice(0, 44), []]) } } : { k: 'svar', o: 'Sannheten er ' + r.q[1], t, l: r.valg.map((x, i) => [x.s ? 'Sant' : x.av.join(' og ') || 'Løgn fra retten', x.t.slice(0, 44) + (Object.values(r.stemt).filter(v => v === i).length ? `, ${Object.values(r.stemt).filter(v => v === i).length} stemte` : ''), x.s ? 1 : 0]) }; },
   rekke: r => { const f = R.rekke.fasit(r), L = LISTER[r.L]; return r.steg ? { k: 'liste', o: 'Riktig rekkefølge', t: '', l: [...f].map((i, j) => `${j + 1}. ${r.kort[i][0]}, ${r.kort[i][1].toLocaleString('nb-NO')} ${L.e}`) } : { k: 'fire', o: 'Trykk i riktig rekkefølge på mobilen', t: `Hva ${L.sp}? Start øverst.`.replace('Hva har', 'Hvem har'), alt: r.kort.map(k => k[0]), ren: 1, inn: { k: 'rekke', alt: r.kort.map(k => k[0]) } }; },
   mermindre: r => { const L = LISTER[r.L], F = n => n.toLocaleString('nb-NO', { useGrouping: n >= 10000 }), x = r.kort[r.nr], y = r.kort[r.nr + 1]; return { k: 'duell', o: `${aktiv(r).n} svarer. ${r.nr} på rad`, t: `${L.f === 'land' ? 'Hvilket land' : 'Hva'} ${L.sp}?`, e: L.e, l: [[x[0], F(x[1])], [y[0], r.svart === null ? '?' : F(y[1])]], ok: r.svart === null ? undefined : r.svart ? 1 : 0 }; },
   tilsta: r => ({ o: r.steg ? 'Opp med hånda, alle som' : 'Hvor mange av dere', t: r.q + (r.steg ? '' : '?'), inn: { k: 'jn', alt: ['Skyldig', 'Uskyldig'], hem: 1 } }),
@@ -1619,7 +1621,7 @@ function tegneSkjerm() {
     else if (inn && !gjort && inn.k === 'kunst') m = `<div>${H('Velg favoritten')}${P(E(t.t), '')}</div><div class="kunst n${Math.min(t.l.length, 5)}">${t.l.map((n, i) => `<button aria-label="Bilde ${i + 1}" ${a('kSvar', i)}><i>${fotoV(n, bidNr(t.nk, i))}</i><span class="g">${t.nv ? E(n) : i + 1}</span></button>`).join('')}</div>`;
     else if (inn && !gjort) m = `<div>${P(E(t.o))}${H(E(t.t), 'h liten')}</div>` + (inn.k === 'alt' ? `<div class="brikker hoy">${inn.alt.map((x, i) => `<button class="brikke b${i}" ${a('kSvar', i)}><span class="nr">${ik(BRIKKE[i], 40)}</span><span class="tx">${E(x)}</span></button>`).join('')}</div>` : inn.k === 'jn' && ['Sant', 'Usant'].includes(inn.alt[0]) ? tommel('kSvar', undefined, ['', ''], inn.alt) : inn.k === 'jn' ? `<div class="brikker hoy en">${inn.alt.map((x, i) => `<button class="brikke b${inn.alt[0] === 'Sant' ? 1 - i : i + 1}" ${a('kSvar', i)}><span class="tx g">${E(x)}</span></button>`).join('')}</div>` + (inn.hem ? P('Ingen ser hva du svarer, bare hvor mange som er skyldige.', 'dus sm') : '') : inn.k === 'slag' ? (inn.ute?.includes(K.navn) ? P('Du er ute av dette spørsmålet.', 'b') : slagverk('Slå!', 'Slå klubba', 'kSvar').replace('data-a="kSvar"', 'data-a="kSvar" data-v="1"')) : inn.k === 'tekst' ? `<div><label for="kt">${E(inn.p)}</label><input type="text" id="kt" data-i="felt" data-v="kt" data-enter="kTekst" maxlength="${Number(inn.maks) || 60}" autocomplete="off" enterkeyhint="send" value="${E(U.kt || '')}" style="margin-top:8px;height:60px;font-size:20px"></div>` + knapp('Lever', 'kTekst') : inn.k === 'liste' ? `<div style="display:grid;gap:10px${inn.l.length > 6 ? ';grid-template-columns:repeat(2,minmax(0,1fr))' : ''}">${inn.l.map((x, i) => x[1].includes(K.navn) ? '' : `<button class="valg" style="min-height:62px" ${a('kSvar', i)}>${E(x[0])}${inn.eg && K.skrev && (enkel(x[0]) || x[0]) === (enkel(K.skrev) || K.skrev.trim()) ? ' <small>(ditt)</small>' : ''}</button>`).join('')}</div>` : inn.k === 'rekke' ? `<div style="display:grid;gap:10px">${inn.alt.map((x, i) => { const p = K.rk?.id === inn.id ? K.rk.l.indexOf(String(i)) : -1; return `<button class="valg" style="min-height:70px" aria-pressed="${p >= 0}" ${a('kRek', i)}><span class="g" style="width:28px;font-size:28px">${p >= 0 ? p + 1 : ''}</span>${E(x)}</button>`; }).join('')}</div>` : inn.k === 'folk' ? vegg(inn.l, n => portrett(n, { act: 'kSvar', v: n })) : `<div><label for="kt">Din gjetning</label><input type="text" inputmode="decimal" id="kt" data-i="felt" data-v="kt" data-enter="kTall" autocomplete="off" class="kodefelt" value="${E(U.kt || '')}" style="margin-top:8px"></div>` + knapp('Lever svaret', 'kTall'));
     else if (t.k === 'lobby') { const har = bildeAv(K.navn); m = `<div class="venterk"><div class="venter ${har ? 'medb' : ''}">${har ? `<img src="${har}" alt="Bildet ditt">` : segl(K.navn, 150)}</div>` + H(`${E(K.navn)}, du er med!`) + P(har ? `${t.dm ? E(t.dm) : 'Dommeren'} setter retten snart.` : 'Legg til et bilde, så ser alle deg på TV⁠-⁠en.', '') + `</div><div class="bvalg"><label class="ta k ${har ? 'o' : ''}">${ik('kamera', 22)}<span>${har ? 'Ta nytt' : 'Ta bilde'}</span><input type="file" accept="image/*" capture="user" class="skjult" data-bilde="${E(K.navn)}"></label><label class="ta k o">${ik('palett', 22)}<span>Velg fra biblioteket</span><input type="file" accept="image/*" class="skjult" data-bilde="${E(K.navn)}"></label></div>` + (t.f?.length ? `<div class="b" style="margin-top:8px">${t.f.length} i salen</div><div class="benk">${t.f.map(x => `<div class="sitter">${segl(x, 46)}<span>${E(x)}</span></div>`).join('')}</div>` : ''); } else m = `<div class="venter">${segl(K.navn, 150)}</div>` + H(t.apen ? 'Du er med!' : gjort ? 'Svaret er levert' : t.rett !== undefined && !t.bok && typeof K.valgt?.v === 'number' ? (K.valgt.v === t.rett ? 'Riktig!' : 'Ikke denne gangen') : 'Følg med på skjermen', 'h') + P(t.apen ? 'Vent til spillet starter.' : t.k === 'dom' ? 'Dommen faller på TV⁠-⁠en.' : t.k === 'film' ? '' : E(t.t || ''), '') + `<div class="ropk">${Object.entries({ klapp: 'Klapp', bu: 'Bu', haha: 'Le', juks: 'Rop juks' }).map(([k, x]) => `<button ${a('kRop', k)}>${x}</button>`).join('')}</div>`; if (!t.ar?.includes(K.navn)) K.badt = 0;
-    const nyS = [t.k, inn?.id, !!gjort, K.navn, t.k === 'lobby' ? '' : t.o].join(), inne = nyS !== K.spS; K.spS = nyS; app.innerHTML = `<main class="${t.k === 'lobby' || !K.navn ? 'gardin salen' : 'floyel'} s-mobil m-${E(inn && !gjort ? inn.k : t.k || 'vent')} ${inne ? 'inn' : ''}"><div class="topp"><span>${E(K.navn || 'Fasit')}</span>${ut}</div><div class="midt">${m}</div></main>`; const kt = document.getElementById('kt'); if (kt) kt.focus(); if (inn?.k === 'tegn' && !gjort) etterTegning(); return;
+    const nyS = [t.k, inn?.id, !!gjort, K.navn, t.k === 'lobby' ? '' : t.o].join(), inne = nyS !== K.spS; K.spS = nyS; app.innerHTML = `<main class="${t.k === 'lobby' || !K.navn ? 'gardin salen' : 'floyel'} s-mobil m-${E(inn && !gjort ? inn.k : t.k || 'vent')} ${inne ? 'inn' : ''}"><div class="topp"><span>${E(K.navn || 'Fasit')}</span>${ut}</div><div class="midt">${m}</div></main>`; const kt = document.getElementById('kt'); if (kt) kt.focus(); if (inn?.k === 'tegn' && !gjort) etterTegning(); pass(); return;
   }
   const skilt = (o, i) => `<div class="skilt">${o ? `<p class="tvo">${o}</p>` : ''}${i}</div>`;
   const ti = `<h1 class="g" style="--n:${t.stor ? Math.max(8, (t.t || '').length) : Math.max(26, t.k === 'tekst' ? Math.min((t.t || '').length, 46) : (t.t || '').length)}">${E(t.t || '')}</h1>`, u = t.u ? `<p class="tvu">${E(t.u)}</p>` : ''; let m;
@@ -1657,11 +1659,47 @@ function tegneSkjerm() {
 setInterval(() => { const e = document.getElementById('tvur'); if (e && K.slutt) { const s = Math.max(0, Math.ceil((K.slutt - Date.now()) / 1000)); if (e.textContent !== String(s)) { e.textContent = s; if (s < 6 && s) tikk(); } if (!s && K.rolle === 'sp' && K.snap?.inn?.k === 'tegn' && U.tg?.nk === K.snap.inn.nk && !U.tg.levert) { A.kLever(); K.forrige = ''; tegneSkjerm(); } } }, 200);
 addEventListener('pagehide', () => { if (K.rolle) K.ut(); });
 
+// ---------- plass ----------
+// Teksten på den runde knappen krympes til hver linje ligger inni sirkelen. Lange ord på andre språk får ellers ikke plass
+function passKnapp(s) {
+  s.style.fontSize = ''; const px = parseFloat(getComputedStyle(s).fontSize), o = document.createRange(); o.selectNodeContents(s);
+  const inni = () => { const b = s.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, rad = b.width / 2 * .93; return [...o.getClientRects()].every(l => { const h = l.height * .32, m = l.top + l.height / 2; return [l.left, l.right].every(k => [m - h, m + h].every(j => Math.hypot(k - x, j - y) <= rad)); }); };
+  for (let k = 1; k > .5 && !inni(); k -= .04) s.style.fontSize = px * k + 'px';
+}
+// Et ord som er bredere enn svarknappen, får først smalere marg, så mindre skrift. Holder ikke det, kan det deles
+function passOrd(e) {
+  const b = e.parentElement; b.classList.remove('smal', 'del'); e.style.fontSize = ''; const bred = () => e.scrollWidth > e.clientWidth; if (!bred()) return;
+  b.classList.add('smal'); const px = parseFloat(getComputedStyle(e).fontSize); for (let k = px; bred() && k > 12.5; k -= .5) e.style.fontSize = k - .5 + 'px';
+  if (bred()) { e.style.fontSize = '13px'; b.classList.add('del'); }
+}
+// Alle svarene skal synes uten å bla. Får de ikke plass, krympes spørsmålet, luften og svarknappene litt etter litt. Holder ikke det, blir alt på skjermen lavere
+function pass() {
+  if (K.rolle === 'tv') return;
+  app.querySelectorAll('.slagverk .skive>span').forEach(passKnapp);
+  const s = app.querySelector('main'), m = s?.querySelector(':scope>.midt'); if (!m) return;
+  if (s.classList.contains('s-hjem')) { // overskriften skal ikke skyve menyen ut av skjermen eller havne bak klubba
+    const h = m.querySelector('h1'), g = m.querySelector('.slagverk'), o = document.createRange(); o.selectNodeContents(h); h.style.fontSize = ''; const px = parseFloat(getComputedStyle(h).fontSize);
+    const bak = () => { const r = g.getBoundingClientRect(); return [...o.getClientRects()].some(l => l.bottom - l.height * .15 > r.top - r.width * .26 && l.right > r.left + r.width * .94); };
+    for (let k = 1; k > .55 && (s.scrollHeight > s.clientHeight + 1 || m.scrollHeight > m.clientHeight + 1 || bak()); k -= .05) h.style.fontSize = px * k + 'px';
+    return;
+  }
+  s.classList.remove('lav'); m.classList.remove('tett'); if (!m.querySelector('.brikker,.tommel,.stt')) return;
+  const h = m.querySelector('h1'), b = m.querySelector('.brikke'), t = m.querySelector('.tommel'), nok = () => { m.querySelectorAll('.brikke .tx').forEach(passOrd); return m.scrollHeight <= m.clientHeight + 1; }, sett = k => m.style.setProperty('--t', k);
+  if (nok()) return;
+  if (h) m.style.setProperty('--f', getComputedStyle(h).fontSize); if (b) m.style.setProperty('--b0', getComputedStyle(b).minHeight); if (t) m.style.setProperty('--t0', t.offsetWidth + 'px');
+  m.classList.add('tett'); sett(0);
+  if (!nok()) { if (m.querySelector('.rett,.fikk')) { sett(.5); nok(); return; } s.classList.add('lav'); if (!nok()) return; }
+  let lav = 0, hoy = 1; for (let i = 0; i < 5; i++) { const k = (lav + hoy) / 2; sett(k); if (nok()) lav = k; else hoy = k; }
+  sett(lav); nok();
+}
+document.fonts?.addEventListener?.('loadingdone', () => pass());
+
 // ---------- tegning ----------
 let forrige = '', forrigeO = '';
 function tegne() {
   if (K.rolle === 'tv' || K.rolle === 'sp') { tegneSkjerm(); return; }
   if (!U.scr && !S) U.scr = 'hjem';
+  if (U.scr !== 'nyProfil' && V.bilder?.__ny) { delete V.bilder.__ny; delete V.smaa?.__ny; } // valgt, men aldri lagret
   if (U.scr === 'saker' && !S) U.scr = 'kvelder'; if ((U.scr === 'hent' && !U.mx) || (U.scr === 'spm' && !U.sp)) U.scr = 'rediger'; if (!SKJERM[U.scr] && U.scr) U.scr = 'hjem';
   const navn = U.scr || S.scr, x = SKJERM[navn](), n = [navn, S?.i, S?.r?.id, S?.r?.t, S?.r?.steg, S?.r?.i, S?.r?.nr].join(), ny = n !== forrige; forrige = n;
   const rull = !ny && app.querySelector('.midt')?.scrollTop, fok = document.activeElement?.dataset, arkrull = app.querySelector('.slor .ark')?.scrollTop;
@@ -1675,9 +1713,9 @@ function tegne() {
   app.innerHTML = `<main class="${x.bg} s-${navn} ${ny ? 'inn' : ''}" ${O ? 'inert' : ''}>${x.topp || ''}${stand}${kv}${mld}${forb}${x.fri ? `<div class="midt" style="padding:14px 0 0;gap:0">${x.midt}</div>` : `<div class="midt">${x.midt}</div>`}${x.fot ? (x.halv ? x.fot : `<div class="fot">${x.fot}</div>`) : ''}${x.ark ? `<div class="bunnark">${x.ark}</div>` : ''}</main>` + (O ? `<div class="slor ${oNy ? 'ny' : ''}"><div class="ark" role="dialog" aria-modal="true">${ARK[O.t]()}</div></div>` : '');
   if (rull) app.querySelector('.midt').scrollTop = rull; if (arkrull && O) app.querySelector('.slor .ark').scrollTop = arkrull;
   if (U.fokus) { document.getElementById(U.fokus)?.focus(); U.fokus = null; } else if (fok?.a) [...app.querySelectorAll('[data-a]')].find(e => e.dataset.a === fok.a && e.dataset.v === fok.v)?.focus({ preventScroll: true });
-  etterTegning(); lagre(); ur1();
+  etterTegning(); pass(); lagre(); ur1();
 }
-addEventListener('resize', () => { if (K.rolle === 'tv') { K.forrige = ''; tegneSkjerm(); } });
+addEventListener('resize', () => { if (K.rolle === 'tv') { K.forrige = ''; tegneSkjerm(); } else pass(); });
 function ur1() {
   const r = S?.r, e = document.getElementById('ur'); if (r?.slutt && !U.scr) { const s = Math.max(0, Math.ceil((r.slutt - Date.now()) / 1000)); if (e) e.textContent = s; if (s !== r.tikk) { r.tikk = s; if (s <= 5 && s > 0) tikk(); } if (s <= 0) { if (!['lop', 'jury', 'fange', 'lyn', 'ekspert', 'hint'].includes(r.id)) gong(); R[r.id].tid(r); O = null; tegne(); } }
   const f = document.getElementById('forb'); if (f && S.forbud) { const s = Math.max(0, Math.ceil((S.forbud.til - Date.now()) / 1000)); f.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; if (!s) tegne(); }

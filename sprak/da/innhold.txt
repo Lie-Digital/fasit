@@ -1,0 +1,1967 @@
+// Spørgsmål og kort på dansk. Listerne er skrevet til sproget, ikke oversat ord for ord
+>HVEM
+Hvem ville klare sig kortest tid alene på en øde ø?
+Hvem svarer ”jeg er på vej” og ligger stadig i sengen?
+Hvem ville hoppe på en helt åbenlys fup-sms?
+Hvem bliver kendt for noget fuldstændig ligegyldigt?
+Hvem har flest ulæste beskeder?
+Hvem ville fare vild med et kort i hånden?
+Hvem griner først, når alle skal være alvorlige?
+Hvem ville snakke sig ud af en fartbøde?
+Hvem googler svaret i smug?
+Hvem ville blive en elendig statsminister?
+Hvem er først ved middagsbordet?
+Hvem har flest faner åbne på mobilen?
+Hvem ville græde til en reklamefilm?
+Hvem ville vinde en diskussion med en væg?
+Hvem har købt noget, der aldrig er blevet brugt?
+Hvem ville melde sig til en rejse til Mars?
+Hvem er bedst til at holde på en hemmelighed?
+Hvem ville søge ind på et realityshow?
+Hvem laver mest postyr over en almindelig forkølelse?
+Hvem falder først i søvn til filmaftenen?
+Hvem ville starte et band uden at kunne spille?
+Hvem har den mærkeligste musiksmag?
+Hvem ville klare sig længst uden mobil?
+Hvem taler mest med dyr?
+Hvem ville glemme sin egen fødselsdag?
+Hvem pakker for meget til en weekend?
+Hvem læser brugsanvisningen først?
+Hvem får en dag en statue af sig selv?
+Hvem ville narre alle som sabotør?
+Hvem fotograferer sin mad mest?
+Hvem ville tabe til en tiårig i skak?
+Hvem protesterer mest over facit?
+>OPPDRAG
+Sig alfabetet baglæns fra J til A uden fejl.
+Stå på ét ben, mens du siger ti hovedstæder.
+Fortæl en vittighed, der får mindst én til at grine inden for 30 sekunder.
+Tegn dommeren med lukkede øjne, så godt at de andre kan se, hvem det er.
+Kommentér det, din sidemand gør, som om det var en VM-finale.
+Tal om ristet brød i 30 sekunder uden at sige ”øh” eller stoppe.
+Nævn syv dyr, der begynder med S, på 30 sekunder.
+Få alle rundt om bordet til at gabe inden for et minut.
+Læs en alvorlig nyhedsudsendelse op om det, der ligger på bordet.
+Klap rytmen til en kendt sang, så nogen genkender den.
+Sig ”rødgrød med fløde” fem gange uden fejl og uden at grine.
+Balancer med en ske på næsen i ti sekunder.
+Sælg en helt almindelig gaffel til dommeren på 30 sekunder.
+Nævn otte lande i Europa og deres hovedstæder.
+Gå som tre forskellige dyr. De andre skal kunne genkende dem alle.
+Tæl ned fra 50 med tre ad gangen, så langt du kan, uden fejl.
+Vær helt alvorlig i 30 sekunder, mens de andre prøver at få dig til at grine.
+Find på et rim om alle rundt om bordet.
+Gentag en sætning på otte ord, som dommeren finder på, baglæns.
+Byg et tårn af fem ting, der kan stå i ti sekunder.
+>OPPDRAG_MER
+Læs din senest sendte besked op med dramatisk stemme.
+Lad de andre skrive din statusopdatering uden at lægge den op.
+Hold en forsvarstale for din værste vane.
+Lav en reklame for personen til højre for dig.
+Ring til nogen, og syng fødselsdagssang, også selvom det ikke er deres fødselsdag.
+--
+Find på en dans med et navn, og lær alle den på 60 sekunder.
+Hold en bryllupstale for to ting på bordet.
+Vær dj kun med munden i 30 sekunder.
+Få hele rummet til at synge et omkvæd.
+Efterlign en i rummet. Alle skal gætte hvem.
+--
+Brug din dårligste scorereplik på en lampe.
+Skriv en datingprofil for personen over for dig, og læs den op.
+Fortæl om din værste date på præcis 30 sekunder.
+Hold øjenkontakt med en modstander i 30 sekunder uden at grine.
+>FORKLAR
+Titanic
+Frost
+Harry Potter
+Ringenes Herre
+Mary Poppins
+Løvernes Konge
+Jurassic Park
+James Bond
+Star Wars
+Alene hjemme
+Pippi Langstrømpe
+Shrek
+Askepot
+Troldmanden fra Oz
+Alice i Eventyrland
+Spider-Man
+Olsen-banden
+Ghostbusters
+Find Nemo
+Bohemian Rhapsody
+Bjældeklang
+Den lille havfrue
+Yellow Submarine
+Dancing Queen
+Usain Bolt
+Michael Laudrup
+Neil Armstrong
+Julemanden
+Kongen
+Batman
+Rødhætte
+Anders And
+Napoleon
+Kleopatra
+Guldlok og de tre bjørne
+Charlie og chokoladefabrikken
+Minecraft
+Mario Kart
+Cirkus
+Tandlægen
+>TABLA
+Titanic
+Månelandingen
+Den sidste nadver
+Kongefamilien vinker fra balkonen
+Et straffespark i VM-finalen
+De tre små grise
+Alene hjemme
+Et bryllup, hvor noget går galt
+Julefrokost med hele familien
+Passagerer på et fly i turbulens
+Askepot prøver skoen
+Et familiefoto fra 1890
+Målstregen i et maraton
+Første skoledag
+Opdagelsesrejsende sætter et flag på Sydpolen
+>LYD
+Kaffemaskine
+Måge
+Motorsav
+Vækkeur
+Ko
+Tog
+Popcorn
+Støvsuger
+Hest
+Snorken
+Helikopter
+Dørklokke
+To katte, der slås
+Regn
+Fyrværkeri
+Traktor
+Baby
+Hårtørrer
+Ugle
+Racerbil
+Spøgelse
+Skrivemaskine
+Tyggegummi
+Gris
+Cykel
+Elevator
+Trommer
+Myg
+Sav
+Bobler
+Får
+Tandlægebor
+>HENT
+Find noget, der viser dig spejlvendt|Et spejl
+Find noget med fire tænder, der aldrig tygger|En gaffel
+Find noget med et håndtag, der ikke åbner nogen dør|En kop eller en gryde
+Find noget, der bliver kortere, jo ældre det bliver|Et stearinlys eller en blyant
+Find noget, der har en ryg, men ingen mave|En bog eller en stol
+Find noget fuldt af huller, der alligevel holder på vand|En svamp
+Find noget med fire hjørner, der er beregnet til et hoved|En pude
+Find noget, der engang var et træ|Papir, en blyant eller noget af træ
+Find noget med tænder, der kun passer i én lås|En nøgle
+Find noget, der er lavet i Kina|Kig efter mærket
+Find noget, der er ældre end alle i rummet|I skal forklare hvorfor
+Find noget, der måler, men ikke er et ur|En lineal, et termometer eller en vægt
+Find noget, der har en tunge, men aldrig taler|En sko
+Find noget, der er blåt, rundt og ikke kan spises|Dommeren bestemmer
+Find noget, der begynder med X, Y eller Z|Varemærker er tilladt
+Find noget med præcis tolv af noget på|For eksempel et ur
+>OMVENDT
+Kun om tirsdagen
+Fire, men kun hvis det regner
+Fordi naboen har set det
+Under sofaen
+Nej, det var en ged
+Cirka fem hundrede kroner
+Spørg din mor
+Det står med småt
+Med lidt sennep
+I 1848
+Kun baglæns
+Den til venstre
+Aldrig i badekarret
+To gange om dagen
+Kongen
+Det er helt normalt i Frankrig
+>KJENNER
+Hvad er det mærkeligste, du er bange for?
+Hvilken mad kunne du spise hver dag i et år?
+Hvad ville du købe først, hvis du vandt en million?
+Hvilken superkraft ville du vælge?
+Hvilken app bruger du mest?
+Hvor ville du tage hen, hvis du rejste i morgen?
+Hvilken lyd irriterer dig mest?
+Hvad drømte du om at blive som barn?
+Hvilken sang kan du hele teksten til?
+Hvilket dyr ligner du mest?
+Hvad er du mest stolt af i år?
+Hvad ville du redde først, hvis huset brændte?
+Hvilken årstid kan du bedst lide?
+Hvad er dit bedste trick til at slippe for opvasken?
+Hvilken kendis ville du spise middag med?
+Hvad grinede du sidst af?
+>HVISKE
+Hvor mange hjørner har tre kvadrater og en trekant tilsammen?|15
+Hvilket bogstav kommer tre pladser efter K i alfabetet?|N
+Hvor mange ben har to katte og en høne tilsammen?|Ti
+Hvad får man, hvis man blander blå og gul?|Grøn
+Hvilken måned kommer fire måneder efter marts?|Juli
+Hvor mange minutter er halvanden time?|90
+Hvilket dyr siger rap og svømmer i en dam?|En and
+Hvilken dag er tre dage efter lørdag?|Tirsdag
+Hvor mange hjul har to biler og en trehjulet cykel?|11
+Hvad hedder hovedstaden i det land, der ligner en støvle?|Rom
+>SKATT
+en strømpe, som ingen har på
+noget gult
+en teske
+en bog med et tal i titlen
+et ladekabel
+noget, der dufter godt
+en køleskabsmagnet
+noget med hjul
+>FORBUDT
+ja
+nej
+jeg
+point
+hvad
+okay
+>TABU
+ja og nej
+ja, nej og jeg
+”øh” og ”altså”
+alle tal
+navnene på dem i rummet
+ord, der begynder med S
+>EDER
+Jeg lover at tale sandt, kun at sige vrøvl, når det kan betale sig, og aldrig at påstå, at jeg havde ret, før facit er læst op.
+Jeg sværger ved min ære og det sidste stykke pizza: Jeg vil tabe med værdighed og vinde uden nåde.
+Jeg vil ikke google, hviske eller give mit hold skylden. I hvert fald ikke højt.
+Jeg accepterer, at dommeren altid har ret, især når dommeren tager fejl.
+Jeg lover at protestere højt, grine ad mig selv og ikke gå ud i køkkenet, når det er min tur.
+Jeg ved, at alt, hvad jeg siger i aften, kan og vil blive brugt imod mig i gruppechatten.
+>DEBATT
+Er en hotdog en sandwich?
+Bør ananas på pizza være tilladt?
+Bør alle have fri på deres fødselsdag?
+Er det i orden at tage det sidste stykke kage uden at spørge?
+Er katte bedre end hunde?
+Skal man vaske op før eller efter desserten?
+Bør julepynten blive hængende hele året?
+Er suppe mad eller drikke?
+Skal toiletpapiret hænge fremad?
+Er det snyd at se en genudsendelse, når man kender slutningen?
+Bør lektier forbydes?
+Kan man sige, at vand er vådt?
+Skal mælken i før cornflakesene?
+Er det i orden at have sokker i sandaler?
+--
+Er det i orden at læse andres beskeder, hvis de ligger åbent fremme?
+Skal den, der inviterer ud, også betale?
+Er det i orden at gå i biografen alene en lørdag?
+Bør man kunne forlade en gruppechat uden at forklare sig?
+Er det værre at komme for sent end alt for tidligt?
+Skal man sige det til en ven, der synger falsk?
+Er en talebesked på over et minut en forbrydelse?
+--
+Er det i orden at gå fra en fest uden at sige farvel?
+Bør karaoke være obligatorisk?
+Er tømmermænd en gyldig grund til at aflyse?
+Bør dj’en tage imod ønsker?
+Er det bedre at synge med end at danse?
+--
+Kan man være venner med sin eks?
+Er det i orden at date to på samme tid?
+Skal man google sin date på forhånd?
+Er det utroskab at se næste afsnit alene?
+Skal man sige, at man ikke er interesseret, eller bare forsvinde?
+>LINEUP
+ville komme hjem fra keramikkurset med en klump
+ville klare sig længst på en øde ø
+ville blive ven med bjørnen
+ville fare vild i IKEA
+har flest ting i lommerne lige nu
+ville glemme sin egen fødselsdag
+ville vinde Den store bagedyst
+ville ryge ud først i et overlevelsesprogram
+ville grine til en begravelse på film
+taler med dyr, som om de svarede
+ville bruge længst tid på at vælge is
+ville overtale læreren til at droppe lektierne
+ville falde i søvn i biografen
+kunne have en hemmelig tvilling
+læser brugsanvisningen til sidst
+ville sige ”i lige måde”, når piloten siger ”god tur”
+har flest skærmbilleder af ingenting
+ville vinde en konkurrence i at sove
+spiser af andres mad og siger, at de ikke er sultne
+har den bedste vrede stemme
+ville græde til en reklamefilm
+ville klare sig længst uden mobil
+pakker gaver mest forsigtigt op
+siger, at de går nu, og bliver en time mere
+har mest mad i tasken
+ville adoptere en due
+ville tabe en stirrekonkurrence til en kat
+ville blive den bedste lærer
+ville blive den dårligste spion
+vinker tilbage til folk, der vinkede til en anden
+har flest halvfærdige projekter
+ville trykke på knappen, hvor der står ”tryk ikke”
+ville opkalde en stjerne efter en kage
+ville sidde fast i en svingdør
+griner ad sin egen vittighed, før den er slut
+ville vinde stoledans for enhver pris
+ville stå først i køen til gratis smagsprøver
+har en plan for et zombieangreb
+ville sige undskyld til en lygtepæl
+ville tage et brætspil med til en øde ø
+--
+svarer ”på vej” fra brusebadet
+ville starte en podcast, som ingen har bedt om
+ville få gruppen smidt ud af et escape room
+ville skændes med gps’en
+har 4.000 ulæste mails
+ville melde sig til et maraton og fortryde dagen efter
+kunne sælge sand i Sahara
+ville sende en besked om den forkerte til den forkerte
+googler symptomer og skriver testamente
+ville blive influencer for noget meget mærkeligt
+ville formå at blive uvenner med en borgmester
+ville købe en båd uden at kunne sejle
+bruger længst tid på at skrive ”ok”
+ville tage æren for en andens idé
+har den længste liste med undskyldninger
+ville give vejret én stjerne ud af fem
+kender alles adgangskoder
+ville komme op at skændes med en selvbetjeningskasse
+har læst hele gruppechatten og ikke svaret
+ville sige op med et postkort
+--
+danser først på et tomt dansegulv
+bestiller pizza klokken fire om morgenen
+overtager højttaleren uden at spørge
+ender til efterfest med folk, ingen kender
+har ”mistet” sin jakke flest gange
+synger højest og kan mindst af teksten
+holder en tale, ingen har bedt om
+kender alle til festen efter ti minutter
+sidder i køkkenet og er filosofisk
+siger ”jeg bliver kun en time” og går sidst
+starter en ny gruppechat midt om natten
+udfordrer en fremmed i håndlægning
+vågner med en andens sko på
+bliver bedste ven med taxachaufføren
+laver ristet brød til hele festen klokken tre om natten
+græder til den sidste sang
+--
+ville skrive til sin eks i aften
+har flirtet sig ud af en regning
+ville deltage i et datingprogram
+har den mest interessante søgehistorik
+ville gifte sig i Las Vegas efter en uge
+har ghostet flest mennesker
+scroller en ny crush hele vejen tilbage til 2014
+ville glemme navnet på sin date
+ville få flest matches med den dårligste profil
+har en hemmelighed, der ville vælte bordet
+ville bruge den dårligste scorereplik
+ville sige ”jeg elsker dig” først og for tidligt
+ville blive taget i at lyve om sin alder
+har kysset flest uden at kende navnet
+>HVEM_MER
+Hvem ville være værst på en første date?
+Hvem er længst om at svare i gruppechatten?
+Hvem har den pinligste søgehistorik?
+Hvem ville sælge sine venner for en gratis pizza?
+Hvem har fortalt den samme historie flest gange?
+Hvem bliver gift først?
+Hvem ville være den værste at bo sammen med?
+Hvem bruger flest penge på ligegyldige ting?
+Hvem har den bedste undskyldning for alt?
+Hvem ville blive fyret den første dag?
+Hvem giver de dårligste råd med størst selvtillid?
+Hvem ville klare sig længst uden wi-fi?
+Hvem ville politihunden kunne genkende?
+Hvem har mest drama i sit liv?
+Hvem ville blive millionær ved et tilfælde?
+Hvem har aflyst en aftale for at blive i sengen?
+Hvem ville læse en dagbog, de fandt?
+Hvem glemmer altid at betale tilbage?
+Hvem er den dårligste taber?
+Hvem ville gå ind i en sekt på grund af snacksene?
+--
+Hvem er først på dansegulvet?
+Hvem falder i søvn på sofaen før midnat?
+Hvem overtager musikken uden at spørge?
+Hvem sender flest beskeder, de fortryder?
+Hvem afslører hemmeligheder efter klokken ét om natten?
+Hvem tager med til alle efterfester?
+Hvem ville miste nøglerne i aften?
+Hvem holder den længste tale?
+Hvem danser værst med størst glæde?
+Hvem har det bedste partytrick?
+Hvem ville blive ven med dørmanden?
+Hvem forsvinder uden at sige farvel?
+Hvem er frisk som en fisk i morgen?
+Hvem ville bestille mad til ti?
+Hvem bliver mest ærlig sent om natten?
+Hvem ville starte en kædedans gennem stuen?
+--
+Hvem har været på den værste date?
+Hvem ville sende den forkerte besked til den forkerte person?
+Hvem har kysset den mest uventede person?
+Hvem ville matche med sin chef på en datingapp?
+Hvem har de pinligste billeder på mobilen?
+Hvem ville gifte sig for pengene?
+Hvem bliver hurtigst forelsket?
+Hvem har den dårligste smag i kærester?
+Hvem ville gå tilbage til en eks?
+Hvem flirter uden at opdage det?
+Hvem har flest hemmeligheder?
+Hvem ville bade nøgen først?
+Hvem har den bedste scorereplik?
+Hvem ville skrive den mest skandaløse selvbiografi?
+>KJENNER_MER
+Hvad er det dummeste, du har brugt penge på?
+Hvem i rummet ville du tage med til en øde ø?
+Hvad er din mest irriterende vane?
+Hvad lagde du først mærke til hos personen til venstre?
+Hvad har du løjet om i et cv eller en ansøgning?
+Hvad er det mest barnlige, du stadig gør?
+Hvilken regel bryder du oftest?
+Hvad lader du, som om du kan lide?
+--
+Hvad er din faste festsang?
+Hvad er det dummeste, du har sagt til en fest?
+Hvad er dit pinligste øjeblik foran andre?
+Hvad siger du altid, når du morer dig lidt for godt?
+Hvor er du faldet i søvn, hvor du ikke burde?
+Hvad er dit hemmelige dansetrin?
+Hvad er den bedste fest, du har været til?
+Hvad kurerer dig dagen efter?
+--
+Hvad kigger du først efter hos en date?
+Hvad er den dårligste scorereplik, du har brugt?
+Hvad har du aldrig fortalt en eks?
+Hvor fik du dit første kys?
+Hvad slukker interessen på et sekund?
+Hvad var din korteste forelskelse?
+Hvilken kendis har du været forelsket i?
+Hvad er den mærkeligste grund til, at du har slået op?
+>VITNET
+{n} er usynlig en dag. Hvad sker der først?|Skræmmer nogen|Sniger sig ind i biografen|Lytter til, hvad folk siger|Sover hele dagen
+{n} vinder en million. Hvad bliver købt først?|En rejse|Noget til familien|Noget helt ligegyldigt|Intet, det hele spares op
+{n} møder en bjørn i skoven. Hvad gør {n}?|Løber|Lader som ingenting|Prøver at tale med den|Filmer den
+Hvilket job ville {n} få i et cirkus?|Løvetæmmer|Klovn|Linedanser|Popcornsælger
+{n} må finde på en ny helligdag. Hvad fejres?|Søvn|Mad|Dyr|{n}
+Hvad ville {n} være i en middelalderby?|Herskeren|Narren|Smeden|Den, der altid står i gabestokken
+{n} sidder fast i en elevator. Hvad sker der?|Trykker på alle knapper|Får nye venner|Falder i søvn|Synger for at få tiden til at gå
+{n} får en drage som kæledyr. Hvad sker der?|Den får et fjollet navn|Den brænder køkkenet ned|Den sover i sengen|{n} flyver på den til skole eller arbejde
+Hvad laver {n} en regnfuld søndag?|Bager noget|Bliver under dynen|Går ud alligevel|Rydder op i én skuffe og giver op
+{n} driver en restaurant. Hvad står der på menuen?|Kun ristet brød|Syv slags pasta|Noget, ingen kan udtale|Det, der er tilbage i køleskabet
+{n} rejser tilbage i tiden. Hvorhen?|Til dinosaurerne|Til det gamle Egypten|Til i tirsdags for at rette en fejl|Til 1980’erne
+{n} er kaptajn på et skib. Hvad sker der?|Rammer et isbjerg|Finder en skat|Bliver søsyg|Får alle til at synge
+--
+{n} havner i en gyserfilm. Hvad sker der?|Dør først|Er morderen|Er den eneste, der overlever|Siger ”vi deler os” og ødelægger alt
+{n} låner din mobil i fem minutter. Hvad gør {n}?|Læser dine beskeder|Skifter baggrundsbillede|Bestiller mad|Tager halvtreds selfies
+Hvorfor kommer {n} for sent?|Kunne ikke finde noget at tage på|Gik hjemmefra, da festen begyndte|Glemte det hele|Kommer aldrig for sent
+{n} bliver influencer. Hvad handler profilen om?|Træning|Mad|At klage over ting|Kæledyret
+{n} skændes på nettet. Om hvad?|Fodbold|Den rigtige måde at lave kaffe på|Noget helt ligegyldigt|{n} skændes aldrig, læser bare med
+{n} skal bo sammen med dig. Hvad bliver problemet?|Opvasken|Musikken|Mad, der forsvinder|Lange bade
+{n} er på festival. Hvad går galt?|Teltet|Vejret|{n} glemte maden|Intet, {n} elsker det
+{n} får en tatovering. Hvad forestiller den?|Et kæledyr|En stavefejl|En pizza|Noget lille og betydningsfuldt
+--
+Klokken er tre om natten. Hvor er {n}?|På dansegulvet|I køkkenet midt i en dyb samtale|I køen til en shawarma|Hjemme siden klokken ti
+{n} får mikrofonen til karaoke. Hvad sker der?|Stjæler showet|Nægter|Synger en ballade og græder|Synger den samme sang tre gange
+Hvad siger {n} dagen efter en fest?|”Aldrig igen”|”Hvad skal vi i aften?”|”Hvad lavede jeg egentlig?”|Intet, mobilen er slukket
+{n} er vært for festen. Hvad går galt?|Naboerne klager|Maden slipper op|{n} falder i søvn først|Intet, det er mistænkeligt perfekt
+Hvad er {n} til en fest?|Dj’en|Terapeuten|Den, der sætter lege i gang|Den, der passer på taskerne
+{n} forsvinder en time. Hvor var {n}?|Sov på et badeværelse|Ude med nye bedste venner|Købte mad|Kiggede på en kat
+{n} holder en tale. Hvordan går det?|Alt for lang|Uventet rørende|Kun ét ord|Det hele handler om {n}
+--
+{n} matcher med en eks på en datingapp. Hvad sker der?|Sletter appen|Skriver ”hej”|Sender et skærmbillede til gruppechatten|De er kærester igen på fredag
+Daten hader pizza. Hvad gør {n}?|Går|Argumenterer i to timer|Gifter sig alligevel|Lader, som om det er i orden
+Hvordan afslutter {n} en dårlig date?|Ærligt|Med et nødopkald fra en ven|Flygter via toilettet|Bliver høfligt til klokken ét
+Hvad står der i {n}s datingprofil?|En vittighed, der ikke virker|Kun billeder af hunden|Højde og intet andet|En hel selvbiografi
+{n} vågner et ukendt sted. Hvad gør {n} først?|Leder efter bukserne|Tjekker mobilen|Laver morgenmad til alle|Sniger sig ud
+{n} får en fræk besked fra den forkerte. Hvad svarer {n}?|Spiller med|”Hvem er det?”|Viser den til alle|Blokerer
+>TILTALE
+{n} er tiltalt for at have stjålet …
+{n} blev taget på fersk gerning med …
+Politiet fandt … i {n}s garderobe
+{n} nægter at have …
+Vidner så {n} løbe fra stedet med …
+{n} har karantæne i alle landets supermarkeder på grund af …
+{n} er eftersøgt i tre lande for …
+{n}s eneste forsvar var …
+Dommeren besvimede, da {n} …
+{n} forsøgte at betale bøden med …
+Overvågningskameraet viser, at {n} …
+{n} blev fundet sovende i …
+--
+{n} røg ud af gruppechatten på grund af …
+Den værste gave, {n} har givet, var …
+{n} blev fyret den første dag for at …
+I {n}s dagbog står der …
+{n} har en tatovering, hvor der står …
+Når ingen kigger, plejer {n} at …
+{n}s søgehistorik viser …
+Naboerne klager over {n} på grund af …
+{n} har en hemmelig samling af …
+--
+{n} blev bedt om at forlade festen på grund af …
+Klokken to om natten sendte {n} en besked, hvor der stod …
+{n} blev hæs af …
+I bryllupstalen sagde {n} …
+Dørmanden kender {n} som …
+{n} vågnede med … på hovedet
+{n} fik hele festen til at …
+--
+{n} blev droppet på grund af …
+{n}s dårligste scorereplik er …
+Daten løb sin vej, da {n} …
+På {n}s natbord ligger der altid …
+{n}s eks beskriver {n} som …
+{n} blev smidt af datingappen på grund af …
+{n} rødmer, når nogen nævner …
+>FANGE
+Du er lige blevet taget i at snuppe den sidste frikadelle
+Du lader, som om det ikke var dig, der pruttede
+Du smager på en citron og siger, at den er lækker
+Du ser spøgelset bag fotografen
+Du er en konge eller dronning, der har fået den forkerte suppe
+Du prøver ikke at grine til en guldfisks begravelse
+Du kom lige i tanke om, at ovnen er tændt derhjemme
+Du er katten, der væltede vasen
+Du åbner en gave, og det er strømper igen
+Du lugter til ost for allerførste gang
+Du har vundet en Oscar og mener ikke smilet
+Du er en statue, der skal nyse
+--
+Du ser beskeden ”vi skal lige snakke”
+Du møder din lærer på stranden
+Du lader, som om du forstår vittigheden
+Du får at vide, at kameraet var tændt
+Du ser prisen på lejligheden
+Du sagde ”i lige måde” til tjeneren
+--
+Du hører din yndlingssang fra den anden side af rummet
+Du prøver at se ædru og voksen ud foran dine forældre
+Du ser dig selv i spejlet klokken fire om natten
+Du læser de beskeder, du sendte i går
+Du lugter til mælken morgenen efter
+--
+Du møder din eks med en ny kæreste
+Du ser, at daten slet ikke ligner billedet
+Nogen viser et billede, du troede var slettet
+Du opdager, at mikrofonen var tændt
+Du siger ”det her har jeg aldrig gjort før”
+>TILSTA
+Jeg har spist slik til morgenmad
+Jeg har grinet, så drikkevaren kom ud af næsen
+Jeg er gået ind på det forkerte toilet
+Jeg har givet en anden skylden for en prut
+Jeg er faldet i søvn i biografen
+Jeg har brækket en arm eller et ben
+Jeg har ladet, som om jeg var syg, for at blive hjemme
+Jeg har talt med en plante
+Jeg har glemt et navn, lige efter jeg hørte det
+Jeg har to forskellige strømper på i dag
+Jeg har grædt til en tegnefilm
+Jeg er faret vild i min egen by
+Jeg har spist noget, der lå på gulvet
+Jeg har vinket til en fremmed ved en fejl
+Jeg har sunget i badet i denne uge
+Jeg har set den samme film mere end fem gange
+Jeg er blevet stukket af en hveps
+Jeg har låst mig ude
+Jeg har mødt en kendt person
+Jeg har skubbet til en dør, hvor der stod ”træk”
+--
+Jeg har læst en andens beskeder
+Jeg har skrevet ”jeg er på vej” fra sofaen
+Jeg har liket et gammelt billede ved en fejl
+Jeg har brugt en usand undskyldning i denne måned
+Jeg har sendt en besked om nogen til netop den person
+Jeg har været forelsket i en ven
+Jeg har givet en gave videre, jeg selv havde fået
+Jeg har ladet, som om jeg kunne en sang
+Jeg har gemt mig for en, jeg kender, i en butik
+Jeg har sagt, at jeg havde læst en bog, jeg ikke havde læst
+Jeg har slået notifikationerne fra denne gruppe fra
+Jeg har købt følgere eller likes
+--
+Jeg har danset på et bord
+Jeg er faldet i søvn til en fest
+Jeg har mistet nøglerne på en bytur
+Jeg har taget den forkerte bus hjem
+Jeg har spist shawarma klokken fire om natten
+Jeg har sunget karaoke alene
+Jeg er gået hjem i en andens jakke
+Jeg er blevet smidt ud af en bar
+Jeg har grædt til en fest
+Jeg er vågnet med skoene på
+Jeg har ringet til en, jeg ikke burde have ringet til
+Jeg har glemt, hvordan jeg kom hjem
+--
+Jeg har sneget mig væk fra en date
+Jeg har kysset en i dette rum
+Jeg har badet nøgen
+Jeg har løjet om, hvor mange jeg har datet
+Jeg har sendt et billede til den forkerte
+Jeg har datet to fra den samme vennegruppe
+Jeg har været forelsket i en lærer
+Jeg er gået tilbage til en eks
+Jeg har været på blinddate
+Jeg har flirtet for at få noget gratis
+Jeg er blevet forelsket i en i et tog
+Jeg har skrevet et kærlighedsbrev
+>ROLLE
+viking
+astronaut
+pizza
+superhelt
+baby
+konge eller dronning
+pirat
+kat
+troldmand
+robot
+kok
+snemand
+balletdanser
+dinosaur
+detektiv
+havfrue
+klovn
+vampyr
+--
+rockstjerne
+influencer
+hundredårig
+eftersøgt på en plakat
+skurk i en Bond-film
+bondemand
+streng lærer
+statue i parken
+--
+dj
+dagen efter festen
+brud eller brudgom på flugt
+discokugle
+dørmand
+--
+profilbillede på en datingapp
+kalendermodel
+hovedperson i en kærlighedsroman
+elsker på flugt gennem vinduet
+>STRAFF
+at tage opvasken.
+at holde en takketale for vinderen.
+at tale som en sportskommentator i fem minutter.
+at lade vinderen vælge sit profilbillede i et døgn.
+at hente snacks til alle resten af aftenen.
+at synge omkvædet på en sang, som vinderen vælger.
+at give alle i rummet et ærligt kompliment.
+at sige ”høje dommer” før hver sætning i ti minutter.
+>PASTAND
+0|Man kan se Den Kinesiske Mur fra månen med det blotte øje|Den er alt for smal
+1|I Schweiz er det forbudt kun at have ét marsvin|De regnes for sociale dyr
+1|Kleopatra levede tættere på månelandingen end på opførelsen af Keopspyramiden|Pyramiden var omkring 2.500 år gammel, da hun levede
+1|Universitetet i Oxford er ældre end aztekernes hovedstad|Undervisningen var i gang før år 1100, byen blev grundlagt i 1325
+0|Vikingerne havde horn på hjelmene i kamp|Det billede stammer fra 1800-tallet
+0|En guldfisk kan kun huske ting i tre sekunder|Den kan huske i måneder
+0|Strudse stikker hovedet i sandet, når de er bange|De lægger sig fladt ned eller løber
+1|Flamingoer bliver lyserøde af det, de spiser|Farven kommer fra alger og rejer
+1|Et lyn er varmere end solens overflade|Flere gange så varmt
+0|Lynet slår aldrig ned to gange det samme sted|Høje bygninger bliver ramt mange gange om året
+1|Nintendo blev grundlagt i 1800-tallet|I 1889, og lavede spillekort
+0|Tyre bliver vrede over den røde farve på kluden|De reagerer på bevægelsen
+0|Einstein dumpede i matematik i skolen|Han var meget dygtig
+0|Flagermus er blinde|Alle arter kan se
+0|Isbjørne jagter pingviner|De bor i hver sin ende af jorden
+0|Neglene bliver ved med at vokse, når man er død|Huden trækker sig sammen, så det ser bare sådan ud
+1|Saturn har lavere massefylde end vand|Cirka 0,7 gange så høj
+1|Et døgn på Mars er lidt længere end på jorden|Cirka 40 minutter længere
+1|For en botaniker er tomaten en frugt|Et bær, for at være helt præcis
+0|Vandet snurrer altid den modsatte vej i vasken på den sydlige halvkugle|Vasken og hanen afgør det, ikke jorden
+0|Børn bliver hyperaktive af sukker|Kontrollerede forsøg har ikke vist den effekt
+0|Kameler har vand i puklerne|Det er fedt
+1|En blæksprutte med otte arme har tre hjerter|To til gællerne og ét til resten af kroppen
+1|Hajer har ingen knogler|Skelettet er lavet af brusk
+0|Napoleon var usædvanligt lav for sin tid|Han var cirka gennemsnitlig
+1|Honning kan holde i mange år uden at blive dårlig|Den indeholder kun lidt vand og er sur
+1|Gulerødder var ofte lilla, før de orange blev almindelige|Orange gulerødder blev populære i Europa i 1600-tallet
+1|Der er flere træer på jorden end stjerner i Mælkevejen|Omkring tre billioner træer
+0|Coca-Cola var oprindeligt grøn|Det er en vandrehistorie. Flaskerne var grønne
+1|Døgnet på jorden bliver langsomt længere|Månen bremser jorden en smule
+1|Lyd bevæger sig hurtigere i vand end i luft|Mere end fire gange så hurtigt
+0|Man bliver forkølet af at fryse|Man skal smittes af en virus
+0|Alle svaner er hvide|Australien har sorte svaner
+0|En jordnød er en ægte nød|Den er en bælgplante ligesom ærter
+1|Venus drejer modsat jorden|Der ville solen stå op i vest
+1|En ugle kan ikke rulle med øjnene|Derfor drejer den hovedet så langt
+1|Eiffeltårnet bliver lidt højere om sommeren|Metallet udvider sig i varmen
+0|Jorden er tættest på solen i juli|Den er tættest på i begyndelsen af januar
+1|Big Ben er navnet på klokken, ikke på tårnet|Tårnet hedder Elizabeth Tower
+0|Bananer vokser på træer|Bananplanten er en kæmpestor urt
+0|Menneskets kranium er én enkelt knogle|Man plejer at tælle 22
+0|Koalaen er en bjørn|Den er et pungdyr
+1|Vi har bedre kort over månens overflade end over havbunden|Månen er kortlagt meget mere detaljeret
+0|Tyggegummi, man sluger, bliver i maven i syv år|Det går igennem som andet, man ikke kan fordøje
+1|Delfiner sover med den halve hjerne ad gangen|Den anden halvdel holder vagt og sørger for, at de trækker vejret
+1|Hvidløg og løg kan være farligt for hunde|Det kan skade de røde blodlegemer
+1|Den sorte boks i et fly er i virkeligheden orange|Så den er nem at finde
+0|Vi sluger i gennemsnit otte edderkopper om året i søvne|Det er en myte
+1|Nintendo er ældre end den russiske revolution|Nintendo 1889, revolutionen 1917
+1|Coca-Cola er ældre end Eiffeltårnet|1886 og 1889
+1|Faxen blev patenteret før telefonen|1843 og 1876
+0|Tændstikken blev opfundet før lighteren|En tidlig lighter kom i 1823, friktionstændstikken i 1826
+1|Google er ældre end YouTube|1998 og 2005
+0|Spotify er ældre end Netflix|Netflix 1997, Spotify 2006
+1|Legoklodsen, som vi kender den, er ældre end Barbie|1958 og 1959
+1|Den første månelanding kom før den første Star Wars-film|1969 og 1977
+1|Konservesdåsen fandtes før dåseåbneren|Dåsen kom omkring 1810, åbneren flere årtier senere
+0|Kaniner er gnavere|De er harelignende ligesom harer
+1|Bier kan genkende menneskers ansigter|De kan trænes til at kende forskel på billeder af ansigter
+0|Hajer kan ikke få kræft|Det er en myte
+1|Rotter griner, når man kilder dem|Lyden er for høj til, at vi kan høre den
+0|Man bruger kun ti procent af hjernen|Man bruger den hele
+0|Tungen har særlige områder for sødt, salt og surt|Alle smage kan mærkes på hele tungen
+1|Et æg flyder, når det er gammelt|Luftlommen bliver større
+1|Stillehavet er større end al land på jorden tilsammen|Cirka 165 millioner kvadratkilometer mod 149
+0|Hår vokser tykkere ud, når man barberer sig|Spidsen er bare stump
+1|Bananer er en lille smule radioaktive|De indeholder kalium. Helt ufarligt
+0|Ananas vokser på træer|De vokser på en plante tæt ved jorden
+1|Vikingerne kom til Amerika før Columbus|Cirka fem hundrede år tidligere
+0|Mennesket har kun fem sanser|Vi mærker også balance, temperatur og mere
+1|Æbler flyder i vand|Cirka en fjerdedel af æblet er luft
+1|Det er koldere på Sydpolen end på Nordpolen|Sydpolen ligger højt og på land
+0|Tennisbolde har altid været gule|De blev gule i 1970’erne for at kunne ses bedre på tv
+0|Månen lyser med sit eget lys|Den reflekterer sollys
+1|Omkring 97 procent af vandet på jorden er saltvand|Det meste af ferskvandet er is
+0|Man kan folde et almindeligt stykke papir på midten, så mange gange man vil|Det plejer at stoppe ved omkring syv
+0|Solen ser gul ud fra rummet|Den er hvid, når der ikke er luft imellem
+1|Der er flere får end mennesker i New Zealand|Mellem fire og fem per person
+1|Pingviner har knæ|De er bare skjult under fjerene
+1|Farven orange er opkaldt efter frugten|Appelsinen hedder orange på flere sprog
+1|Fisk kan kvæles i vand|Hvis der ikke er nok ilt
+0|Kaniner er som regel større end harer|Det er omvendt
+1|Europæiske ål bliver født i Sargassohavet|Voksne ål svømmer over Atlanten for at gyde
+1|Australien er bredere end månen|Cirka 4.000 km mod 3.474 km
+1|Skotlands nationaldyr er enhjørningen|Den har været et skotsk symbol siden middelalderen
+0|Hundredårskrigen varede præcis hundrede år|Den varede 116 år med pauser
+1|Croissanten bygger på et bagværk fra Østrig|Kipferl
+1|Fransk er officielt sprog i Canada|Sammen med engelsk
+1|Brasilien er det eneste land i Sydamerika med portugisisk som officielt sprog|De fleste andre har spansk
+0|Jordbær er bær for en botaniker|Men det er bananer
+1|Afrika er større end Rusland|30 millioner kvadratkilometer mod 17
+0|Hunde ser kun i sort-hvid|De ser blå og gul godt
+1|Marie Curie fik to Nobelpriser|I fysik og i kemi
+0|Sydney er hovedstad i Australien|Det er Canberra
+1|Istanbul ligger på to kontinenter|Europa og Asien, på hver sin side af Bosporus
+1|Danmark har flere svin end mennesker|Omkring dobbelt så mange
+1|Danmarks højeste naturlige punkt er under 200 meter|Møllehøj er knap 171 meter
+0|Himmelbjerget er Danmarks højeste punkt|Det er 147 meter, Møllehøj er knap 171
+>TIDSLINJE
+985|Erik den Røde slår sig ned i Grønland
+1066|Slaget ved Hastings
+1219|Dannebrog falder ned fra himlen, ifølge sagnet
+1397|Kalmarunionen bliver dannet
+1431|Jeanne d’Arc brændes på bålet
+1492|Columbus når Amerika
+1536|Reformationen gennemføres i Danmark
+1658|Svenskerne går over isen til Danmark
+1807|Englænderne bombarderer København
+1843|Tivoli åbner i København
+1849|Danmark får sin grundlov
+1864|Danmark taber slaget ved Dybbøl
+1876|Bell får patent på telefonen
+1889|Eiffeltårnet står færdigt
+1896|De første moderne olympiske lege
+1903|Brødrene Wright flyver for første gang
+1911|Amundsen når Sydpolen
+1912|Titanic synker
+1915|Danske kvinder får stemmeret til Folketinget
+1928|Penicillinet bliver opdaget
+1930|Det første fodbold-VM
+1945|Danmark bliver befriet
+1953|Mount Everest bestiges for første gang
+1961|Gagarin bliver det første menneske i rummet
+1968|Legoland åbner i Billund
+1969|Den første månelanding
+1989|Berlinmuren falder
+1992|Danmark vinder EM i fodbold
+1995|Toy Story får premiere
+1998|Storebæltsbroen åbner for biler
+2000|Øresundsbroen åbner
+2001|Wikipedia bliver startet
+2004|Facebook bliver startet
+2007|Den første iPhone
+2010|Instagram bliver startet
+2016|Pokémon Go udkommer
+2024|Frederik 10. bliver konge
+>AARSTALL
+1517|Luther offentliggør sine 95 teser
+1776|USA erklærer sig uafhængigt
+1789|Den Franske Revolution begynder
+1815|Napoleon bliver besejret ved Waterloo
+1837|H.C. Andersen udgiver Den lille havfrue
+1865|Den amerikanske borgerkrig slutter
+1901|De første Nobelpriser uddeles
+1914|Første Verdenskrig begynder
+1917|Den Russiske Revolution
+1918|Første Verdenskrig slutter
+1920|Sønderjylland bliver genforenet med Danmark
+1922|Tutankhamons grav bliver fundet
+1928|Mickey Mouse er med i Steamboat Willie
+1929|Børskrakket på Wall Street
+1932|Lego grundlægges i Billund
+1937|Disneys Snehvide vises for første gang
+1939|Anden Verdenskrig begynder
+1940|Tyskland besætter Danmark
+1957|Sputnik sendes op
+1958|Legoklodsen bliver patenteret
+1959|Barbiedukken bliver lanceret
+1962|Cubakrisen
+1963|Præsident Kennedy bliver myrdet
+1972|Margrethe 2. bliver dronning
+1973|Danmark bliver medlem af EF
+1974|ABBA vinder Eurovision med Waterloo
+1975|Microsoft bliver grundlagt
+1976|Apple bliver grundlagt
+1977|Den første Star Wars-film
+1980|Pac-Man udkommer
+1982|E.T. får premiere
+1985|Super Mario Bros. udkommer
+1986|Tjernobylulykken
+1989|Game Boy bliver lanceret
+1990|Tyskland bliver genforenet
+1991|Sovjetunionen bliver opløst
+1996|De første Pokémon-spil
+1997|Den første Harry Potter-bog udkommer
+1998|Google bliver grundlagt
+2000|Brødrene Olsen vinder Eurovision
+2002|Eurosedler og euromønter tages i brug
+2005|YouTube bliver startet
+2010|En askesky fra Island stopper flyene i Europa
+2012|Sommer-OL i London
+2013|Emmelie de Forest vinder Eurovision
+2020|Verden lukker ned på grund af covid
+2022|Dronning Elizabeth 2. dør
+2022|Argentina vinder VM i Qatar
+2024|Sommer-OL i Paris
+2024|Børsen i København brænder
+>TALL
+=
+38|Hvor mange minutter varede historiens korteste krig?|minutter|Storbritannien mod Zanzibar i 1896. Kilderne siger 38 til 45
+13|Hvor gammel var Magnus Carlsen, da han blev stormester i skak?|år|I 2004
+50.5|Hvor mange kilometer lang er tunnelen under Den Engelske Kanal?|km|Heraf går 38 under havet
+=Kroppen
+206|Hvor mange knogler har et voksent menneske?|knogler|En nyfødt har omkring 300
+32|Hvor mange tænder har en voksen med alle visdomstænder?|tænder
+24|Hvor mange ribben har et menneske som regel?|ribben|Tolv par
+5|Hvor mange grundsmage regner forskere som regel med?|smage|Sødt, surt, salt, bittert og umami
+60|Hvor mange procent af kroppen er vand, cirka?|procent
+7|Hvor mange hvirvler er der i nakken?|hvirvler|En giraf har lige så mange
+5|Hvor mange liter blod har en voksen, cirka?|liter
+100000|Hvor mange gange slår hjertet på et døgn, cirka?|slag
+=Geografi
+193|Hvor mange lande er med i FN?|lande
+40075|Hvor mange kilometer er der rundt om ækvator?|km
+50|Hvor mange delstater har USA?|delstater
+16|Hvor mange delstater har Tyskland?|delstater
+11|Hvor mange tidszoner har Rusland?|tidszoner
+9|Hvor mange lande grænser op til Tyskland?|lande
+8849|Hvor mange meter højt er Mount Everest?|meter
+4806|Hvor mange meter højt er Mont Blanc, cirka?|meter
+98|Hvor mange kommuner har Danmark?|kommuner
+171|Hvor mange meter højt er Møllehøj, Danmarks højeste punkt, cirka?|meter
+52|Hvor mange kilometer er der højst til havet i Danmark?|km
+=Historie
+116|Hvor mange år varede Hundredårskrigen?|år|Fra 1337 til 1453 med pauser
+1912|Hvilket år sank Titanic?
+70|Hvor mange år var Elizabeth 2. dronning?|år|1952 til 2022
+52|Hvor mange år var Margrethe 2. dronning?|år|1972 til 2024
+6|Hvor mange koner havde Henrik 8.?|koner
+=Dyr
+22|Hvor mange måneder er en elefant drægtig, cirka?|måneder
+20|Hvor mange timer i døgnet sover en koala, cirka?|timer
+110|Hvor hurtigt kan en gepard løbe, cirka?|km/t
+320|Hvor hurtigt kan en vandrefalk dykke, cirka?|km/t|Nogle er målt endnu hurtigere
+42|Hvor mange tænder har en voksen hund?|tænder
+21|Hvor mange dage ruger en høne på sine æg?|dage
+10|Hvor mange ben har en hummer, hvis man tæller kløerne med?|ben
+8|Hvor mange øjne har de fleste edderkopper?|øjne
+50|Hvor mange gange i sekundet slår en kolibri med vingerne, cirka?|gange|Nogle arter endnu flere
+=Steder og severdigheter
+330|Hvor mange meter højt er Eiffeltårnet med antenner?|meter
+1665|Hvor mange trin er der til toppen af Eiffeltårnet, cirka?|trin
+93|Hvor mange meter høj er Frihedsgudinden med soklen?|meter
+125|Hvor mange centimeter høj er Den lille havfrue på Langelinie?|cm
+=Spill
+21|Hvor mange øjne er der i alt på en terning?|øjne
+64|Hvor mange felter har et skakbræt?|felter
+9|Hvor mange felter er der på hver side af en Rubiks terning?|felter
+40|Hvor mange felter går man rundt på i Matador?|felter
+108|Hvor mange kort er der i klassisk Uno?|kort
+54|Hvor mange klodser er der i Jenga?|klodser
+2011|Hvilket år udkom den færdige version af Minecraft?
+=Verdensrommet
+8|Hvor mange minutter er lyset om at nå fra solen til jorden?|minutter|Lidt mere end otte
+300000|Hvor mange kilometer i sekundet bevæger lyset sig, cirka?|km i sekundet
+384400|Hvor mange kilometer er der til månen, cirka?|km
+27|Hvor mange døgn er månen om at gå rundt om jorden, cirka?|døgn
+12|Hvor mange mennesker havde gået på månen ved udgangen af 2025?|mennesker|Alle mellem 1969 og 1972
+109|Hvor mange jordkloder kan ligge på række tværs over solen, cirka?|jordkloder
+5500|Hvor varm er solens overflade, cirka?|grader celsius
+=Sport
+42.2|Hvor mange kilometer er et maraton?|km|42,195 for at være præcis
+305|Hvor højt hænger en basketkurv?|cm
+20|Hvor mange minutter er en periode i ishockey?|minutter
+501|Hvor mange point starter professionelle på i dart?|point
+18|Hvor mange huller har en fuld golfbane?|huller
+7|Hvor mange spillere har et håndboldhold på banen?|spillere
+=Penger
+499|Hvad kostede den billigste første iPhone i USA i 2007?|dollar|Med 4 GB og toårigt abonnement
+399|Hvad kostede den første iPod i 2001?|dollar
+299|Hvad kostede den første PlayStation i USA?|dollar|I 1995
+450|Hvor mange millioner dollar blev maleriet Salvator Mundi solgt for?|millioner dollar|Det dyreste maleri nogensinde på auktion, i 2017
+222|Hvor mange millioner euro betalte PSG for Neymar?|millioner euro|I 2017
+7.2|Hvor mange millioner dollar betalte USA for Alaska i 1867?|millioner dollar
+44|Hvor mange milliarder dollar betalte Elon Musk for Twitter?|milliarder dollar|I 2022
+10000|Hvor mange bitcoin kostede to pizzaer i 2010?|bitcoin|Bliver kaldt verdens dyreste pizza
+=Rekorder
+21196|Hvor mange kilometer lang er Den Kinesiske Mur med alle dele?|km|Ifølge kinesiske myndigheder i 2012
+828|Hvor mange meter højt er Burj Khalifa i Dubai?|meter
+272|Hvor mange centimeter høj var verdens højeste mand, Robert Wadlow?|cm
+10935|Hvor mange meter dybt er havets dybeste punkt, cirka?|meter|Challengerdybet i Marianergraven
+9.58|Hvad er Usain Bolts verdensrekord på 100 meter?|sekunder|Fra 2009
+6650|Hvor mange kilometer lang er Nilen, cirka?|km
+122|Hvor gammel blev Jeanne Calment, det ældste menneske, man kender til?|år
+-89.2|Hvor koldt var det i Vostok, den koldeste måling på en vejrstation?|grader|I Antarktis i 1983
+=Fotball
+105|Hvor mange meter lang er banen i de fleste landskampe?|meter
+7.32|Hvor mange meter bredt er et fodboldmål?|meter
+2.44|Hvor mange meter højt er et fodboldmål?|meter
+11|Hvor mange meter er der fra straffesparkspletten til mållinjen?|meter
+9.15|Hvor mange meter væk skal muren stå ved et frispark?|meter
+48|Hvor mange hold var med ved VM for herrer i 2026?|hold
+8|Hvor mange lande havde vundet VM for herrer til og med 2022?|lande|Brasilien, Tyskland, Italien, Argentina, Frankrig, Uruguay, England og Spanien
+=Lov og rett
+9|Hvor mange dommere sidder i USA’s højesteret?|dommere
+15|Hvor gammel skal man være for at være i den kriminelle lavalder i Danmark i 2025?|år
+179|Hvor mange medlemmer har Folketinget?|medlemmer|Inklusive to fra Færøerne og to fra Grønland
+=Musikk
+36|Hvor mange sorte tangenter har et klaver?|tangenter
+88|Hvor mange tangenter har et klaver, sorte og hvide?|tangenter
+47|Hvor mange strenge har en koncertharpe?|strenge
+35|Hvor gammel blev Mozart?|år
+1977|Hvilket år døde Elvis?
+9|Hvor mange symfonier nåede Beethoven at skrive færdig?|symfonier
+=Eurovision
+7|Hvor mange lande var med i det første Eurovision i 1956?|lande
+=Film og serier
+10|Hvor mange sæsoner er der af Venner?|sæsoner
+8|Hvor mange Harry Potter-film er der?|film
+11|Hvor mange Oscars fik Titanic?|Oscars
+24|Hvor mange afsnit har Matador?|afsnit
+=Bøker
+7|Hvor mange bøger er der i hovedserien om Harry Potter?|bøger
+13|Hvor mange dværge rejser med Bilbo i Hobbitten?|dværge
+14|Hvor mange linjer har en sonet?|linjer
+=90- og 2000-tallet
+151|Hvor mange Pokémon var der i første generation?|Pokémon
+160|Hvor mange tegn var der plads til i en almindelig sms?|tegn
+140|Hvor mange tegn var der oprindeligt plads til i et tweet?|tegn
+1.44|Hvor mange megabyte var der plads til på en almindelig diskette?|MB
+=Tall og mål
+366|Hvor mange dage har et skudår?|dage
+3600|Hvor mange sekunder er der på en time?|sekunder
+52|Hvor mange kort er der i et kortspil uden jokere?|kort
+2.54|Hvor mange centimeter er en tomme?|cm
+168|Hvor mange timer har en uge?|timer
+360|Hvor mange grader er en hel omgang?|grader
+400|Hvilket tal er CD med romertal?
+1440|Hvor mange minutter har et døgn?|minutter
+102|Hvad er 17 gange 6?
+625|Hvad er 25 gange 25?
+20|Hvor mange er en snes?
+=Naturfag
+1200|Hvor varm kan lava blive, cirka?|grader celsius
+118|Hvor mange grundstoffer er der i det periodiske system?|grundstoffer
+343|Hvor mange meter i sekundet bevæger lyden sig i luft, cirka?|meter i sekundet
+=Natur og vær
+7|Hvor mange farver plejer man at sige, at regnbuen har?|farver
+=Teknologi
+2007|Hvilket år kom den første iPhone?
+2005|Hvilket år blev YouTube grundlagt?
+1998|Hvilket år blev Google grundlagt?
+2001|Hvilket år startede Wikipedia?
+=Språk
+24|Hvor mange bogstaver har det græske alfabet?|bogstaver
+29|Hvor mange bogstaver har det danske alfabet?|bogstaver
+=Jul
+7|Hvor mange dage er der fra juleaften til nytårsaften?|dage
+9|Hvor mange rensdyr trækker julemandens kane, hvis man tæller Rudolf med?|rensdyr
+24|Hvor mange låger har en almindelig dansk julekalender?|låger
+>FAKTA
+Lorten fra en vombat er formet som ____.|terninger|pølser;stjerner;ringe|Tarmen former den, og så triller den ikke væk
+Skotlands nationaldyr er ____.|enhjørningen|Loch Ness-uhyret;fåret;kongeørnen|Den har været et skotsk symbol siden middelalderen
+I Schweiz må man ikke have kun ét ____.|marsvin|høns;får;akvarium|Marsvin lever i grupper, så man skal have mindst to
+Den norske konges garde har en maskot i Edinburgh Zoo. Det er en ____.|pingvin|elg;isbjørn;ravn|Sir Nils Olav er endda blevet slået til ridder
+Napoleon blev engang jaget af en flok ____ på en jagt.|kaniner|gæs;svin;aber|Sådan fortalte en af hans generaler det
+I 1919 blev en del af Boston oversvømmet af ____.|melasse|øl;mælk;tomatsuppe|21 mennesker døde i den klistrede bølge
+I 1932 gik Australiens hær i krig mod ____.|emuer|kænguruer;kaniner;krokodiller|Fuglene vandt
+Romerne lagde skat på handelen med ____.|urin|skygge;latter;regnvand|Den blev brugt til at vaske tøj
+Den første vare med stregkode, der blev solgt i en butik, var en pakke ____.|tyggegummi|mælk;cigaretter;sæbe|I Ohio i 1974
+Peter den Store i Rusland indførte skat på ____.|skæg|hunde;sang;høje hatte|Den, der betalte, fik en lille mønt som bevis
+Honning, der er fundet i egyptiske grave, var ____.|stadig spiselig|radioaktiv;sort som tjære;hård som glas|Honning holder meget længe
+For en botaniker er jordbærret ikke et bær, men det er ____.|bananen|brombærret;hindbærret;kirsebærret|Vandmelon og tomat er også bær
+Hos søheste er det ____, der bliver gravid.|hannen|farmoren;den ældste;hele gruppen|Han bærer æggene i en pose
+Når havoddere sover, plejer de nogle gange at ____.|holde hinanden i hånden|snorke flerstemmigt;hænge med hovedet nedad;skiftes til at holde vagt|Så de ikke driver fra hinanden
+Fingeraftryk fra en ____ kan være svære at kende fra et menneskes.|koala|kat;bæver;papegøje|De ligner hinanden selv i mikroskop
+Køer har bedste venner og bliver ____, når de skilles ad.|stressede|tavse i en uge;gladere;sultne|Det kunne ses på pulsen i et britisk studie
+Zebraens striber kan hjælpe den med at undgå ____.|insektbid|kulde;solskoldning;fotografer|Fluerne rammer forbi, når de skal lande
+Sommerfugle smager med ____.|fødderne|vingerne;øjnene;maven|Så ved de, om planten dur til at lægge æg på
+En snegl kan have tusindvis af ____.|tænder|øjne;ben;næser|De sidder på tungen
+Et dovendyr kravler ned fra træet cirka en gang om ugen for at ____.|gå på toilettet|spise;bade;besøge venner|Det er dets farligste rejse
+Bangkoks fulde navn har mere end 160 ____.|bogstaver|templer;vokaler i træk;ord|De lokale siger Krung Thep
+Canada siges at have flere ____ end resten af verden tilsammen.|søer|elge;skøjtebaner;træer|Det kommer an på, hvor små man tæller med
+Verdens korteste ruteflyvning, i Skotland, tager ofte under ____.|to minutter|fem sekunder;ti minutter;en halv time|Mellem øerne Westray og Papa Westray
+Hele Vatikanstaten er mindre end ____.|Central Park i New York|en fodboldbane;Det Hvide Hus’ have;et almindeligt supermarked|Cirka 0,44 kvadratkilometer
+Saudi-Arabien har købt ____ i Australien.|kameler|sand til ørkenen;kaktusser;sandaler|Australien har store flokke af vilde kameler
+En del af asken fra manden bag Pringles-røret blev ____.|begravet i et Pringles-rør|skudt ud i rummet;blandet i chips;spredt over en kartoffelmark|Fredric Baur, 2008
+Nintendo blev grundlagt i 1889 og lavede først ____.|spillekort|kimonoer;legetøjsrobotter;riskogere|Længe før Super Mario
+Hvert år laver Lego hundredvis af millioner bittesmå ____.|dæk|rat;motorer;cykler|Flere end noget bilmærke laver i fuld størrelse
+Den første computermus var lavet af ____.|træ|ben;stål;gummi|Doug Engelbarts gruppe byggede den i 1960’erne
+Ordet robot kommer fra et tjekkisk ord for ____.|tvangsarbejde|maskine;tjener;jernmand|Fra et teaterstykke fra 1920
+Bluetooth er opkaldt efter ____.|en vikingekonge|en tandlæge;en fisk;en rocksang|Harald Blåtand samlede Danmark, og teknologien samler apparater
+De sidste mammutter levede stadig, da ____.|pyramiderne blev bygget|Jesus blev født;vikingerne sejlede ud;Columbus forlod Spanien|På en ø nord for Sibirien
+Hajer har eksisteret længere end ____.|træer|havet;sten;månen|De har svømmet rundt i mere end 400 millioner år
+På Venus tager én omdrejning om sig selv længere tid end et ____ der.|år|århundrede;årti;menneskeliv|Planeten drejer utrolig langsomt
+Fodspor på månen kan holde i millioner af år, fordi der ikke er nogen ____.|vind|sand;sol;tyngdekraft|Hverken vind eller regn kan viske dem ud
+Astronauter siger, at rummet lugter lidt af ____.|brændt bøf og metal|vådt græs;vanilje;klor|Lugten sidder i dragterne efter en rumvandring
+En almindelig dunet sky kan veje omtrent det samme som ____.|hundrede elefanter|en sæk kartofler;en bil;en kat|Omkring 500 ton, spredt ud i enormt meget luft
+Man er en smule ____ om morgenen end om aftenen.|højere|tungere;ældre;varmere|Skiverne i ryggen bliver presset sammen i løbet af dagen
+Kroppens mindste knogle sidder i ____.|øret|næsen;lilletåen;hånden|Stigbøjlen er cirka tre millimeter lang
+I 1830’erne blev ketchup solgt i USA som ____.|medicin|maling;sæbe;parfume|Mod dårlig mave
+I EU’s regler om marmelade tæller guleroden som ____.|en frugt|et krydderi;en nød;en fisk|Portugal laver gulerodsmarmelade
+Pizza Hawaii blev opfundet i ____.|Canada|Hawaii;Italien;Australien|Af en mand født i Grækenland
+Ved de første moderne olympiske lege fik vinderne ____ i stedet for guld.|en sølvmedalje|en ko;penge;en bronzemedalje|I Athen i 1896
+Fra 1912 til 1948 kunne man vinde OL-medalje i ____.|maleri og musik|madlavning;skak;ballonflyvning|Kunsten havde sine egne discipliner
+Verdens længste tenniskamp varede tre dage og mere end ____ timer.|11|5;20;31|Isner mod Mahut i Wimbledon i 2010
+VM-pokalen i fodbold blev stjålet i England i 1966 og fundet af ____.|en hund|en skoledreng;en taxachauffør;en politihest|Hunden hed Pickles
+I Finland holder man VM i ____, hvor præmien er konens vægt i øl.|at bære sin kone|sumpfodbold;luftguitar;støvlekast|Det foregår i Sonkajärvi
+I Japan er KFC blevet populær mad til ____.|jul|påske;bryllup;nytårsbad|Efter en reklamekampagne i 1970’erne
+Hvert år kaster folk ____ efter hinanden i den spanske by Buñol.|tomater|appelsiner;æg;puder|Festen hedder La Tomatina
+En amerikansk teenager holdt sig vågen i ____ døgn for et skoleprojekt.|11|4;21;35|Randy Gardner i 1964. Prøv det ikke
+Verdens ældste kendte kat blev ____ år.|38|22;29;51|Den hed Creme Puff og boede i Texas
+I mange år arbejdede en mand i New Zealand som officiel ____ i Christchurch.|troldmand|pirat;drømmetyder;elefantpasser|Byen betalte ham indtil 2021
+En forsker fik en Ig Nobelpris for at få en ____ til at svæve med magneter.|frø|kat;burger;professor|Andre Geim fik senere også en rigtig Nobelpris
+Den første, der overlevede en tur ned ad Niagara Falls i en tønde, var en ____.|63-årig lærer|20-årig akrobat;fransk kok;præst|Annie Edson Taylor på sin fødselsdag i 1901
+Bobleplast var først tænkt som ____.|tapet|en luftmadras;en badehætte;sko|I 1957. Ingen ville have det på væggen
+Play-Doh blev oprindeligt solgt som ____.|tapetrens|tandpasta;brøddej;lim|Børn syntes, det var sjovere at lege med det
+Ispinden blev opfundet af ____, som glemte en drik med en pind i udenfor om natten.|en elleveårig dreng|en polarforsker;en bedstemor;en vicevært|Frank Epperson i 1905
+Mikroovnen opstod, da en ingeniør opdagede, at ____ i lommen var smeltet.|chokoladen|nøglerne;telefonen;smørret|Percy Spencer arbejdede med radar
+Vandmænd har været på jorden længere end ____.|dinosaurer|havet;bakterier;månen|I mindst 500 millioner år. Uden hjerne
+En kakerlak kan leve i flere dage uden ____.|hoved|mave;luft;blod|Den ånder gennem små huller i kroppen
+Hummere tisser fra ____.|ansigtet|kløerne;halen;benene|De bruger det til at kommunikere
+En frøs øjne hjælper den med at ____.|sluge maden|trække vejret;høre;hoppe længere|De bliver trykket ned mod ganen
+En pingvinhan giver tit hunnen en ____ for at vise interesse.|sten|fisk;fjer;isklump|Den bliver brugt til at bygge reden
+Klovnfisk som Nemo kan ____, når gruppen har brug for det.|skifte køn|blive blå;flyve;tale med hajer|Alle bliver født som hanner
+Fluelarver bruges stadig på hospitaler til at ____.|rense sår|måle feber;lave piller;vaske gulv|De spiser kun det døde væv
+Månen bevæger sig væk fra jorden omtrent lige så hurtigt, som ____.|neglene vokser|et tog kører;håret falder af;en snegl kravler|Knap fire centimeter om året
+På Neptun og Uranus regner det sandsynligvis med ____.|diamanter|jern;vin;salt|Trykket er så højt, at kulstoffet bliver presset sammen
+En amerikaner talte højt til en million. Det tog ____.|89 dage|to dage;en uge;tre år|Jeremy Harper i 2007, live på nettet
+I den allerførste sms, i 1992, stod der ____.|”Glædelig jul”|”Hej”;”Test 1”;”Ring til mig”|På engelsk, sendt af Neil Papworth den 3. december
+Den første ting, der blev solgt på det, der blev til eBay, var en defekt ____.|laserpointer|cykel;computer;guitar|Køberen samlede på defekte laserpointere
+Navnet Google leger med googol, som er et ettal fulgt af ____ nuller.|hundrede|ti;tusind;tolv|Ordet blev fundet på af et barn på ni
+Skuespilleren i Darth Vader-dragten blev overrasket over, at ____.|hans stemme var skiftet ud|filmen var i farver;han var skurken;der kom en toer|James Earl Jones lagde stemmen til
+T. rex-brølet i Jurassic Park er delvist lavet af en ____.|elefantunge|støvsuger;sulten kok;motorsav|Blandet med tiger og alligator
+I Troldmanden fra Oz var sneen lavet af ____.|asbest|sukker;kartoffelmos;sæbe|Det var almindeligt dengang. Det er farligt
+Super Marios første navn var ____.|Jumpman|Blikkenslager-Joe;Luigi;Overskægsmanden|I Donkey Kong fra 1981
+Pac-Man er delvist inspireret af en ____, der mangler et stykke.|pizza|ost;måne;klokke|Det siger skaberen, Toru Iwatani
+På Island har man nogle gange taget hensyn til ____, når man planlagde veje.|elverfolk|vulkanguder;trolde med kørekort;hvaler|Sten er blevet flyttet efter protester
+På Svalbard, langt mod nord, må man ikke have ____.|kat|hund;cykel;potteplante|For at beskytte fuglene
+Hvert år løber folk ned ad en stejl bakke i England for at fange ____.|en ost|en tønde;en gris;en borgmester|På Cooper’s Hill i Gloucestershire
+I 1992 forbød Singapore salg af ____.|tyggegummi|ketchup;balloner;hatte|For at holde togene rene. Nogle typer er tilladt igen
+Under Anden Verdenskrig fik 32 ____ Dickinmedaljen for tapperhed.|duer|papegøjer;ænder;guldfisk|De fløj hjem med beskeder
+Ifølge sagnet falder kongeriget, hvis ____ forlader Tower i London.|ravnene|løverne;hundene;kattene|Der er altid mindst seks
+Lego kommer af de to ord ____.|leg godt|lille gave;legetøj og godter;lang go|Fra 1930’erne
+>LISTER
+Rekorder|er høyest|Højere|Lavere|meter|byggverk|Burj Khalifa=828;Empire State Building=443;Eiffeltårnet=330;Tårnet med Big Ben=96;The Shard i London=310;Det skæve tårn i Pisa=56;Keopspyramiden=139;CN Tower=553;Shanghai Tower=632;Tv-tårnet i Berlin=368;Space Needle=184;London Eye=135;Petronas Towers=452;Storebæltsbroens pyloner=254;Rådhustårnet i København=106;Rundetaarn=35
+Geografi|er høyest|Højere|Lavere|meter over havet|fjell|Mount Everest=8849;Kilimanjaro=5895;Mont Blanc=4806;Denali=6190;Aconcagua=6961;Fuji=3776;Vesuv=1281;Kebnekaise=2097;Galdhøpiggen=2469;Ben Nevis=1345;Olympen=2918;Uluru=863;Møllehøj=171;Gunnbjørn Fjeld=3694
+Dyr|er raskest|Hurtigere|Langsommere|km/t|dyr|Gepard=110;Løve=80;Hest=70;Elg=56;Elefant=40;Huskat=48;Gris=17;Kæmpeskildpadde=0.3;Mus=13;Flodhest=30;Delfin=37;Vandrefalk i dyk=320
+Dyr|er tyngst|Tungere|Lettere|kg|dyr|Blåhval=150000;Afrikansk elefant=6000;Næsehorn=2300;Giraf=1200;Isbjørn=450;Løve=190;Kejserpingvin=30;Huskat=4.5;Struds=120;Pindsvin=0.8;Mus=0.02;Kænguru=85;Jærv=15
+Geografi|har flest innbyggere|Flere|Færre|millioner|land|Indien=1440;USA=340;Indonesien=280;Nigeria=225;Brasilien=212;Rusland=144;Japan=124;Egypten=114;Tyskland=84;Storbritannien=69;Frankrig=68;Sydafrika=63;Spanien=48;Canada=40;Australien=27;Nederlandene=18;Sverige=10.6;Danmark=6;Norge=5.6;Finland=5.6;New Zealand=5.3;Island=0.39;Monaco=0.04;Pakistan=240;Mexico=130;Italien=59
+Geografi|ligger lengst fra Oslo|Længere væk|Tættere på|km i luftlinje|byer|Malmö=28;Aarhus=157;Hamborg=290;Berlin=355;Oslo=483;Stockholm=522;London=955;Paris=1027;Rom=1535;Athen=2135;New York=6190;Tokyo=8700;Sydney=16050;Reykjavik=2140
+Verdensrommet|er størst|Større|Mindre|km i diameter|himmellegemer|Merkur=4879;Venus=12104;Mars=6779;Jupiter=139820;Saturn=116460;Uranus=50724;Månen=3474;Solen=1391000;Pluto=2377
+Geografi|er lengst|Længere|Kortere|km|elver|Nilen=6650;Donau=2850;Rhinen=1230;Themsen=346;Mississippi=3770;Volga=3530;Seinen=777;Gudenåen=149
+Film og serier|er lengst|Længere|Kortere|minutter|filmer|Titanic=194;Frost=102;Toy Story=81;Avengers: Endgame=181;Barbie=114;Kongen vender tilbage=201;The Dark Knight=152;Shrek=90
+Penger|Hvad kostede mest, da det kom ud|Dyrere|Billigere|dollar|dingser|Første iPhone=499;Første iPod=399;Første PlayStation=299;PlayStation 3=599;Game Boy=90;Nintendo 64=199;Nintendo Wii=249;Sega Saturn=399;3DO=699;Game Boy Color=70
+>HINT
+Blæksprutte,octopus,ottearmet blæksprutte|Jeg har tre hjerter|Mit blod er blåt|Jeg kan skifte farve|Jeg sprøjter med blæk|Jeg har otte arme
+Paris|Jeg er en by med en flod igennem|Jeg har haft sommer-OL tre gange|Par hænger hængelåse på mine broer|Louvre ligger her|Eiffeltårnet står her
+Mikroovn,mikrobølgeovn,mikro|Jeg blev opdaget ved et tilfælde|Smeltet chokolade i en lomme gav nogen idéen|Ting drejer rundt inde i mig|Metal gør mig vred|Jeg varmer dine rester
+Månen,måne|Jeg flytter mig nogle få centimeter længere væk hvert år|Jeg viser dig altid den samme side|Jeg flytter rundt på havet|Tolv mennesker har gået på mig|Jeg er fuld cirka en gang om måneden
+Giraf|Jeg sover meget lidt|Min tunge er mørk og næsten en halv meter lang|Jeg har lige så mange nakkehvirvler som dig|Jeg spiser af trætoppene|Jeg er verdens højeste dyr
+Island|Jeg har næsten ingen skov|Jeg har ingen hær|Jeg ligger på to kontinentalplader|Jeg har varme kilder og vulkaner|Min hovedstad er Reykjavik
+Papirclips,clips,klips|Jeg er lille og lavet af metal|Jeg begyndte som et lige stykke ståltråd|Man trykker på små nulstillingsknapper med mig|Microsoft gav mig øjne|Jeg holder papir sammen
+Solen,sol|Jeg er cirka 4,6 milliarder år gammel|Jeg er mest brint|Alle planeter danser rundt om mig|Jeg er en stjerne|Du må ikke kigge direkte på mig
+Lego,legoklodser,legoklods|Mit navn kommer af to danske ord|Jeg begyndte som trælegetøj|Det gør ondt at træde på mig|Jeg har mine egne forlystelsesparker|Jeg er klodser fra Billund
+Skak|Jeg kommer sandsynligvis fra Indien|Jeg har 32 brikker|Dronningen er stærkest|Jeg slutter tit med et håndtryk|Du vinder mig med mat
+Pingvin|Nogle af os frier med en sten|Jeg er en fugl|Jeg svømmer bedre, end jeg går|Jeg bor ikke på Nordpolen|Jeg ligner en, der har kjole og hvidt på
+Pizza|Jeg spises foldet, i stykker eller med kniv og gaffel|En af mine slags er opkaldt efter en dronning|Ananas på mig skaber ballade|Jeg kommer fra Napoli|Jeg er rund, men ligger i en firkantet æske
+Kaffe,kaffebønner|Jeg er et frø, som folk kalder en bønne|Det siges, at jeg kommer fra Etiopien|Jeg er en busk, en drik og en pause|Jeg holder dig vågen|Jeg serveres sort eller med mælk
+Japan|Jeg består af tusindvis af øer|Jeg har en kejser|Jeg har lyntog|Sushi kommer fra mig|Mit flag er en rød sol
+Regnbue,regnbuen|Ingen er nået frem til min ende|Egentlig er jeg en cirkel|Jeg skal bruge sol og vand|Det siges, at der er guld, hvor jeg ender|Jeg har syv farver
+Leonardo da Vinci,da Vinci,Leonardo|Jeg skrev tit spejlvendt|Jeg tegnede flyvemaskiner|Jeg kom fra Italien|En ninja-skildpadde har mit navn|Jeg malede Mona Lisa
+Vampyr,Dracula|Jeg kan ikke lide hvidløg|Jeg kan ikke ses i spejlet|Jeg skal ofte inviteres indenfor|Jeg sover i en kiste|Jeg drikker blod
+Faldskærm|Leonardo tegnede en tidlig udgave af mig|Jeg pakkes meget omhyggeligt|Jeg er lavet af stof|Jeg bør åbnes i god tid|Du bruger mig, når du springer ud af et fly
+Elevator,elevatoren|Mit liv går op og ned|Folk bliver tavse inde i mig|Jeg har tit et spejl|Jeg har knapper|Alternativet er trappen
+Harry Potter,Harry|Jeg boede under trappen|Jeg taler med slanger|Jeg har en ugle|Jeg har et ar i panden|Jeg går på Hogwarts
+Guld,guldmedalje|Jeg er grundstof nummer 79|Jeg ruster ikke|Min renhed måles i karat|Folk rejste til Klondike for min skyld|Den, der kommer først, får mig
+Støvsuger,robotstøvsuger|Jeg er altid sulten, men aldrig mæt|Katten hader mig|Jeg bor i et skab|Jeg larmer, når jeg spiser|Jeg gør gulvtæppet rent
+Tandlæge,tandlægen|Du kigger op i loftet, når du besøger mig|Jeg stiller spørgsmål, du ikke kan svare på|Jeg har en stol, der kan lægges ned|Jeg har et lille bor|Jeg tjekker dine tænder
+Fjernbetjening,fjernbetjeningen|Jeg forsvinder, når du skal bruge mig|Jeg findes tit i sofaen|Den, der har mig, bestemmer|Jeg skal bruge batterier|Jeg skifter kanal
+Pindsvin|Jeg ruller mig sammen, når jeg er bange|Jeg sover hele vinteren|Jeg er ude om natten|Jeg bliver syg af mælk|Jeg har tusindvis af pigge
+Fodbold,bold|Jeg bliver sparket på arbejdet|Alle løber efter mig|Jeg ender i nettet|Kun én spiller på hvert hold må tage mig i hænderne|Man spiller med mig i 90 minutter
+Anders And,Anders|Jeg har ingen bukser på|Jeg mister tit besindelsen|Min bil har nummer 313|Jeg passer på tre nevøer|Min onkel er stenrig
+Vaskemaskine,vaskemaskinen|Jeg går i ring på arbejdet|Jeg får skylden, når noget forsvinder|Jeg kan godt lide sæbe|Jeg ryster mest til sidst|Dine strømper har været i mig
+Cykel|Jeg har gear, men ingen motor|Jeg kræver balance|Jeg virker ikke, hvis du ikke træder|Tour de France handler om mig|Jeg har to hjul og en ringeklokke
+Snemand,snemanden|Jeg har det bedst, når du fryser|Mine arme er tit af træ|Jeg bliver lavere om foråret|Du kan spise min næse|Jeg er lavet af store snebolde
+Kamera,mobilkamera|Jeg blinker hurtigere end dig|Jeg har en linse, men skal ikke bruge briller|Folk smiler til mig|Jeg bor i din mobil|Jeg tager billeder
+London|Jeg har en bro, som mange kalder noget andet|Jeg har otte kongelige parker|Mit kort over undergrundsbanen er berømt|Jeg har haft sommer-OL tre gange|Big Ben ligger her
+Bi,bier,honningbi|Jeg danser for at vise vej|Jeg har fem øjne|Jeg har en dronning|Jeg er stribet|Jeg laver honning
+Titanic|Jeg var på vej til New York|Mit orkester spillede til det sidste|Jeg havde for få redningsbåde|Jeg blev til en film med Leonardo DiCaprio|Jeg stødte sammen med et isbjerg i 1912
+Tandbørste|Jeg bor på badeværelset|Jeg bør skiftes hver tredje måned|Jeg har børstehår|Du bruger mig i to minutter|Jeg holder dine tænder rene
+Egypten|Det meste af mig er sand|Mine katte blev tilbedt|Min skrift var billeder|Nilen løber gennem mig|Jeg har pyramider
+Paraply|Jeg bliver tit glemt i bussen|Vinden kan vende vrangen ud på mig|Jeg har mange arme af metal|Det siges at bringe uheld at åbne mig indendørs|Jeg holder dig tør
+Sommerfugl|Jeg smager med fødderne|Jeg var noget helt andet, da jeg var ung|Jeg har boet i en puppe|Jeg kan være i maven, når du er nervøs|Jeg har farvestrålende vinger
+Matador|Jeg er både et spil og en tv-serie|Jeg har et fængsel, man kan betale sig ud af|Du får penge, når du passerer start|Jeg har huse, hoteller og prøv lykken-kort|Alle vil have Rådhuspladsen
+Drage,dragen|Jeg findes kun i eventyr, men kan også flyves med i en snor|Jeg vogter tit på guld|Jeg er med i den kinesiske dyrekreds|Jeg er på Wales’ flag|Jeg spyr ild
+Kartoffel|Jeg kommer fra Sydamerika|Jeg har øjne, men kan ikke se|Da jeg slog fejl, blev der hungersnød i Irland|Man kan bage, koge eller mose mig|Jeg bliver til pommes frites og chips
+Høne,høns,kylling|Jeg har vinger, men flyver dårligt|Jeg er i familie med dinosaurerne|Jeg bor i et hus med siddepinde|Min mand galer|Jeg lægger æg
+Nøgle,nøgler|Jeg er væk, når du har travlt|Jeg har tænder, men bider ikke|Jeg skal bruges til at knække en kode|Jeg hænger tit på en ring|Jeg låser døren op
+Vulkan|Jeg kan sove i hundredvis af år|Jeg kan stoppe flytrafikken|Jeg ødelagde Pompeji|Jeg har et krater|Jeg spyr lava
+Sherlock Holmes,Sherlock,Holmes|Jeg spiller violin|Min bror hedder Mycroft|Jeg har en ven, der er læge|Jeg bor på Baker Street 221B|Jeg er en berømt detektiv
+Kænguru|Jeg har svært ved at gå baglæns|Jeg bokser|Jeg er på et statsvåben|Jeg kommer fra Australien|Jeg bærer ungen i en pung
+Juletræ,juletræet,grantræ|Jeg blev populær i Danmark i 1800-tallet|Jeg drysser på gulvet|I danser rundt om mig|Jeg har en stjerne i toppen|Der ligger gaver under mig
+H.C. Andersen,Andersen,Hans Christian Andersen|Jeg rejste med et reb i kufferten af frygt for brand|Jeg klippede i papir|Jeg blev født i Odense|Jeg skrev om en ælling|Jeg skrev Den lille havfrue
+Olsen-banden,Olsenbanden|Vi har altid en plan|Vores chef kommer tit i fængsel|Vi er tre mand og en Yvonne|En af os har altid en cigar|Kjeld og Benny er med
+>FELLES
+Merkur,Mars,Jupiter,Venus|Planeter opkaldt efter romerske guder
+Poul,Anker,Helle,Mette|Fornavne på danske statsministre
+Klaver,Guitar,Harpe,Violin|Instrumenter med strenge|Ja, også klaveret
+Krydsord,Sudoku,Gåde,Puslespil|Ting, man løser
+Mayflower,Titanic,Vasa,Santa María|Berømte skibe
+London,Paris,Rom,Athen|Byer, der har haft sommer-OL
+Skak,Ludo,Dam,Matador|Brætspil
+Pizza,Mønt,Lagkage,Ur|Ting, der tit er runde
+Ballon,Dæk,Lunger,Fodbold|Ting, man fylder med luft
+Kartoffel,Gulerod,Rødbede,Løg|Mad, der vokser under jorden
+Sne,Regn,Hagl,Dug|Vand i forskellige former
+Konge,Dronning,Løber,Bonde|Skakbrikker
+Rip,Rap,Rup,Andersine|Ænder i Andeby
+Dommer,Nævning,Vidne,Anklager|Roller i en retssal
+Thor,Odin,Frigg,Tyr|Guder, der har lagt navn til ugedage|Torsdag, onsdag, fredag og tirsdag
+Mars,Snickers,Twix,Bounty|Chokoladebarer
+Gul,Rød,Grøn,Blå|Farver i de olympiske ringe|Den femte er sort
+Blyant,Papir,Viskelæder,Lineal|Ting i en skoletaske
+Rembrandt,Picasso,Munch,Monet|Malere
+Ross,Joey,Monica,Phoebe|Figurer i Venner
+Ringo,Paul,John,George|The Beatles
+Slalom,Skiskydning,Skihop,Langrend|Sportsgrene på ski
+Vanilje,Jordbær,Pistacie,Chokolade|Issmage
+Løven,Vægten,Tvillingerne,Fiskene|Stjernetegn
+Ruder,Klør,Spar,Hjerter|Kulører i et kortspil
+Danmark,Sverige,Norge,Spanien|Lande med en konge|Skrevet i 2026
+Sne,Sukker,Salt,Mælk|Ting, der er hvide
+Kam,Sav,Lynlås,Krokodille|Ting med tænder
+Zebra,Tiger,Stregkode,Hveps|Ting med striber
+Løg,Lagkage,Jorden,Lasagne|Ting med lag
+Kniv,Gaffel,Ske,Grydeske|Redskaber til mad
+Kylling,Lam,Kalv,Føl|Dyreunger
+Nål,Kartoffel,Orkan,Terning|Ting med et øje eller flere
+Dumpe,Prosit,Lystig,Gnavpot|Snehvides dværge
+Java,Python,Ruby,Swift|Programmeringssprog
+Cheddar,Brie,Feta,Gouda|Oste
+Ahorn,Eg,Birk,Ask|Træer
+Tango,Salsa,Vals,Foxtrot|Danse
+Ankel,Albue,Knæ,Skulder|Led i kroppen
+Benny,Björn,Agnetha,Anni-Frid|ABBA
+Fyn,Bornholm,Lolland,Samsø|Danske øer
+Hindbærsnitte,Kanelsnegl,Fastelavnsbolle,Brunsviger|Dansk bagværk
+Mariehøne,Humlebi,Myre,Guldsmed|Insekter
+Egon,Benny,Kjeld,Yvonne|Figurer i Olsen-banden
+>QUIZ
+#Geografi
+1|Hvad er verdens største hav?|Stillehavet|Atlanterhavet;Det Indiske Ocean;Det Arktiske Ocean
+1|I hvilken verdensdel ligger det meste af Egypten?|Afrika|Asien;Europa;Sydamerika
+1|Hvilket land har det største areal i verden?|Rusland|Canada;Kina;USA
+1|Hvilken flod løber gennem London?|Themsen|Seinen;Rhinen;Donau
+1|Hvad er verdens mindste land?|Vatikanstaten|Monaco;San Marino;Malta
+1|Hvad er Danmarks længste å?|Gudenåen|Skjern Å;Susåen;Odense Å
+2|Hvad er Danmarks største sø?|Arresø|Esrum Sø;Furesøen;Mossø
+2|Hvad er Europas længste flod?|Volga|Donau;Rhinen;Loire
+2|Hvilken ørken dækker store dele af Nordafrika?|Sahara|Gobi;Kalahari;Atacama
+2|Hvilket stræde adskiller Spanien fra Marokko?|Gibraltarstrædet|Bosporus;Hormuzstrædet;Beringstrædet
+2|Hvilken bjergkæde adskiller Spanien fra Frankrig?|Pyrenæerne|Alperne;Appenninerne;Karpaterne
+2|Hvad er verdens største ø?|Grønland|Madagaskar;Borneo;Storbritannien
+2|Hvilken kanal går mellem Middelhavet og Det Røde Hav?|Suezkanalen|Panamakanalen;Kielerkanalen;Korinthkanalen
+2|Hvad hedder den nordligste by i Danmark?|Skagen|Frederikshavn;Hirtshals;Thisted
+3|Hvad er verdens dybeste sø?|Bajkalsøen|Loch Ness;Lake Superior;Det Kaspiske Hav
+3|Hvilket land har verdens længste kyst?|Canada|Australien;Indonesien;Norge
+3|Hvad er det eneste land, der grænser op til Portugal?|Spanien|Frankrig;Marokko;Andorra
+3|Hvilke to lande i Sydamerika har ingen kyst?|Bolivia og Paraguay|Peru og Uruguay;Chile og Ecuador;Colombia og Guyana
+4|Hvad er Sydamerikas højeste bjerg?|Aconcagua|Chimborazo;Cotopaxi;Fitz Roy
+#Dyr
+1|Hvor mange ben har en edderkop?|Otte|Seks;Ti;Fire
+1|Hvad er verdens højeste dyr?|Giraffen|Elefanten;Strudsen;Kamelen
+1|Hvad er verdens største dyr?|Blåhvalen|Elefanten;Kaskelotten;Hvalhajen
+1|Hvad spiser pandaer mest af?|Bambus|Fisk;Græs;Bær
+1|Hvilket dyr bygger dæmninger?|Bæveren|Odderen;Grævlingen;Muldvarpen
+2|Hvilken fugl kan flyve baglæns?|Kolibrien|Svalen;Isfuglen;Rødhalsen
+2|Hvilket pattedyr kan rigtigt flyve?|Flagermusen|Flyveegernet;Lemuren;Odderen
+2|Hvilke pattedyr lægger æg?|Næbdyret og myrepindsvinet|Koalaen og vombatten;Flagermusen og muldvarpen;Sælen og hvalrossen
+2|Hvilket stort kattedyr kan spinde, men ikke brøle?|Geparden|Løven;Tigeren;Jaguaren
+2|Hvor mange hjerter har en blæksprutte?|Tre|Ét;To;Otte
+2|Hvilket landdyr er drægtigt længst?|Elefanten|Giraffen;Næsehornet;Hesten
+2|Hvad spiser et rovdyr mest?|Kød|Planter;Svampe;Frø
+2|Hvilken pingvin er størst?|Kejserpingvinen|Kongepingvinen;Æselpingvinen;Klippepingvinen
+2|Hvad er Danmarks nationalfugl?|Knopsvanen|Lærken;Storken;Solsorten
+3|Hvilket af disse dyr bider hårdest?|Saltvandskrokodillen|Løven;Hyænen;Grizzlybjørnen
+#Mat og drikke
+1|Hvilken frugt laver man vin af?|Druer|Æbler;Blommer;Kirsebær
+1|Hvad er hummus lavet af?|Kikærter|Linser;Ærter;Hvide bønner
+1|Hvilken nød er der i marcipan?|Mandel|Valnød;Hasselnød;Cashewnød
+1|Hvad kalder man en tørret drue?|Rosin|Sveske;Daddel;Figen
+1|Hvad er Danmarks nationalret?|Stegt flæsk med persillesovs|Frikadeller;Smørrebrød;Hakkebøf
+2|Hvilket krydderi er dyrest per kilo?|Safran|Vanilje;Kardemomme;Kanel
+2|Hvilket land dyrker mest kaffe?|Brasilien|Colombia;Etiopien;Italien
+2|Hvad får brød til at hæve?|Gær|Salt;Sukker;Smør
+2|Hvilken spiritus er der i en mojito?|Rom|Gin;Vodka;Tequila
+2|Hvilken drik laves af blå agave?|Tequila|Rom;Whisky;Gin
+2|Hvad er calamari?|Blæksprutte|Rejer;Muslinger;Krabbe
+2|Hvad hedder den grønne pasta til sushi?|Wasabi|Pesto;Guacamole;Tapenade
+2|Hvad er der på et dyrlægens natmad?|Leverpostej, salt kød og sky|Rejer og mayonnaise;Sild og løg;Ost og peberfrugt
+2|Hvad drikker mange danskere til julefrokosten sammen med øllen?|Snaps|Portvin;Rom;Sake
+3|Hvilken frugt har kernerne på ydersiden?|Jordbærret|Hindbærret;Kiwien;Figenen
+3|Hvad betyder ”al dente”?|Til tanden|Meget varm;Med ost;Gennemkogt
+3|Hvilket vitamin manglede søfolk, der fik skørbug?|C-vitamin|A-vitamin;D-vitamin;B12
+#Film og serier
+1|Hvad hedder caféen i Venner?|Central Perk|Monk’s;Café Nervosa;MacLaren’s
+1|Hvad hedder cowboyen i Toy Story?|Woody|Buzz;Rex;Andy
+1|Hvilken skole går Harry Potter på?|Hogwarts|Durmstrang;Beauxbatons;Nevermore
+1|Hvilken farve har smølferne?|Blå|Grøn;Gul;Lilla
+2|Hvilken film fik elleve Oscars i 2004?|Kongen vender tilbage|Gladiator;Avatar;Titanic
+2|Hvilket nummer har James Bond?|007|006;009;077
+2|I hvilken film siger nogen ”I’ll be back”?|The Terminator|RoboCop;Predator;Die Hard
+2|I hvilken film siger nogen ”Here’s looking at you, kid”?|Casablanca|Borte med blæsten;Citizen Kane;Psycho
+2|Hvem lavede musikken til Star Wars, Dødens gab og Jurassic Park?|John Williams|Hans Zimmer;Ennio Morricone;Danny Elfman
+2|I hvilken by bor familien Simpson?|Springfield|Quahog;South Park;Bedrock
+2|Hvad hedder hobbitten, der bærer ringen?|Frodo|Sam;Pippin;Merry
+2|Hvem spillede James Bond i Casino Royale (2006)?|Daniel Craig|Pierce Brosnan;Timothy Dalton;Roger Moore
+2|Hvilken bil er tidsmaskine i Tilbage til fremtiden?|En DeLorean|En Mustang;En Corvette;En Porsche
+2|Hvem spillede Egon Olsen?|Ove Sprogøe|Morten Grunwald;Poul Bundgaard;Dirch Passer
+2|Hvilken dansk film om druk vandt en Oscar i 2021?|Druk|Jagten;Hævnen;Under sandet
+2|Hvem spillede skurken Le Chiffre i Casino Royale?|Mads Mikkelsen|Nikolaj Coster-Waldau;Nikolaj Lie Kaas;Ulrich Thomsen
+3|Hvilken film var den første på et andet sprog end engelsk, der vandt en Oscar for bedste film?|Parasite|Livet er smukt;Den fabelagtige Amélie fra Montmartre;Roma
+3|Hvem var den første James Bond i biografen?|Sean Connery|Roger Moore;George Lazenby;David Niven
+3|Hvilken film af Hitchcock har en berømt brusescene?|Psycho|Vertigo;Skjulte øjne;Fuglene
+#Musikk
+1|Hvor mange var der i The Beatles?|Fire|Tre;Fem;Seks
+1|Hvilket band sang Freddie Mercury i?|Queen|Genesis;Pink Floyd;The Who
+1|Hvem bliver kaldt poppens konge?|Michael Jackson|Elvis Presley;Prince;Justin Bieber
+1|Hvilket instrument har sorte og hvide tangenter?|Klaver|Guitar;Violin;Fløjte
+2|Fra hvilken by kom The Beatles?|Liverpool|Manchester;London;Birmingham
+2|Hvor mange strenge har en violin?|Fire|Fem;Seks;Tre
+2|Hvem skrev De fire årstider?|Vivaldi|Bach;Mozart;Beethoven
+2|Hvilken komponist blev døv, men skrev videre?|Beethoven|Mozart;Chopin;Händel
+2|Hvad betyder ”forte” i musik?|Kraftigt|Svagt;Hurtigt;Langsomt
+2|Hvilken turné med Taylor Swift slog rekorder i 2023 og 2024?|The Eras Tour|The Reputation Tour;The Red Tour;The Midnights Tour
+2|Hvilken sanger kaldte sig Ziggy Stardust?|David Bowie|Marc Bolan;Elton John;Iggy Pop
+2|Hvilket band er danske Lars Ulrich trommeslager i?|Metallica|Volbeat;Aqua;D-A-D
+2|Hvilket dansk band lavede ”Barbie Girl”?|Aqua|Toy-Box;Infernal;Me & My
+2|Hvem sang ”7 Years”?|Lukas Graham|Christopher;MØ;Rasmus Seebach
+3|Hvad hedder Elvis Presleys hjem i Memphis?|Graceland|Neverland;Paisley Park;Sun House
+3|Hvad kalder man den højeste kvindestemme?|Sopran|Alt;Mezzosopran;Tenor
+#Sport
+1|Hvor mange ringe er der på det olympiske flag?|Fem|Fire;Seks;Syv
+1|Hvilken farve har førertrøjen i Tour de France?|Gul|Grøn;Rød;Hvid
+1|Hvilken stor tennisturnering spilles på græs?|Wimbledon|French Open;US Open;Australian Open
+2|Hvilken stor tennisturnering spilles på grus?|French Open|Wimbledon;US Open;Australian Open
+2|Hvad hedder det, når man klarer et golfhul i ét slag under par?|Birdie|Eagle;Bogey;Albatros
+2|Hvad kalder man tre strikes i træk i bowling?|Turkey|Hattrick;Triple;Spare
+2|Hvor mange discipliner er der i tikamp?|Ti|Syv;Otte;Tolv
+2|Hvad hedder stillingen 40-40 i tennis?|Deuce|Love;Advantage;Sætbold
+2|I hvilken sport spiller man om Ryder Cup?|Golf|Sejlsport;Tennis;Roning
+2|Hvilken dansker vandt Tour de France i 2022 og 2023?|Jonas Vingegaard|Bjarne Riis;Mads Pedersen;Michael Rasmussen
+2|Hvilken sport er Viktor Axelsen kendt for?|Badminton|Bordtennis;Svømning;Håndbold
+2|Hvilken dansk tennisspiller vandt Australian Open i 2018?|Caroline Wozniacki|Clara Tauson;Tine Scheuer-Larsen;Holger Rune
+2|Hvilken sport spiller Mikkel Hansen?|Håndbold|Fodbold;Ishockey;Basketball
+3|Hvem løb først en engelsk mil på under fire minutter?|Roger Bannister|Sebastian Coe;Gunder Hägg;Jesse Owens
+3|Hvor lang er et olympisk svømmebassin?|50 meter|25 meter;75 meter;100 meter
+#Historie
+1|Hvilket skib sank efter at have ramt et isbjerg i 1912?|Titanic|Lusitania;Vasa;Bismarck
+1|Hvem gik først på månen?|Neil Armstrong|Buzz Aldrin;Jurij Gagarin;Michael Collins
+1|Hvilket folk byggede pyramiderne i Giza?|Egypterne|Romerne;Grækerne;Aztekerne
+1|Hvilken mur faldt i 1989?|Berlinmuren|Hadrians mur;Den Kinesiske Mur;Grædemuren
+2|Hvilken konge havde seks koner?|Henrik 8.|Karl 1.;Richard 3.;Georg 3.
+2|Hvilken romersk by blev begravet af Vesuv i år 79?|Pompeji|Ostia;Karthago;Ravenna
+2|I hvilken by blev John F. Kennedy skudt?|Dallas|Chicago;Washington, D.C.;Miami
+2|Hvilken berømt egyptisk dronning havde et forhold til Julius Cæsar?|Kleopatra|Nefertiti;Hatshepsut;Isis
+2|Hvor blev Napoleon besejret for sidste gang i 1815?|Waterloo|Trafalgar;Austerlitz;Leipzig
+2|Hvad kalder man pesten i 1300-tallet?|Den Sorte Død|Den spanske syge;Rød feber;Kolera
+2|Hvilket land gav USA Frihedsgudinden?|Frankrig|Storbritannien;Italien;Tyskland
+2|Hvilken konge skrev, at han kristnede danerne, på Jellingstenen?|Harald Blåtand|Gorm den Gamle;Svend Tveskæg;Knud den Store
+2|Hvilken dansk konge lod Rundetaarn bygge?|Christian 4.|Frederik 3.;Christian 7.;Valdemar Atterdag
+2|Hvad fik Danmark den 5. juni 1849?|Grundloven|Dannebrog;Kronen som mønt;Jernbanen
+3|Hvad hed den første satellit?|Sputnik|Explorer;Vostok;Lajka
+3|På hvilken ø døde Napoleon?|Sankt Helena|Elba;Korsika;Malta
+3|Hvem gik over Alperne med elefanter?|Hannibal|Alexander den Store;Attila;Spartacus
+3|Hvilken læge styrede Danmark for Christian 7. og blev henrettet?|Struensee|Griffenfeld;Bernstorff;Guldberg
+#Teknologi
+1|Hvilket firma laver iPhone?|Apple|Samsung;Google;Nokia
+1|Hvad hedder tegnet @ på dansk?|Snabel-a|Kattehale;Stjerne;Havelåge
+2|Hvad hedder Apples stemmeassistent?|Siri|Alexa;Cortana;Bixby
+2|Hvem opfandt World Wide Web?|Tim Berners-Lee|Bill Gates;Steve Jobs;Alan Turing
+2|Hvor mange bit er en byte?|Otte|Fire;Ti;Seksten
+2|Hvad kalder man computerens hjerne?|Processoren|Harddisken;Skærmen;Tastaturet
+2|Hvilket firma laver Windows?|Microsoft|Apple;IBM;Google
+2|Hvad vil den, der sender en phishingmail?|Lokke oplysninger ud af dig|Sælge fisk;Gøre computeren hurtigere;Rydde op i indbakken
+2|Hvilken app med korte videoer kommer fra ByteDance?|TikTok|Vine;Twitch;Snapchat
+2|Hvilken skakcomputer slog Garri Kasparov i 1997?|Deep Blue|HAL;Watson;AlphaGo
+2|Hvad hedder OpenAI’s kendte chatbot?|ChatGPT|Siri;Clippy;Watson
+3|Hvad handler Moores lov om?|Antallet af transistorer på en chip|Lysets hastighed;Batteritid;Prisen på internet
+3|Hvilket talsystem bruger computere grundlæggende?|Det binære|Titalssystemet;Det hexadecimale;Romertal
+#Kroppen
+1|Hvilket organ pumper blodet rundt?|Hjertet|Leveren;Lungerne;Nyrerne
+1|Hvad trækker vi vejret med?|Lungerne|Leveren;Maven;Nyrerne
+2|Hvad er kroppens største organ?|Huden|Leveren;Hjernen;Lungerne
+2|Hvad er kroppens længste knogle?|Lårbenet|Skinnebenet;Rygsøjlen;Overarmsknoglen
+2|Hvilke organer renser blodet og laver urin?|Nyrerne|Hjertet og leveren;Milten og maven;Lungerne
+2|Hvad hedder den farvede del af øjet?|Iris|Pupillen;Nethinden;Linsen
+2|Hvad transporterer ilt i blodet?|Røde blodlegemer|Hvide blodlegemer;Blodplader;Plasma
+2|Hvilket vitamin danner huden i sollys?|D-vitamin|C-vitamin;A-vitamin;K-vitamin
+2|Hvad er kroppens hårdeste stof?|Tandemaljen|Knoglen;Neglene;Brusken
+2|Hvor mange kamre har hjertet i alt, for- og hjertekamre?|Fire|To;Tre;Fem
+2|Hvilket hormon styrer blodsukkeret?|Insulin|Adrenalin;Melatonin;Østrogen
+3|Hvor mange par kromosomer har et menneske som regel?|23|21;46;32
+3|Hvilken blodtype kan man som regel give til hvem som helst i en nødsituation?|0 negativ|AB positiv;A positiv;B negativ
+3|Hvad hedder kroppens mindste knogle?|Stigbøjlen|Hammeren;Ambolten;Halebenet
+#Språk
+1|Hvilket bogstav er det mest almindelige på dansk?|E|A;N;R
+2|Hvad kalder man et ord, der er ens baglæns, som ”Anna”?|Palindrom|Synonym;Anagram;Akronym
+2|Hvad kalder man to ord, der betyder det samme?|Synonymer|Antonymer;Homonymer;Akronymer
+2|Hvad kalder man ord, der betyder det modsatte?|Antonymer|Synonymer;Anagrammer;Adverbier
+2|Hvilket sprog har flest, der taler det som modersmål?|Mandarin|Engelsk;Spansk;Hindi
+2|Hvilket sprog taler man i Brasilien?|Portugisisk|Spansk;Brasiliansk;Fransk
+2|Hvilken sprogfamilie hører dansk til?|Den germanske|Den romanske;Den slaviske;Den keltiske
+2|Hvilket sprog skrives fra højre mod venstre?|Arabisk|Græsk;Russisk;Tyrkisk
+2|Hvilket alfabet bruger man på russisk?|Det kyrilliske|Det latinske;Det græske;Det arabiske
+2|Hvor kommer ordet ”alfabet” fra?|De to første græske bogstaver|Byen Alfa;En romersk gud;En nordisk konge
+2|Hvor meget er et ”døgn”?|24 timer|12 timer;En uge;En nat
+3|Hvad kalder man læren om ords oprindelse?|Etymologi|Entomologi;Fonologi;Økologi
+3|Hvad er ord som ”bang” og ”muh” eksempler på?|Onomatopoietika|Bogstavrim;Metaforer;Palindromer
+3|Hvad er ”halvtreds” en forkortelse af?|Halvtredsindstyve|Halv tres;Halvtredive;Halvfemtreds
+#Norge
+1|Hvilke fem lande regnes som regel til Norden?|Danmark, Norge, Sverige, Finland og Island|Danmark, Norge, Sverige, Tyskland og Polen;Danmark, Norge, Finland, Estland og Letland;Danmark, Island, Irland, Skotland og Norge
+1|Hvad kan man se på himlen i nord på mørke vinternætter?|Nordlys|Sydkorset;Midnatssol;En grøn måne
+2|Hvad er brunost fra Norge?|En sød ost af valle|En røget pølse;En mørk chokolade;Et tyndt brød
+2|Hvad betyder det svenske ord ”lagom”?|Tilpas|Loven;Langsomt;Lækkert
+2|Hvilket finsk ord betyder stædig styrke?|Sisu|Sauna;Kalsarikännit;Hygge
+2|Hvad er midnatssolen?|Når solen ikke går ned om sommeren|En lampe i Oslo;En svensk drik;En vinterfest
+2|Hvilke to nordiske lande er ikke med i EU?|Norge og Island|Danmark og Finland;Norge og Danmark;Finland og Island
+2|Hvad ender islandske efternavne ofte på?|-son eller -dóttir|-ski eller -ska;-ez;-opoulos
+2|Hvilken pris bliver uddelt i Oslo hver december?|Nobels fredspris|Nobelprisen i fysik;Bookerprisen;Polarprisen
+2|Hvilken bro går mellem København og Malmö?|Øresundsbroen|Storebæltsbroen;Svinesundsbroen;Lillebæltsbroen
+2|Hvad hedder Grønlands hovedstad?|Nuuk|Sisimiut;Ilulissat;Tórshavn
+2|Hvad hedder Færøernes hovedstad?|Tórshavn|Klaksvík;Nuuk;Reykjavik
+3|Hvem krydsede Stillehavet på flåden Kon-Tiki?|Thor Heyerdahl|Roald Amundsen;Fridtjof Nansen;Leif Eriksson
+3|Hvad hedder Islands parlament?|Altinget|Stortinget;Folketinget;Riksdagen
+#Rart
+2|Hvad endte en canadier med at bytte sig til, da han startede med en rød papirclips?|Et hus|Et fly;En væddeløbshest;En ø
+2|Hvad kalder man Loch Ness-uhyret?|Nessie|Lochy;Monty;Nora
+2|Hvad betalte folk i England før i tiden en ”knocker-up” for?|At vække dem om morgenen|At reparere døre;At sælge dørhamre;At spille trommer
+2|Hvilket land har et museum om penisser?|Island|Frankrig;Egypten;Brasilien
+2|Hvilket dyr var det første i kredsløb om jorden?|En hund|En abe;En kat;En mus
+2|Hvad er der på Disgusting Food Museum i Malmö?|Ulækker mad|Ødelagte paraplyer;Gamle tænder;Ulige sokker
+3|Hvad kalder man duften efter regn?|Petrichor|Ozonia;Pluviora;Terranol
+3|Hvad kalder man fordybningen mellem næsen og overlæben?|Filtrum|Glabella;Tandspalte;Lunula
+#Lov og rett
+1|Hvem leder en retssag?|Dommeren|Viceværten;Anklageren;Vidnet
+1|Hvad skal et vidne sige i retten?|Sandheden|En vittighed;Kun sit navn;Hele sin livshistorie
+1|Hvad slår dommeren med i amerikanske film?|En hammer|En klokke;Et scepter;En lineal
+2|Hvad kalder man den, der er anklaget i en straffesag?|Den tiltalte|Anklageren;Nævningen;Forurettede
+2|Hvad er et alibi?|Bevis for, at man var et andet sted|En tilståelse;En bøde;Et hemmeligt vidne
+2|Hvad er mened?|At lyve under ed|At stjæle en bil;At smadre et vindue;At nægte at betale
+2|Hvad er mandatsvig?|At misbruge en stilling til at handle for andre|At lyve om sin alder;At stjæle tøj;At køre uden kørekort
+2|Hvad holder fru Justitia i hånden ud over et sværd?|En vægt|En krone;En fakkel;En nøgle
+2|Hvad har hun ofte for øjnene?|Et bind|Briller;Et slør;En maske
+2|Hvad hedder Danmarks øverste domstol?|Højesteret|Landsretten;Byretten;Folketinget
+2|Hvad kalder man det at lave falske penge?|Falskmøntneri|Underslæb;Smugleri;Bestikkelse
+2|Hvor starter de fleste straffesager i Danmark?|I byretten|I landsretten;I Højesteret;I Folketinget
+3|Hvilken gangster blev taget for skatteunddragelse?|Al Capone|John Dillinger;Bugsy Siegel;Lucky Luciano
+3|I hvilken by ligger Den Internationale Domstol?|Haag|Genève;Strasbourg;Bruxelles
+#Verdensrommet
+1|Hvad hedder den galakse, vi bor i?|Mælkevejen|Andromeda;Karlsvognen;Orion
+1|Hvad er solen?|En stjerne|En planet;En måne;En komet
+1|Hvor mange planeter er der i solsystemet?|Otte|Syv;Ni;Ti
+2|Hvilket himmellegeme blev til en dværgplanet i 2006?|Pluto|Merkur;Mars;Neptun
+2|Hvem var det første menneske i rummet?|Jurij Gagarin|Neil Armstrong;Valentina Teresjkova;Alan Shepard
+2|Hvem var den første kvinde i rummet?|Valentina Teresjkova|Sally Ride;Helen Sharman;Mae Jemison
+2|Hvad hed det program, der sendte mennesker til månen?|Apollo|Gemini;Mercury;Artemis
+2|Hvad peger en komets hale altid væk fra?|Solen|Jorden;Månen;Jupiter
+2|Hvad er et stjerneskud egentlig?|Støv eller sten, der brænder op i atmosfæren|En stjerne, der falder;En satellit;En planet
+2|Hvilket rumteleskop blev sendt op i 1990?|Hubble|Kepler;Webb;Galileo
+2|Hvem var den første dansker i rummet?|Andreas Mogensen|Christer Fuglesang;Peter Madsen;Tycho Brahe
+2|Hvad holder planeterne i bane om solen?|Tyngdekraften|Magnetisme;Vinden;Lyset
+3|Hvilken stjerne ligger nærmest solsystemet?|Proxima Centauri|Sirius;Nordstjernen;Betelgeuse
+3|Hvor længe er rumstationen ISS om at nå rundt om jorden, cirka?|90 minutter|12 timer;24 timer;10 minutter
+3|Hvilken planet har det korteste døgn?|Jupiter|Merkur;Jorden;Venus
+#Gåter
+1|Hvad skal man slå i stykker, før man kan bruge det?|Et æg|En dør;Et løfte;En flaske
+1|Hvad har visere, men kan ikke vise vej?|Et ur|Et kort;En guide;Et skilt
+1|Hvad bliver vådere, jo mere det tørrer?|Et håndklæde|Solen;En hårtørrer;En flod
+1|Hvad går op, men aldrig ned?|Din alder|En elevator;En ballon;Temperaturen
+1|Hvad har en hals, men intet hoved?|En flaske|En giraf;En slange;En skjorteknap
+1|Hvad kan du få, men ikke kaste tilbage?|En forkølelse|En bold;En fisk;En frisbee
+1|Hvad har et øje, men kan ikke se?|En nål|En pirat;En ugle;Et kamera
+2|Hvad bliver større, jo mere man tager væk?|Et hul|En kage;En gæld;En skygge
+2|Hvad rejser jorden rundt, men bliver i sit hjørne?|Et frimærke|En pilot;En globus;En edderkop
+2|Hvad er dit, men bruges mest af andre?|Dit navn|Din mobil;Din bil;Din seng
+2|Hvad har mange tænder, men kan ikke bide?|En kam|En haj;En tandlæge;En zebra
+2|Hvad er fuldt af huller, men holder alligevel på vand?|En svamp|En si;En strømpe;Et net
+2|Jeg har byer, men ingen huse, og floder, men intet vand. Hvad er jeg?|Et kort|En film;En ørken;En drøm
+2|Jo flere du tager, jo flere efterlader du. Hvad er det?|Fodspor|Fotos;Småkager;Minder
+2|Hvis du siger mit navn, er jeg væk. Hvad er jeg?|Stilheden|Et spøgelse;En hemmelighed;Et ekko
+3|En mand skubber sin bil hen til et hotel og mister alle sine penge. Hvad er der sket?|Han spiller Matador|Han blev røvet;Bilen gik i stykker;Han sover
+3|Hvilken måned har 28 dage?|Alle|Kun februar;Ingen;April
+3|En bonde har 17 får, og alle på nær ni løber væk. Hvor mange er der tilbage?|Ni|Otte;17;Ingen
+#90- og 2000-tallet
+1|Hvad hed det digitale kæledyr, man skulle fodre?|Tamagotchi|Furby;Pokémon;Nintendog
+1|Hvilken mobil var kendt for at være umulig at ødelægge og for spillet Snake?|Nokia 3310|iPhone 3G;BlackBerry;Motorola Razr
+2|Hvilket lodne legetøj lærte sig at tale i 1998?|Furby|Tamagotchi;Teletubby;Gizmo
+2|På hvilket program chattede man efter skole og sendte et ”buzz”?|MSN Messenger|Skype;ICQ;WhatsApp
+2|Hvilken fildelingstjeneste irriterede musikbranchen fra 1999?|Napster|Spotify;iTunes;Shazam
+2|Hvad hed det klonede får fra Skotland?|Dolly|Molly;Polly;Shaun
+2|Hvad skulle man spole tilbage, før man afleverede den i butikken?|En VHS-film|En dvd;Et computerspil;En cd
+2|Hvilken dans gjorde Los del Río kendt?|Macarena|Lambada;Ketchup Song;Saturday Night
+2|Hvilket boyband forlod Robbie Williams i 1995?|Take That|Boyzone;Westlife;East 17
+2|Hvilken konsol med bevægelsesstyring kom fra Nintendo i 2006?|Wii|GameCube;Switch;DS
+2|Hvilken irriterende ringetone blev et kæmpehit i 2005?|Crazy Frog|Kermit;Schnappi;Hamsterdansen
+2|På hvilken dansk side havde unge i 00’erne profil og gæstebog?|Arto|Facebook;Boomtown;Jubii
+#Norsk TV
+1|Hvad hedder den gule svamp under havet?|Svampebob Firkant|Patrick;Blæksprutte;Hr. Krabs
+1|Hvad drejer sig, når en dommer i The Voice kan lide en stemme?|Stolen|Mikrofonen;Scenen;Lampen
+2|Hvad hedder familien Simpsons nabo Ned til efternavn?|Flanders|Hibbert;Burns;Wiggum
+2|Hvilken serie handler om en trone af sværd?|Game of Thrones|Vikings;The Witcher;The Last Kingdom
+2|Hvem er fortællerstemme i mange af BBC’s naturprogrammer?|David Attenborough|Brian Cox;Bear Grylls;Steve Irwin
+2|Hvad hedder bankdirektøren i Matador?|Hans Christian Varnæs|Mads Skjern;Kristen Skjern;Oluf Larsen
+2|I hvilken by foregår Matador?|Korsbæk|Skjern;Ribe;Andeby
+2|Hvilken serie handler om Birgitte Nyborg, der bliver statsminister?|Borgen|Forbrydelsen;Broen;Klovn
+2|Hvem spiller sammen med Casper Christensen i Klovn?|Frank Hvam|Mick Øgendahl;Lars Hjortshøj;Anders Matthesen
+2|Hvad er efterforsker Sarah Lund kendt for at have på?|En islandsk sweater|En gul regnfrakke;En læderjakke;En kasket
+2|I hvilket program dyster hobbybagere i et telt?|Den store bagedyst|MasterChef;Hammerslag;X Factor
+3|I hvilken by foregår serien The Wire?|Baltimore|Boston;Detroit;Chicago
+#Rekorder
+1|Hvad er verdens højeste bjerg over havet?|Mount Everest|K2;Kilimanjaro;Mont Blanc
+1|Hvad er verdens hurtigste landdyr?|Geparden|Løven;Hesten;Mynden
+2|Hvad er verdens højeste bygning i 2025?|Burj Khalifa|Shanghai Tower;One World Trade Center;Taipei 101
+2|Hvad er verdens største varme ørken?|Sahara|Gobi;Den Arabiske Ørken;Kalahari
+2|Hvem har vundet flest OL-medaljer?|Michael Phelps|Usain Bolt;Larisa Latynina;Carl Lewis
+2|Hvad er verdens største fugl?|Strudsen|Emuen;Kondoren;Albatrossen
+2|Hvad er verdens mindste fugl?|Bikolibrien|Gærdesmutten;Fuglekongen;Spurven
+2|Hvilket land havde flest indbyggere i 2025?|Indien|Kina;USA;Indonesien
+2|Hvilket computerspil har solgt flest eksemplarer?|Minecraft|Tetris;Wii Sports;Super Mario Bros.
+2|Hvad hedder verdens største koralrev?|Great Barrier Reef|Rødehavsrevet;Belizerevet;Floridarevet
+3|Hvad er verdens højeste vandfald?|Angel Falls|Niagara Falls;Victoria Falls;Iguazú
+3|Hvilket land siges at have verdens ældste flag, der stadig er i brug?|Danmark|Japan;Grækenland;Brasilien
+#Penger
+1|Hvilken valuta har man i USA?|Dollar|Pund;Euro;Peso
+1|Hvad kalder man de penge, man får for sit arbejde?|Løn|Skat;Husleje;Lån
+2|Hvem er på den amerikanske étdollarseddel?|George Washington|Abraham Lincoln;Benjamin Franklin;Thomas Jefferson
+2|Hvad kalder man det, når priserne generelt stiger?|Inflation|Deflation;Rente;Udbytte
+2|Hvad kalder man det, man betaler ekstra, når man låner penge?|Rente|Husleje;Drikkepenge;Skat
+2|Hvilken gade i New York er et symbol på finansverdenen?|Wall Street|Broadway;Fifth Avenue;Park Avenue
+2|Hvad hed den første kendte kryptovaluta?|Bitcoin|Ethereum;Dogecoin;Litecoin
+2|Hvor mange procent er momsen i Danmark?|25|20;15;30
+2|Hvad kalder man den del af overskuddet, et firma betaler til ejerne?|Udbytte|Bonus;Indskud;Dagpenge
+2|Hvad er der i midten af en dansk femkrone?|Et hul|En krone;En svane;Et tal
+3|Hvilket land lavede de første papirpenge?|Kina|Italien;Sverige;England
+#Natur og vær
+1|Hvad taber mange træer om efteråret?|Bladene|Rødderne;Barken;Grenene
+1|Hvad skal planter bruge fra solen?|Lys|Lyd;Salt;Vind
+2|Hvad kalder man en forsker, der studerer vejret?|Meteorolog|Geolog;Astronom;Biolog
+2|Hvad hedder de skyer, der giver torden?|Cumulonimbus|Cirrus;Stratus;Altocumulus
+2|Hvad hedder processen, når planter laver mad af lys?|Fotosyntese|Fordøjelse;Gæring;Fordampning
+2|Hvad kalder man smeltet sten, når den når op til overfladen?|Lava|Magma;Granit;Aske
+2|Hvilken skala måler vindens styrke?|Beaufortskalaen|Richterskalaen;Kelvinskalaen;Scovilleskalaen
+2|Hvad hedder den rolige midte af en orkan?|Øjet|Næsen;Hjertet;Hullet
+2|Hvilken gas optager træer fra luften?|Kuldioxid|Helium;Brint;Neon
+2|Hvordan ser man, hvor gammelt et fældet træ er?|Man tæller årringene|Man måler højden;Man tæller bladene;Man vejer barken
+2|Hvilket træ er Danmarks nationaltræ ved siden af egen?|Bøgen|Birken;Granen;Asken
+2|Hvad skaber tidevand?|Månens og solens tiltrækning|Vinden;Vulkaner under vandet;Hvaler
+2|Hvad gør stalaktitter?|Hænger ned fra loftet i en hule|Vokser op fra gulvet;Flyder i havet;Falder fra skyer
+3|Hvad hedder atmosfærens nederste lag?|Troposfæren|Stratosfæren;Ozonlaget;Mesosfæren
+#Barndom
+1|Hvad hedder legen, hvor én tæller, og de andre gemmer sig?|Gemmeleg|Stoledans;Simon siger;Tagfat
+1|Hvad lægger børn under puden til tandfeen?|En tand|En mønt;Et brev;En strømpe
+1|Hvad gør man, når musikken stopper i stoledans?|Sætter sig|Står stille;Hopper;Klapper
+1|Hvilken bjørn har rød trøje og elsker honning?|Peter Plys|Paddington;Rasmus Klump;Baloo
+1|Hvad hedder Rasmus Klumps skib?|Mary|Anna;Maren;Fulton
+1|Hvad elsker Paddington at spise?|Madder med marmelade|Honning;Grød;Fisk
+1|Hvad tegner man felter på jorden for?|At hinke|At lege tagfat;At spille kugler;At lege skjul
+1|Hvad hedder Pippis abe?|Hr. Nilsson|Lille Gubben;Fister;Ferdinand
+2|Hvad slår man på til fastelavn for at få slik ud?|En tønde|En klokke;En tromme;En ballon
+2|Hvad hedder Alfons Åbergs hemmelige ven?|Skybert|Viktor;Milla;Kurt
+2|Hvad hedder Peddersens kat?|Findus|Måns;Mis;Gustav
+2|Hvad spiser larven Aldrigmæt om mandagen?|Et æble|To pærer;Tre blommer;Et stykke kage
+2|Hvad hedder Mumitroldens bedste ven med mundharpen?|Mumrikken|Sniff;Hemulen;Tooticki
+#Hjemme
+1|Hvad bruger man til at få folder ud af en skjorte?|Et strygejern|En brødrister;En elkedel;En moppe
+1|Hvor holder man mælken kold?|I køleskabet|I ovnen;I garderobeskabet;På badeværelset
+1|Hvad gør man et gulvtæppe rent med?|En støvsuger|En opvaskemaskine;En tørretumbler;En rive
+2|Hvad må man aldrig blande, fordi det danner giftig gas?|Klorin og surt rengøringsmiddel|Eddike og vand;Salt og sukker;Sæbe og vand
+2|Hvad bruger man et vaterpas til?|At tjekke, om noget er lige|At måle varme;At finde rør;At skære glas
+2|Hvad fjerner kalk i elkedlen?|Eddike|Mælk;Olie;Smør
+2|Hvad hedder værktøjet til IKEAs sekskantede skruer?|Unbrakonøgle|Hammer;Stemmejern;Koben
+2|Hvad gør man, hvis der går ild i en pande?|Lægger låg på og slukker for varmen|Hælder vand på;Bærer den ud;Vifter til den
+2|Hvad kalder man det, der er mellem fliserne?|Fuge|Spartelmasse;Liste;Tapetklister
+2|Hvor i køleskabet skal råt kød ligge?|Nederst|Øverst;I døren;Det er lige meget
+2|Hvad hjælper, når man ikke vil græde over løg?|Kolde løg og en skarp kniv|At synge;At skære i solen;At skrælle med en ske
+#Naturfag
+1|Ved hvilken temperatur koger vand ved havets overflade?|100 °C|50 °C;80 °C;200 °C
+1|Hvad er H₂O?|Vand|Salt;Ilt;Sukker
+2|Hvilke tre tilstandsformer er de mest almindelige?|Fast, flydende og gas|Varm, lunken og kold;Træ, metal og glas;Lys, lyd og varme
+2|Hvilken gas har vi brug for at indånde?|Ilt|Kvælstof;Helium;Kulilte
+2|Hvilken gas er der mest af i luften?|Kvælstof|Ilt;Kuldioxid;Argon
+2|Hvad hedder atomets midte?|Kernen|Elektronen;Skallen;Protonringen
+2|Hvilken partikel har negativ ladning?|Elektronen|Protonen;Neutronen;Kernen
+2|Hvad er et stof med pH under 7?|Surt|Basisk;Neutralt;Metallisk
+2|Hvilket metal er flydende ved stuetemperatur?|Kviksølv|Bly;Tin;Sølv
+2|Hvad siges Isaac Newton at have set falde?|Et æble|En fjer;En sten;En kanonkugle
+2|Hvad er det hårdeste naturlige materiale?|Diamant|Granit;Kvarts;Jern
+2|Hvad er rust?|Jern, der har reageret med ilt|En slags maling;Skimmel;Smeltet kobber
+2|Hvilken dansk fysiker lavede en berømt model af atomet?|Niels Bohr|Tycho Brahe;Ole Rømer;H.C. Ørsted
+3|Hvad opdagede H.C. Ørsted i 1820?|Elektromagnetismen|Radioaktiviteten;Lysets hastighed;Ilten
+3|Hvad er det letteste grundstof?|Brint|Helium;Ilt;Litium
+3|Hvem lavede det første kendte periodiske system?|Dmitrij Mendelejev|Marie Curie;Niels Bohr;John Dalton
+3|Hvad er det absolutte nulpunkt, cirka?|−273 °C|−100 °C;0 °C;−459 °C
+4|Hvilken partikel blev fundet på CERN i 2012?|Higgs-bosonen|Neutrinoen;Kvarken;Fotonen
+#Spill
+1|Hvor mange kan spille et almindeligt parti skak?|To|Tre;Fire;Seks
+1|Hvad råber man, når man har ét kort tilbage?|Uno|Snap;Bingo;Jenga
+1|Hvilken farve har Pac-Man?|Gul|Rød;Blå;Grøn
+2|Hvilken skakbrik går i form af et L?|Springeren|Løberen;Tårnet;Dronningen
+2|Hvilken skakbrik går kun diagonalt?|Løberen|Tårnet;Springeren;Kongen
+2|Hvilken grund er dyrest i Matador?|Rådhuspladsen|Frederiksberggade;Østergade;Rødovrevej
+2|Hvor mange brikker har hver spiller i Scrabble?|Syv|Seks;Otte;Ti
+2|Hvad er den bedste hånd i poker?|Royal flush|Fire ens;Fuldt hus;Straight
+2|I hvilket kortspil skal man så tæt på 21 som muligt?|Blackjack|Bridge;Whist;Canasta
+2|Hvad hedder Marios bror?|Luigi|Wario;Toad;Yoshi
+2|Hvad fanger man Pokémon med?|En Poké Ball|Et net;En fiskestang;En fælde
+2|Hvor mange terninger bruger man i Yatzy?|Fem|To;Tre;Seks
+2|Hvilket spil har et tårn af træklodser?|Jenga|Fire på stribe;Mikado;Dam
+2|Hvilket spil spiller man med et raflebæger, hvor man lyver?|Meyer|Ludo;Uno;Kalaha
+3|Hvilket år kom Nintendo Switch?|2017|2015;2013;2020
+#Jul
+1|Hvilken farve har julemandens tøj?|Rødt og hvidt|Grønt og guld;Blåt og hvidt;Sort og rødt
+1|Hvad har Rudolf, som de andre rensdyr ikke har?|En rød tud|Blå øjne;Guldhorn;Lang hale
+1|Hvad gemmer man i risalamanden?|En mandel|En rosin;En mønt;En hel nød
+1|Hvad får den, der finder mandlen?|Mandelgaven|Opvasken;En ekstra portion;En sang
+1|Hvad gør danskere juleaften rundt om juletræet?|Danser og synger|Sover;Løber om kap;Spiller kort
+1|Hvilken dag er det Lucia?|13. december|6. december;1. december;24. december
+1|Hvem prøver at stjæle julen i bogen af Dr. Seuss?|Grinchen|Scrooge;Jack Frost;Snedronningen
+2|Hvilke tre gaver havde de hellige tre konger med?|Guld, røgelse og myrra|Guld, sølv og bronze;Vin, brød og olie;Silke, krydderier og guld
+2|Hvilken sang med Mariah Carey kommer tilbage på hitlisterne hver jul?|All I Want for Christmas Is You|Last Christmas;Santa Baby;Driving Home for Christmas
+2|Hvem sang Last Christmas i 1984?|Wham!|Slade;Wizzard;Duran Duran
+2|Hvilken film foregår til en julefest med betjenten John McClane?|Die Hard|Dødbringende våben;Gremlins;Love Actually
+2|Hvad hedder drengen i Alene hjemme?|Kevin|Buzz;Harry;Marv
+2|Hvilke julekager er små, runde og bagt af kardemomme eller peber?|Pebernødder|Vaniljekranse;Klejner;Jødekager
+2|Hvad fletter man af to stykker papir til juletræet?|Et julehjerte|En engel;En nisse;En stjerne
+2|Hvad hedder det tyske julebrød med frugt?|Stollen|Pretzel;Strudel;Pumpernickel
+#Tall og mål
+1|Hvor mange er et dusin?|Tolv|Ti;Tyve;Seks
+1|Hvor mange centimeter er en meter?|100|10;1.000;50
+1|Hvor mange sider har en sekskant?|Seks|Fem;Syv;Otte
+2|Hvor mange nuller er der i en million?|Seks|Fem;Syv;Ni
+2|Hvor mange nuller er der i en milliard?|Ni|Seks;Ti;Tolv
+2|Hvor mange år er et årtusind?|1.000|100;10.000;500
+2|Hvad er L i romertal?|50|100;500;10
+2|Hvad kalder man den halve diameter i en cirkel?|Radius|Omkreds;Korde;Bue
+2|Hvad er pi med to decimaler?|3,14|3,41;2,72;1,62
+2|Hvor mange er en skok?|60|20;12;100
+2|Hvad måler man i decibel?|Lydstyrke|Vægt;Varme;Lys
+#Biler
+1|Hvor mange hjul har en almindelig bil på vejen?|Fire|Tre;Fem;Seks
+1|Hvilken pedal stopper bilen?|Bremsen|Koblingen;Speederen;Hornet
+2|Hvad forhindrer ABS, når man bremser hårdt?|At hjulene blokerer|At lyset går ud;At motoren går i stå;At dørene åbner
+2|Hvad hedder figuren på en Rolls-Royce?|Spirit of Ecstasy|Silver Angel;Winged Victory;Phantom
+2|Hvilket dyr er der på Ferraris logo?|En hest|En tyr;En løve;En jaguar
+2|Hvilket dyr er der på Lamborghinis logo?|En tyr|En hest;En slange;En vædder
+2|I hvilken side af vejen kører man i Japan?|Venstre|Højre;Begge;Midten
+2|Hvilken bil er ”Herbie”?|En folkevognsboble|En Mini;En Fiat 500;En Citroën 2CV
+2|Hvilken bil kører Mr. Bean i?|En Mini|En boble;En Fiat Panda;En Citroën 2CV
+2|Hvad renser bilens katalysator?|Udstødningen|Luften i kabinen;Olien;Forruden
+2|Hvilken bil kører James Bond i Goldfinger?|Aston Martin DB5|Lotus Esprit;Jaguar E-Type;BMW Z3
+2|Hvilken bil kørte Olsen-banden ofte i?|En gammel Chevrolet|En Porsche;En Saab;En Trabant
+3|Hvilket firma byggede den første masseproducerede bil på et bevægeligt samlebånd?|Ford|General Motors;Benz;Renault
+#Fotball
+1|Hvor lang er en almindelig fodboldkamp?|90 minutter|60 minutter;80 minutter;100 minutter
+1|Hvilket kort får man, når man bliver udvist?|Rødt|Gult;Blåt;Grønt
+1|Hvor mange mål er et hattrick?|Tre|To;Fire;Fem
+1|Hvilken spiller må bruge hænderne?|Målmanden|Anføreren;Angriberen;Dommeren
+2|Hvilket land har vundet VM for herrer flest gange?|Brasilien|Tyskland;Italien;Argentina
+2|Hvilket land vandt VM for kvinder i 2023?|Spanien|England;USA;Sverige
+2|Hvem scorede med ”Guds hånd”?|Diego Maradona|Pelé;Thierry Henry;Johan Cruyff
+2|Hvilken klub har vundet Champions League flest gange?|Real Madrid|AC Milan;Liverpool;Bayern München
+2|Hvilket hold vandt overraskende Premier League i 2016?|Leicester City|Burnley;Watford;Southampton
+2|Hvem slog Danmark i EM-finalen i 1992?|Tyskland|Holland;Frankrig;Sverige
+2|Hvem har fået Ballon d’Or flest gange?|Lionel Messi|Cristiano Ronaldo;Michel Platini;Johan Cruyff
+2|Hvad hedder det, når bolden går mellem benene på en spiller?|En tunnel|Et lob;En rabona;Et hovedstød
+2|Hvem scorede Danmarks første mål i EM-finalen i 1992?|John Jensen|Kim Vilfort;Brian Laudrup;Henrik Larsen
+2|Hvem var målmand for Danmark ved EM i 1992?|Peter Schmeichel|Kasper Schmeichel;Thomas Sørensen;Mogens Krogh
+3|Hvilket land holdt det første VM i 1930?|Uruguay|Brasilien;Italien;Frankrig
+#Eventyr
+1|Hvad bliver Askepots karet til igen?|Et græskar|Et æble;En mus;En sko
+1|Hvem kysser prinsessen for at få en prins?|En frø|En fisk;En svane;En mus
+1|Hvad byttede Jack sin ko for?|Magiske bønner|En guldgås;En harpe;En pose guld
+1|Hvad stikker Tornerose sig på?|En ten|En rose;En kniv;En synål
+1|Hvad bygger de tre små grise deres huse af?|Strå, pinde og mursten|Træ, sten og is;Papir, ler og glas;Ler, hø og guld
+1|Hvad strøede Hans og Grete først ud, før brødkrummerne?|Småsten|Frø;Knapper;Slik
+1|Hvad sker der med Pinocchios næse, når han lyver?|Den vokser|Den bliver rød;Den falder af;Den fløjter
+2|Hvilke brødre samlede tyske eventyr?|Brødrene Grimm|Brødrene Wright;Brødrene Karamazov;Marx Brothers
+2|Hvad tænder den lille pige med svovlstikkerne for at få varmen?|Svovlstikker|Et bål;Et stearinlys;En ovn
+2|Hvilke ord åbner hulen for Ali Baba?|Sesam, luk dig op|Abrakadabra;Hokuspokus;Simsalabim
+2|Hvem fortæller eventyrene i Tusind og én nat?|Scheherazade|Aladdin;Sindbad;Jasmin
+2|Hvad er soldaten i H.C. Andersens eventyr støbt af, så han kun fik ét ben?|Tin|Guld;Træ;Jern
+2|Hvad finder soldaten under træet i Fyrtøjet?|Hunde med kæmpe øjne|En drage;En heks;En prins
+2|Hvad hedder Gerdas ven i Snedronningen?|Kay|Hans;Peter;Klods-Hans
+#Gått ut på dato
+1|Hvad var et blandet bånd?|Et kassettebånd med sange, man selv havde valgt|En slags tape;En film på to sprog;Et plaster
+1|Hvor lagde man mønter i for at ringe i byen?|I en telefonboks|I en postkasse;I et parkometer;I en jukeboks
+1|Hvilken sort skive spiller musik med en nål?|En lp|En cd;En dvd;En frisbee
+2|Hvad gjorde man i en videobutik?|Lejede film|Fik fremkaldt billeder;Købte fjernsyn;Spillede på nettet
+2|Hvad hørte man, når man gik på nettet i 1990’erne?|Bip og hyl fra et modem|En trompet;Fuglesang;Ingenting
+2|Hvad gjorde en lygtetænder?|Tændte gadelygterne|Solgte lys;Lavede lampeskærme;Passede fyrtårne
+2|Hvad sagde Frøken Klokken i telefonen?|Hvad klokken var|Vejret;Nyhederne;Hvad regningen lød på
+2|Hvad var en Filofax?|En papirkalender med løse blade|En fax;En bil;Et computerspil
+2|Hvad var MiniDisc?|En lille skive til musik fra Sony|En bittelille pizza;En telefon;Et høreapparat
+2|Hvad var et ”das”?|Et toilet uden for huset|En håndvask;En sauna;Et tørrestativ
+2|Hvad sluttede sætningerne i et telegram ofte med?|STOP|SLUT;FÆRDIG;PUNKTUM SLUT
+#Oppfinnelser
+1|Hvad byggede brødrene Wright?|En flyvemaskine med motor, der virkede|Bilen;Cyklen;Telefonen
+1|Hvad fik Alexander Graham Bell patent på i 1876?|Telefonen|Radioen;Glødepæren;Kameraet
+2|Hvad opfandt Alfred Nobel?|Dynamitten|Tændstikken;Krudtet;Geværet
+2|Hvad skabte Louis Braille?|Blindskrift|Tegnsprog;Morsealfabetet;Stenografi
+2|Hvad blev Levi Strauss kendt for?|Jeans|Gummisko;T-shirts;Regnfrakker
+2|Hvad sendte brødrene Montgolfier op i 1783?|En varmluftsballon|En drage;En raket;Et svævefly
+2|Hvad byggede Karl Benz i 1885 og 1886?|En benzinbil|Et damplokomotiv;En cykel;En radio
+2|Hvad er Guglielmo Marconi kendt for?|Radiosignaler|Batterier;Teleskoper;Pastamaskiner
+2|Hvem opfandt Lego?|Ole Kirk Christiansen|Jacob Ellehammer;Karl Krøyer;Arne Jacobsen
+2|Hvad fløj Jacob Ellehammer i i 1906?|Et fly, han selv havde bygget|En helikopter;En zeppeliner;En raket
+3|Hvem tegnede en mekanisk computer i 1800-tallet?|Charles Babbage|Alan Turing;Thomas Edison;Michael Faraday
+#Kunst
+1|Hvad blander man maling på?|En palet|Et staffeli;Et lærred;En ramme
+1|Hvilke farver bliver til grøn, når man blander dem?|Blå og gul|Rød og blå;Rød og gul;Sort og hvid
+1|Hvilken kunstner skar en del af sit øre af?|Vincent van Gogh|Claude Monet;Pablo Picasso;Salvador Dalí
+2|På hvilket museum hænger Mona Lisa?|Louvre|Prado;Uffizierne;British Museum
+2|Hvad kalder man et maleri af frugt og ting?|Stilleben|Portræt;Vægmaleri;Landskab
+2|Hvilken retning hører Claude Monet til?|Impressionismen|Kubismen;Surrealismen;Popkunsten
+2|Hvilken retning forbinder man med Picasso?|Kubismen|Impressionismen;Barokken;Romantikken
+2|Hvilken hemmelig gadekunstner kommer sandsynligvis fra Bristol?|Banksy|Basquiat;Keith Haring;Invader
+2|Hvilken mexicansk kunstner er kendt for selvportrætter med sammenvoksede øjenbryn?|Frida Kahlo|Tamara de Lempicka;Georgia O’Keeffe;Yayoi Kusama
+2|Hvad hedder den japanske kunst at folde papir?|Origami|Ikebana;Manga;Haiku
+2|Hvad kalder man et billede af små stykker sten eller glas?|Mosaik|Collage;Freske;Radering
+2|Hvad skete der med Banksys pige med ballon, da den blev solgt i 2018?|Den makulerede sig selv|Den blev stjålet;Den brød i brand;Den blev sendt retur
+2|Hvem lavede statuen Den lille havfrue?|Edvard Eriksen|Bertel Thorvaldsen;Robert Jacobsen;Anne Marie Carl-Nielsen
+2|I hvilken by malede P.S. Krøyer og Anna Ancher?|Skagen|Odense;Ribe;Helsingør
+3|Hvad kalder man maleri på våd kalk?|Freske|Batik;Gouache;Relief
+#Superhelter
+1|Hvilken by beskytter Batman?|Gotham City|Metropolis;New York;Star City
+1|Hvad kan skade Superman?|Kryptonit|Sølv;Vand;Hvidløg
+1|Hvad blev Peter Parker bidt af?|En edderkop|En slange;En flagermus;En hund
+1|Hvilken farve har Hulk?|Grøn|Rød;Blå;Lyserød
+1|Hvad har Thor i hånden?|En hammer|Et sværd;En bue;Et skjold
+1|Hvad hedder Batmans butler?|Alfred|Jarvis;Hudson;Robin
+2|Hvad gør Wonder Womans lasso?|Får folk til at tale sandt|Får hende til at flyve;Får folk til at sove;Heler sår
+2|Hvilket land hersker Black Panther over?|Wakanda|Zamunda;Genosha;Latveria
+2|Hvilket metal er Captain Americas skjold lavet af?|Vibranium|Adamantium;Titan;Mithril
+2|Hvilken planet kommer Superman fra?|Krypton|Asgård;Mars;Titan
+2|Hvor mange uendelighedssten samler Thanos?|Seks|Fem;Syv;Tre
+2|Hvem spillede Jokeren i The Dark Knight?|Heath Ledger|Jack Nicholson;Joaquin Phoenix;Jared Leto
+2|Hvad er det eneste, Groot siger?|I am Groot|Hello;We are one;Tree
+#Steder og severdigheter
+1|Hvad kalder man ofte klokketårnet ved det britiske parlament?|Big Ben|The Shard;Nelsonsøjlen;Marble Arch
+1|I hvilket land står Eiffeltårnet?|Frankrig|Italien;Spanien;Belgien
+2|Hvad hedder den store klippe midt i Australien?|Uluru|Taffelbjerget;Sukkertoppen;Half Dome
+2|Hvilken af disse præsidenter er ikke på Mount Rushmore?|John F. Kennedy|George Washington;Thomas Jefferson;Abraham Lincoln
+2|Hvad hedder kongefamiliens slot i London?|Buckingham Palace|Windsor Castle;Balmoral;Hampton Court
+2|Hvilken plads i New York er kendt for sin nytårsfest?|Times Square|Union Square;Den Røde Plads;Trafalgar Square
+2|Hvilken fængselsø ligger ud for San Francisco?|Alcatraz|Robben Island;Rikers Island;Ellis Island
+2|Hvorfor hælder tårnet i Pisa?|Jorden er blød|Et jordskælv i 1990;Det blev bygget sådan;Vinden
+2|Hvad hedder gravmonumentet i Agra, der blev bygget til en elsket hustru?|Taj Mahal|Det Røde Fort;Lotustemplet;Det Gyldne Tempel
+2|Hvilken dansk by har Den Gamle By og ARoS?|Aarhus|Odense;Aalborg;Ribe
+2|Hvilket slot er kendt fra Hamlet?|Kronborg|Rosenborg;Egeskov;Frederiksborg
+2|Hvad er verdens ældste forlystelsespark, der stadig er åben?|Dyrehavsbakken|Tivoli;Legoland;Prater
+3|Hvilken arkitekt tegnede Sagrada Família?|Antoni Gaudí|Le Corbusier;Frank Gehry;Santiago Calatrava
+3|Hvilken dansker tegnede operahuset i Sydney?|Jørn Utzon|Arne Jacobsen;Bjarke Ingels;Henning Larsen
+#Bøker
+1|Hvem bor på Baker Street 221B?|Sherlock Holmes|Hercule Poirot;Miss Marple;Doktor Jekyll
+1|Hvad hedder løven i Narnia-bøgerne?|Aslan|Simba;Mufasa;Leo
+1|Hvem skrev Den grimme ælling?|H.C. Andersen|Brødrene Grimm;Karen Blixen;Ole Lund Kirkegaard
+2|Hvad hedder Sherlock Holmes’ ven?|Doktor Watson|Lestrade;Moriarty;Mycroft
+2|Hvilken af Agatha Christies detektiver er fra Belgien?|Hercule Poirot|Miss Marple;Tommy Beresford;Inspektør Japp
+2|I hvilket skuespil siger man ”At være eller ikke være”?|Hamlet|Macbeth;Othello;Kong Lear
+2|Hvilket dyr er Moby Dick?|En hval|En haj;En blæksprutte;En hest
+2|Hvad er svaret på livet, universet og alting i Håndbog for vakse galakseblaffere?|42|7;13;101
+2|I hvilken bog er der en gris, der hedder Napoleon?|Kammerat Napoleon|Max’ vidunderlige edderkop;Peter Plys;Hobbitten
+2|Hvem skrev Gummi-Tarzan?|Ole Lund Kirkegaard|Bjarne Reuter;Halfdan Rasmussen;Astrid Lindgren
+2|Hvilken forfatter havde en farm i Afrika?|Karen Blixen|Tove Ditlevsen;Inger Christensen;Suzanne Brøgger
+3|Hvem fik Nobelprisen i litteratur i 1944?|Johannes V. Jensen|Karen Blixen;Henrik Pontoppidan;Martin Andersen Nexø
+#Merkevarer
+1|Hvilket firma laver PlayStation?|Sony|Nintendo;Microsoft;Sega
+1|Hvilket firma laver Xbox?|Microsoft|Sony;Nintendo;Apple
+1|Hvad sælger IKEA mest?|Møbler|Tøj;Biler;Mobiler
+2|Hvilket firma ejer Instagram og WhatsApp?|Meta|Google;Apple;Microsoft
+2|Hvilket firma ejer YouTube?|Google|Meta;Amazon;Netflix
+2|Hvilken drik har en hemmelig opskrift i en boks i Atlanta?|Coca-Cola|Pepsi;Dr Pepper;Fanta
+2|Hvilket dyr er der på Lacostes trøjer?|En krokodille|En hest;En pingvin;En hjort
+2|Hvad sendte Netflix med posten i starten?|Dvd-film|Bøger;Spil;Popcorn
+2|Hvilket mærke laver skoene Air Jordan?|Nike|Adidas;Puma;Reebok
+2|Hvad laver Mærsk mest?|Sejler containere rundt i verden|Bygger biler;Brygger øl;Laver medicin
+2|Hvilket dansk firma laver medicinen Ozempic?|Novo Nordisk|Lundbeck;Coloplast;Bavarian Nordic
+2|Hvilket dansk firma er kendt for højttalere og flotte fjernsyn?|Bang & Olufsen|Georg Jensen;Pandora;Vestas
+#Kjendiser
+1|Hvad hedder sangerinden Swift til fornavn?|Taylor|Tara;Tori;Tina
+1|Hvem er gift med David Beckham?|Victoria|Cheryl;Coleen;Geri
+2|Hvilken kok er kendt for at bande i køkkenet?|Gordon Ramsay|Jamie Oliver;Nigella Lawson;Claus Meyer
+2|Hvilket boyband var Harry Styles med i?|One Direction|Take That;Westlife;The Wanted
+2|Hvilken sangerinde har en søster, der hedder Solange?|Beyoncé|Rihanna;Alicia Keys;Janet Jackson
+2|Hvem kaldes ”The Rock”?|Dwayne Johnson|John Cena;Vin Diesel;Jason Statham
+2|Hvem skrev bogen Spare?|Prins Harry|Prins Andrew;Kong Charles;Boris Johnson
+2|Hvem startede mærket Fenty?|Rihanna|Kylie Jenner;Selena Gomez;Beyoncé
+2|Hvor er dronning Mary født?|Australien|England;New Zealand;Canada
+#Land og hovedsteder
+2|Hvilken by er hovedstad i Australien?|Canberra|Sydney;Melbourne;Perth
+2|Hvilken by er hovedstad i Tyrkiet?|Ankara|Istanbul;Izmir;Antalya
+2|Hvilken by er hovedstad i Canada?|Ottawa|Toronto;Montréal;Vancouver
+3|Sydafrika har tre hovedstæder. Hvilken by er ikke en af dem?|Johannesburg|Pretoria;Cape Town;Bloemfontein
+#Flagg
+1|Hvad er der på Wales’ flag?|En rød drage|En porre;En løve;En påskelilje
+1|Hvilket blad er der på Canadas flag?|Et ahornblad|Et egeblad;Et kløverblad;En bregne
+1|Hvad hedder Danmarks flag?|Dannebrog|Union Jack;Trikoloren;Tyrkisk halvmåne
+2|Hvilke farver har det franske flag?|Blå, hvid og rød|Grøn, hvid og rød;Sort, rød og gul;Rød, hvid og gul
+2|Hvor mange stjerner er der på USA’s flag?|50|13;48;52
+2|Hvor mange striber er der på USA’s flag?|13|50;11;15
+2|Hvor mange stjerner er der på EU’s flag?|Tolv|27;Femten;Ti
+3|Hvilket land har det eneste flag, der ikke har fire hjørner?|Nepal|Schweiz;Bhutan;Qatar
+#Myter og sagn
+1|Hvad har en enhjørning i panden?|Et horn|En stjerne;En krone;Et tredje øje
+1|Hvem trak sværdet Excalibur ud af stenen i mange udgaver af sagnet?|Kong Arthur|Robin Hood;Lancelot;Merlin
+1|Hvem tog fra de rige og gav til de fattige?|Robin Hood|Kong Arthur;Dick Turpin;Guy Fawkes
+2|Hvad havde Medusa i stedet for hår?|Slanger|Flammer;Fjer;Tang
+2|Hvad skete der med dem, der så på Medusa?|De blev til sten|De faldt i søvn;De blev gale;De blev til svin
+2|Hvad hed væsenet i labyrinten, halvt mand og halvt tyr?|Minotauros|Kentauren;Kyklopen;Satyren
+2|Hvilket dyr af træ brugte grækerne for at komme ind i Troja?|En hest|En tyr;En løve;En ugle
+2|Hvem fløj for tæt på solen?|Ikaros|Pegasus;Føniks;Hermes
+2|Hvilken fugl rejser sig fra sin egen aske?|Føniks|Griffen;Ravnen;Ørnen
+2|Hvad er Akilleus’ svage punkt?|Hælen|Albuen;Nakken;Øjet
+2|Hvad hedder Odins hest med otte ben?|Sleipner|Pegasus;Fenris;Grane
+2|Hvem sover under Kronborg og vågner, når Danmark er i fare?|Holger Danske|Harald Blåtand;Absalon;Niels Ebbesen
+4|Hvilken hund med tre hoveder vogter underverdenen?|Kerberos|Fenris;Anubis;Hydra
+#Ordtak
+2|Hvad betyder ”at købe katten i sækken”?|At købe noget uden at se det først|At handle billigt ind;At få et kæledyr;At bære tungt
+2|Hvad betyder ”der er ugler i mosen”?|Der er noget mistænkeligt|Det er mørkt;Der er mange fugle;Det er koldt
+2|Hvad betyder ”at stå med skægget i postkassen”?|At være kommet i klemme eller blevet snydt|At vente på et brev;At trænge til en barbering;At være postbud
+2|Hvad betyder ”at træde i spinaten”?|At gøre noget dumt eller pinligt|At lave mad;At arbejde i haven;At spise sundt
+2|Hvad betyder ”at gå agurk”?|At blive helt vild|At spise salat;At gå en tur;At blive grøn i hovedet
+2|Hvad betyder ”at slå to fluer med ét smæk”?|At nå to ting på én gang|At være voldsom;At lukke en dør hårdt;At gøre rent
+2|Hvad betyder ”at have rent mel i posen”?|At være ærlig|At bage godt;At være rig;At have ryddet op
+2|Hvad betyder ”at tale nogen efter munden”?|At sige det, de gerne vil høre|At være tandlæge;At efterabe;At tale sagte
+#Disney og animasjon
+1|Hvad hedder snemanden i Frost?|Olaf|Svend;Kristoffer;Hans
+1|Hvad hedder Mickey Mouses hund?|Pluto|Fedtmule;Bolt;Max
+1|Hvem er Simbas far?|Mufasa|Scar;Rafiki;Zazu
+1|Hvad betyder ”Hakuna matata”?|Ingen bekymringer|Godmorgen;Længe leve kongen;Nu spiser vi
+1|Hvilket dyr er Dumbo?|En elefant|En mus;En bjørn;Et æsel
+1|I hvilken film er følelserne figurer?|Inderst inde|Sjæl;Op;Coco
+1|Hvad er Shrek?|En trold|En kæmpe;En dværg;En drage
+2|Hvad var Disneys første lange tegnefilm?|Snehvide og de syv dværge|Pinocchio;Askepot;Bambi
+2|Hvilket studie lavede Min nabo Totoro?|Studio Ghibli|Pixar;Aardman;DreamWorks
+#Slagord og logoer
+1|Hvilke farver er der i Googles logo?|Blå, rød, gul og grøn|Blå og hvid;Rød og gul;Sort og orange
+2|Hvilken form gemmer sig mellem E og x i FedEx’ logo?|En pil|En stjerne;Et hjerte;Et fly
+2|Hvad peger smilet i Amazons logo fra og til?|Fra A til Z|Fra M til N;Fra O til N;Fra A til N
+2|Hvem har reklameret med ”sandsynligvis verdens bedste øl”?|Carlsberg|Tuborg;Heineken;Faxe Kondi
+#Eurovision
+1|Hvad er det højeste antal point, en jury kan give?|Tolv|Ti;Otte;Femten
+2|Hvilket land fra den anden side af jorden har været med siden 2015?|Australien|New Zealand;Japan;Brasilien
+2|Hvor mange gange havde Danmark vundet til og med 2025?|Tre|Én;To;Fem
+2|Hvem vandt med ”Only Teardrops” i 2013?|Emmelie de Forest|Rasmussen;Basim;Medina
+2|Hvem vandt med ”Fly on the Wings of Love” i 2000?|Brødrene Olsen|Aqua;Rollo & King;Hot Eyes
+2|Hvem vandt for Finland klædt ud som monstre?|Lordi|The Rasmus;Käärijä;Nightwish
+2|Hvilken superstjerne vandt for Schweiz i 1988?|Céline Dion|Shakira;Kylie Minogue;Cher
+2|I hvilken engelsk by vandt ABBA?|Brighton|London;Harrogate;Birmingham
+2|Hvilken by holdt Eurovision i 2014 i en gammel skibshal?|København|Malmö;Oslo;Aarhus
+3|Hvem var den eneste kunstner, der havde vundet to gange før 2023?|Johnny Logan|Loreen;Cliff Richard;Dana
+#Nynorsk
+1|Hvad betyder ”buongiorno”?|Goddag|Godnat;Farvel;Værsgo
+1|Hvad betyder ”per favore”?|Vær så venlig|Tak;Undskyld;Hej
+1|Hvad beder man om med ”il conto, per favore”?|Regningen|Menukortet;Toilettet;Et bord
+2|Hvad betyder ”tiramisu” ordret?|Træk mig op|Kaffekage;Sød drøm;Tre lag
+2|Hvad er pizza margherita opkaldt efter?|En dronning|En blomsterbutik;En drink;En by
+2|Hvor kommer ordet ”paparazzi” fra?|En figur i en film af Fellini|Et kameramærke;En gade i Milano;En pasta
+#Visste du?
+2|Hvorfor er der et lille hul i hætten på en Bic-kuglepen?|Så man kan trække vejret, hvis man sluger den|For at spare plastik;For at lukke blæk ud;Til en snor
+2|Hvilken farve har solnedgangen på Mars?|Blå|Grøn;Rød;Lilla
+2|Hvad er det, når kroppen giver et ryk, lige når man falder i søvn?|En indsovningsrykning|Søvngang;Snorken;En drøm i farver
+#Dårlig forklart
+1|Hvilket eventyr er det? Pige bryder ind hos en familie, spiser morgenmad og falder i søvn|Guldlok|Askepot;Rapunzel;Snehvide
+2|Hvilken sport er det? 22 mennesker jagter en bold og brokker sig til en med en fløjte|Fodbold|Golf;Tennis;Curling
+2|Hvilken sport er det? Folk går langt for at slå en lille bold i et lille hul|Golf|Kroket;Hockey;Billard
+2|Hvilket spil er det? Familien skændes i fire timer om husleje, der ikke findes|Matador|Cluedo;Risk;Scrabble
+2|Hvilken højtid er det? En fremmed kommer ned gennem skorstenen og efterlader ting|Jul|Påske;Halloween;Sankthans
+2|Hvilken højtid er det? Børn klæder sig ud og tæver en tønde|Fastelavn|Påske;Pinse;Mortensaften
+2|Hvilken opfindelse er det? En kasse, der bipper og gør maden iskold i midten og kogende i kanten|Mikroovnen|Køleskabet;Brødristeren;Opvaskemaskinen
+#Engelsk
+2|Hvad betyder det engelske ord ”eventually”?|Til sidst|Eventuelt;Ofte;Aldrig
+2|Hvad betyder det engelske ord ”actually”?|Faktisk|Aktuelt;Snart;Aktivt
+2|Hvad betyder det engelske ord ”gift”?|Gave|Gift;Bryllup;Medicin
+2|Hvad betyder det engelske ord ”brave”?|Modig|Artig;Dygtig;Lydig
+2|Hvad betyder det engelske ord ”chef”?|Kok|Chef;Præst;Lærer
+2|Hvad betyder det engelske ord ”novel”?|Roman|Novelle;Nyhed;Artikel
+2|Hvad betyder det engelske ord ”barn”?|Lade|Barn;Bjørn;Lager
+2|Hvad betyder det engelske udtryk ”a piece of cake”?|Noget let|En fødselsdag;Bestikkelse;En lille del
+2|Hvad betyder det engelske udtryk ”to kick the bucket”?|At dø|At spille fodbold;At blive vred;At gøre rent
+2|Hvad betyder det engelske udtryk ”once in a blue moon”?|Meget sjældent|Om natten;Hver måned;Når det er koldt
+3|Hvad betyder det engelske ord ”queue”?|Kø|Spørgsmål;Dronning;Kode
+3|Hvad betyder det engelske ord ”thorough”?|Grundig|Igennem;På trods af;Hård
+>MAL
+sang|Hvem havde et hit med ”{}”?
+regi|Hvem instruerede ”{}”?
+skuespiller|Hvem spillede {}?
+serie|I hvilken serie er {} med?
+maske|Hvad hedder {} uden maske?
+erkefiende|Hvem er ærkefjende til {}?
+emojifilm|Hvilken film eller serie er det? {}
+emojiby|Hvilken by er det? {}
+idrett|Hvilken sport er {} kendt for?
+ol|I hvilken by blev sommer-OL {} holdt?
+vinterol|I hvilken by blev vinter-OL {} holdt?
+klubb|Fra hvilket land kommer fodboldklubben {}?
+vm|Hvilket land vandt VM i fodbold for herrer i {}?
+stadion|Hvilket hold spiller på {}?
+landslag|Hvilket landshold er {} kendt fra?
+merke|Fra hvilket land kommer {}?
+grunnlegger|Hvem grundlagde {}?
+slagord|Hvilket mærke har eller havde sloganet ”{}”?
+by|I hvilket land ligger byen {}?
+delstat|Hvad hedder hovedstaden i den amerikanske delstat {}?
+norden|I hvilket land finder man {}?
+nordboer|Fra hvilket land kommer {}?
+symbol|Hvilket grundstof har symbolet {}?|Hvilket symbol har {}?
+spillfigur|Fra hvilket spil eller hvilken serie kommer {}?
+spillselskap|Hvilket firma lavede {}?
+bil|Hvilket bilmærke laver eller lavede {}?
+kjendisland|Fra hvilket land kommer {}?
+fodtnavn|Hvilken kendis blev født med navnet {}?
+animert|Fra hvilken film kommer {}?
+nettadresse|Hvilket land har webadresser, der ender på {}?
+landskode|Hvilket land ringer man til med {}?
+valutakode|Hvilket land har valutakoden {}?
+forkortelse|Hvad står {} for?
+chat|Hvad betyder {} i en chat?
+escland|Hvilket land vandt Eurovision i {}?
+escsang|Med hvilken sang vandt {} Eurovision?
+laanord|Fra hvilket sprog kommer ordet ”{}”?
+takk|På hvilket sprog siger man ”{}” for tak?
+skaal|På hvilket sprog siger man ”{}”, når man skåler?
+hei|På hvilket sprog hilser man med ”{}”?
+>ORD
+Engelsk|en|Hvad betyder det engelske ord ”{}”?
+Tysk|de|Hvad betyder det tyske ord ”{}”?
+Fransk|fr|Hvad betyder det franske ord ”{}”?
+Spansk|es|Hvad betyder det spanske ord ”{}”?
+Nynorsk|it|Hvad betyder det italienske ord ”{}”?
+>TABELLER
+Bøker|2|Hvem skrev ”{}”?
+Stolthed og fordom=Jane Austen;Oliver Twist=Charles Dickens;Et juleeventyr=Charles Dickens;Hamlet=William Shakespeare;Romeo og Julie=William Shakespeare;1984=George Orwell;Kammerat Napoleon=George Orwell;Hobbitten=J.R.R. Tolkien;Matilda=Roald Dahl;Frankenstein=Mary Shelley;Dracula=Bram Stoker;Skatteøen=Robert Louis Stevenson;Alice i Eventyrland=Lewis Carroll;Peter Plys=A.A. Milne;Mordet i Orientekspressen=Agatha Christie;Da Vinci mysteriet=Dan Brown;Ondskabens hotel=Stephen King;The Hunger Games=Suzanne Collins;Den gamle mand og havet=Ernest Hemingway;Krig og fred=Lev Tolstoj;Forbrydelse og straf=Fjodor Dostojevskij;Don Quijote=Miguel de Cervantes;De elendige=Victor Hugo;De tre musketerer=Alexandre Dumas;Jorden rundt i 80 dage=Jules Verne;Den lille prins=Antoine de Saint-Exupéry;Brødrene Løvehjerte=Astrid Lindgren;Et dukkehjem=Henrik Ibsen;Sofies verden=Jostein Gaarder;Mænd der hader kvinder=Stieg Larsson;Frøken Smillas fornemmelse for sne=Peter Høeg;Den afrikanske farm=Karen Blixen;Babettes gæstebud=Karen Blixen;Pelle Erobreren=Martin Andersen Nexø;Kongens Fald=Johannes V. Jensen;Lykke-Per=Henrik Pontoppidan;Otto er et næsehorn=Ole Lund Kirkegaard;Kvinden i buret=Jussi Adler-Olsen;Fyrtøjet=H.C. Andersen;Kunsten at græde i kor=Erling Jepsen;Jeppe på Bjerget=Ludvig Holberg;Frøken Julie=August Strindberg
+Slagord og logoer|1|Hvilket mærke kender man på {}?
+et æble, der mangler en bid=Apple;tre striber=Adidas;en grøn krokodille=Lacoste;en sort hest på gul baggrund=Ferrari;en havfrue med to haler=Starbucks;gule buer=McDonald’s;fire ringe på række=Audi;en gul pil som et smil=Amazon;en panda=WWF;et hvidt spøgelse=Snapchat;et stort kattedyr i spring=Puma;en stjerne med tre takker=Mercedes-Benz;en gul muslingeskal=Shell;to røde tyre foran en sol=Red Bull;en grøn ugle=Duolingo;to C’er med ryggen mod hinanden=Chanel;en hvid kat med rød sløjfe=Hello Kitty;en mand med hvidt gedeskæg=KFC;en mand af dæk=Michelin;en grøn robot=Android;en cirkel i blå og hvid=BMW
+Mat og drikke|2|Hvilket land forbinder man med {}?
+carbonara=@IT;tiramisu=@IT;sushi=@JP;ramen=@JP;paella=@ES;gazpacho=@ES;tacos=@MX;guacamole=@MX;ratatouille=@FR;crème brûlée=@FR;moussaka=@GR;tzatziki=@GR;gullasch=@HU;haggis=#skottland;pierogi=@PL;bratwurst=@DE;sauerkraut=@DE;kimchi=@KR;bibimbap=@KR;pho=@VN;pad thai=@TH;butter chicken=@IN;poutine=@CA;feijoada=@BR;borsjtj=@UA;ostefondue=@CH;wienerschnitzel=@AT;köttbullar med tyttebær=@SE;brunost=@NO;smørrebrød=@DK;karelske piroger=@FI;pastéis de nata=@PT;fish and chips=#england;ceviche=@PE;pekingand=@CN
+Mat og drikke|2|Hvad er hovedingrediensen i {}?
+grøn pesto=Basilikum;tzatziki=Yoghurt;falafel=Kikærter;tahin=Sesamfrø;sake=Ris;polenta=Majs;guacamole=Avocado;marcipan=Mandler;sauerkraut=Hvidkål;baba ganoush=Aubergine;tofu=Sojabønner;cider=Æbler;dal=Linser;gravad laks=Laks;risalamande=Ris;øllebrød=Rugbrød;kærnemælkskoldskål=Kærnemælk
+Geografi|2|I hvilken by finder man {}?
+Colosseum=%IT;Big Ben=%GB;Frihedsgudinden=$newyork;Sagrada Família=$barcelona;Brandenburger Tor=%DE;Akropolis=%GR;Den lille havfrue=%DK;Den Røde Plads=%RU;Louvre=%FR;Burj Khalifa=Dubai;operahuset med hvide sejl=$sydney;Golden Gate-broen=San Francisco;Den Blå Moské=$istanbul;Karlsbroen=%CZ;Rijksmuseum=%NL;slottet Schönbrunn=%AT;Atomium=%BE;Hollywood-skiltet=$losangeles;Det Hvide Hus=%US;Den Forbudte By=%CN;Marina Bay Sands=%SG;Uffizierne=Firenze;Markuspladsen=Venedig;Vasamuseet=%SE;Vigelandsparken=%NO;H.C. Andersens Hus=Odense;ARoS=Aarhus
+Steder og severdigheter|2|I hvilket land finder man {}?
+Machu Picchu=@PE;Petra=@JO;Angkor Wat=@KH;Chichén Itzá=@MX;Stonehenge=#england;Taj Mahal=@IN;Keopspyramiden=@EG;Alhambra=@ES;slottet Neuschwanstein=@DE;det skæve tårn i Pisa=@IT;bjerget Fuji=@JP;Den Blå Lagune=@IS;Uluru=@AU;Loch Ness=#skottland;Mont-Saint-Michel=@FR;Hagia Sophia=@TR;terrakottahæren=@CN;Prædikestolen=@NO;Påskeøen=@CL;Draculas slot Bran=@RO;Serengeti=@TZ;Plitvicesøerne=@HR;ishotellet i Jukkasjärvi=@SE;julemandens by i Rovaniemi=@FI
+Naturfag|2|Hvad måler man med {}?
+et barometer=Lufttryk;et hygrometer=Luftfugtighed;en seismograf=Jordskælv;et termometer=Temperatur;et speedometer=Fart;en vinkelmåler=Vinkler;en lineal=Længde;en geigertæller=Radioaktivitet;et stopur=Tid
+Naturfag|3|Hvad er {} enhed for?
+newton=Kraft;watt=Effekt;joule=Energi;ampere=Strømstyrke;volt=Spænding;ohm=Modstand;pascal=Tryk;hertz=Frekvens;kelvin=Temperatur;lysår=Afstand;decibel=Lydstyrke
+Naturfag|3|Hvilket stof har formlen {}?
+CO₂=Kuldioxid;NaCl=Køkkensalt;O₃=Ozon;CH₄=Metan;NH₃=Ammoniak;H₂SO₄=Svovlsyre;H₂O₂=Brintoverilte;N₂O=Lattergas;CO=Kulilte;H₂O=Vand
+Naturfag|2|Hvad handler {} om?
+meteorologi=Vejr;geologi=Jordens lag og klipper;zoologi=Dyr;botanik=Planter;arkæologi=Spor af fortidens mennesker;ornitologi=Fugle;entomologi=Insekter;kardiologi=Hjertet;dermatologi=Huden;neurologi=Nervesystemet;astronomi=Rummet;palæontologi=Fossiler;mykologi=Svampe;etymologi=Ords oprindelse;genetik=Arv og gener;psykologi=Tanker og adfærd
+Dyr|2|Hvilken slags dyr er {}?
+en delfin=Pattedyr;en pingvin=Fugl;en krokodille=Krybdyr;en frø=Padde;en haj=Fisk;en flagermus=Pattedyr;en struds=Fugl;en skildpadde=Krybdyr;en søhest=Fisk;en mariehøne=Insekt;en myre=Insekt;en hval=Pattedyr;et næbdyr=Pattedyr;en gekko=Krybdyr;en salamander=Padde;en ål=Fisk;en lunde=Fugl;et pindsvin=Pattedyr;en hugorm=Krybdyr;en natsværmer=Insekt
+Dyr|1|Hvad kalder man {}?
+koens unge=Kalv;fårets unge=Lam;hestens unge=Føl;gedens unge=Kid;hundens unge=Hvalp;kattens unge=Killing;frøens unge=Haletudse;grisens unge=Pattegris;hønens unge=Kylling;gåsens unge=Gæsling
+Kroppen|2|Hvor i kroppen sidder {}?
+stigbøjlen=I øret;skulderbladet=Øverst på ryggen;akillessenen=Ved hælen;nethinden=I øjet;halebenet=Nederst på rygsøjlen;biceps=I overarmen;knæskallen=Foran på knæet;lårbenet=I låret;kindtænderne=I munden;kravebenet=Mellem halsen og skulderen;adamsæblet=På halsen;læggen=På underbenet
+Historie|2|Hvilket land stod {} i spidsen for?
+Winston Churchill=@GB;Margaret Thatcher=@GB;Nelson Mandela=@ZA;John F. Kennedy=@US;Abraham Lincoln=@US;Napoleon=@FR;Charles de Gaulle=@FR;Benito Mussolini=@IT;Francisco Franco=@ES;Josef Stalin=Sovjetunionen;Mikhail Gorbatjov=Sovjetunionen;Fidel Castro=@CU;Mao Zedong=@CN;Angela Merkel=@DE;Indira Gandhi=@IN;Golda Meir=@IL;Ho Chi Minh=@VN;Kemal Atatürk=@TR;Olof Palme=@SE;Anker Jørgensen=@DK
+Historie|2|Hvem forbinder man med {}?
+det første patent på telefonen=Alexander Graham Bell;trykpressen i Europa=Johannes Gutenberg;relativitetsteorien=Albert Einstein;evolutionsteorien=Charles Darwin;tyngdeloven=Isaac Newton;opdagelsen af penicillin=Alexander Fleming;de første skridt på månen=Neil Armstrong;rejsen over Atlanten i 1492=Christoffer Columbus;Indiens frihed uden vold=Mahatma Gandhi;talen ”I have a dream”=Martin Luther King;sygeplejen under Krimkrigen=Florence Nightingale;radium og polonium=Marie Curie;koden Enigma=Alan Turing;dagbogen fra et skjulested i Amsterdam=Anne Frank;at nægte at rejse sig fra sædet i bussen=Rosa Parks;den første vaccine mod kopper=Edward Jenner;at være først på Sydpolen=Roald Amundsen;det latinske system for planter og dyr=Carl von Linné;højskolerne=N.F.S. Grundtvig;næsen af metal og observatoriet på Hven=Tycho Brahe;grundlæggelsen af København=Absalon
+Kunst|2|Hvem har lavet {}?
+Skriget=Edvard Munch;Mona Lisa=Leonardo da Vinci;Den sidste nadver=Leonardo da Vinci;Stjernenat=Vincent van Gogh;Solsikker=Vincent van Gogh;Guernica=Pablo Picasso;Åkander=Claude Monet;Pige med perleørering=Johannes Vermeer;Nattevagten=Rembrandt;Kysset med bladguld=Gustav Klimt;statuen David i Firenze=Michelangelo;Tænkeren=Auguste Rodin;Venus’ fødsel=Sandro Botticelli;maleriet med smeltende ure=Salvador Dalí;suppedåserne fra Campbell’s=Andy Warhol;Den store bølge=Hokusai;Pige med ballon=Banksy;manden med et æble foran ansigtet=René Magritte;Nighthawks=Edward Hopper;Hip hip hurra!=P.S. Krøyer;Jason med det gyldne skind=Bertel Thorvaldsen
+Ordtak|1|Hvordan slutter ordsproget? {} …
+Ude godt, men=hjemme bedst;Mange bække små=gør en stor å;Den, der graver en grav for andre=falder selv i den;En fugl i hånden=er bedre end ti på taget;Æblet falder ikke=langt fra stammen;Når katten er ude=spiller musene på bordet;Brændt barn=skyr ilden;Morgenstund=har guld i mund;Rom blev ikke bygget=på én dag;Der går ikke røg af en brand=uden ild;Tale er sølv,=tavshed er guld;Man skal smede=mens jernet er varmt;Lige børn=leger bedst;For mange kokke=fordærver maden;Den, der venter på noget godt=venter ikke forgæves;Alle veje=fører til Rom;Den, der ler sidst=ler bedst;Øvelse=gør mester;Bedre sent=end aldrig;Kært barn=har mange navne;Det er ikke alt guld=der glimrer;Man skal ikke sælge skindet=før bjørnen er skudt;Man skal ikke skue hunden=på hårene;Efter regn=kommer solskin;Som man reder=så ligger man;Græsset er altid grønnere=på den anden side;Sult er=den bedste kok;Den, der tier=samtykker;Fra asken=i ilden;Hastværk er=lastværk;Den, der kommer først til mølle=får først malet;Små gryder=har også ører;De er sure, sagde ræven=om rønnebærrene
+Rart|2|Hvad er man bange for, hvis man har {}?
+klaustrofobi=Trange rum;akrofobi=Højder;ofidiofobi=Slanger;coulrofobi=Klovne;kynofobi=Hunde;araknofobi=Edderkopper;aviofobi=At flyve;triskaidekafobi=Tallet 13;nyktofobi=Mørke;trypanofobi=Sprøjter;nomofobi=At være uden mobil;astrafobi=Torden
+Jul|1|I hvilket land er det en juletradition at {}?
+spise KFC juleaften=@JP;trække knaldbonbons og have papirkroner på=@GB;se Anders And klokken tre=@SE;spise karpe og gemme et skæl i pungen=@CZ;få besøg af heksen La Befana i januar=@IT;spille i kæmpelotteriet El Gordo=@ES;grille på stranden=@AU;spise tolv retter juleaften=@PL;køre på rulleskøjter til julemesse=@VE;få besøg af tretten julenisser, én ad gangen=@IS;tage imod Sinterklaas, der kommer med båd=@NL;gå i sauna juleaften=@FI;danse rundt om juletræet med levende lys=@DK
+Norsk TV|2|Hvilken tv-serie handler om {}?
+en familie og deres tjenestefolk på et stort gods=Downton Abbey;Elizabeth 2.s liv=The Crown;en kemilærer, der begynder at lave stoffer=Breaking Bad;seks venner i New York med en stamcafé=*friends;et rumvæsen, der rejser i en blå politiboks=Doctor Who;en bande i Birmingham efter Første Verdenskrig=Peaky Blinders;dødelige børnelege i Korea=Squid Game;en gul familie i Springfield=*simpsons;overlevende efter et flystyrt på en mystisk ø=Lost;børn i Hawkins og en anden dimension=Stranger Things;en amerikansk træner i engelsk fodbold=Ted Lasso;en familie, der slås om et medieimperium=Succession;zombier og overlevende i Atlanta=The Walking Dead;baller og sladder i 1800-tallets London=Bridgerton;en blå hundehvalp i Australien=Bluey;et mord på broen mellem Danmark og Sverige=Broen;byen Korsbæk i 1930’erne og 1940’erne=Matador;et hospital med spøgelser, af Lars von Trier=Riget;Casper og Frank, der gør alting pinligt=Klovn
+Verdensrommet|2|Hvilken planet {}?
+er tættest på solen=Merkur;er størst i solsystemet=Jupiter;kaldes den røde planet=Mars;er varmest=Venus;har de mest kendte ringe=Saturn;ligger næsten på siden=Uranus;er længst fra solen=Neptun;har den store røde plet=Jupiter;har vulkanen Olympus Mons=Mars;er den eneste, hvor vi ved, at der er liv=Jorden;har månen Titan=Saturn;har månen Europa=Jupiter;kaldes morgenstjernen=Venus
+Myter og sagn|2|Hvad var {} gud eller gudinde for hos grækerne?
+Zeus=Himlen og lynet;Poseidon=Havet;Hades=Underverdenen;Afrodite=Kærligheden;Athene=Visdommen;Ares=Krigen;Dionysos=Vinen og festen;Artemis=Jagten;Demeter=Høsten;Hefaistos=Ilden og smedjen;Nike=Sejren;Hypnos=Søvnen
+Myter og sagn|3|Hvilken græsk gud kaldte romerne {}?
+Jupiter=Zeus;Neptun=Poseidon;Mars=Ares;Venus=Afrodite;Merkur=Hermes;Diana=Artemis;Vulcan=Hefaistos;Minerva=Athene;Juno=Hera;Bacchus=Dionysos;Pluto=Hades;Amor=Eros
+Myter og sagn|2|Hvem i den nordiske mytologi {}?
+har hammeren Mjølner=Thor;gav et øje for visdom=Odin;kører i en vogn trukket af katte=Freja;er kendt for tricks og for at skifte skikkelse=Loke;bliver dræbt af en mistelten=Balder;vogter regnbuebroen=Heimdal;mister en hånd til Fenrisulven=Tyr;har hår af guld=Sif;har ungdommens æbler=Idun
+Oppfinnelser|2|I hvilket land blev {} opfundet?
+ostehøvlen=@NO;Lego=@DK;insulinpennen=@DK;krudtet=@CN;papiret=@CN;Tetris=Sovjetunionen;dynamitten=@SE;trepunktsselen=@SE;den moderne kuglepen=@HU;Rubiks terning=@HU;velcro=@CH;QR-koden=@JP;karaoke=@JP;varmluftsballonen=@FR;blindskriften=@FR;damptoget=@GB;basketball=@US;mikroskopet=@NL;aspirin=@DE;Karl Benz’ benzinbil=@DE;Voltas batteri=@IT
+Eventyr|1|Hvilket eventyr handler om {}?
+en pige, der taber en glassko=*askepott;en ulv, der klæder sig ud som bedstemor=Rødhætte;et hus af honningkage=Hans og Grete;en pige med langt hår i et tårn=Rapunzel;en prinsesse, der sover i hundrede år=Tornerose;syv dværge og et forgiftet æble=Snehvide;en ulv, der puster huse omkuld=De tre små grise;en dreng, der klatrer op i skyerne=Jack og bønnestagen;en pige, der smager på tre skåle grød=Guldlok;en hersker uden tøj på=Kejserens nye klæder;en svaneunge, som ingen genkender=Den grimme ælling;tre geder og en trold=De tre bukke Bruse;en prinsesse, der mærker en ært gennem tyve madrasser=Prinsessen på ærten;en musiker, der fjerner rotter=Rottefængeren fra Hameln;en trædukke, hvis næse vokser=Pinocchio;en soldat med ét ben=Den standhaftige tinsoldat;en fyr, der vinder prinsessen med en gedebuk og en død krage=Klods-Hans
+Dårlig forklart|2|Hvilken film er det, dårligt forklaret? {}
+Rig pige og fattig dreng skændes med et isbjerg=*titanic;Dreng, der er glemt derhjemme, skader to tyve=*hjemme;Far spørger en glemsom fisk om vej=*nemo;Gruppe går i tre film for at aflevere et smykke=*ringene;Kvinde flytter ind hos en ubehagelig mand for bibliotekets skyld=*udyret;Mand ødelægger et dyrt parkbesøg med dinosaurer=*jurassic;Pige løber fra midnat og taber en sko=*askepott;Rotte får job på en restaurant ved at trække nogen i håret=*ratatouille;Pensionist flytter uden at pakke=*oppe;Ensomt rumvæsen vil låne telefonen=*et;Legetøj bliver jaloux, da der kommer et nyt=*toystory;Kvinde slipper vejret løs på grund af handsker=*frost;Haj ødelægger sommersæsonen=*haisommer;Onkel myrder sig til tronen, mens nevøen spiser insekter=*lovenes;Mand på en bænk fortæller fremmede om at løbe=Forrest Gump;Kontormand tager en rød pille fra en fremmed=The Matrix;Pige dræber en kvinde med et hus og tager hendes sko=*oz;Bjørn fra Peru oversvømmer et badeværelse i London=Paddington;Barnepige kommer med paraply og giver børn sukker til medicinen=Mary Poppins;Trold vil have sin sump tilbage og bliver gift i stedet=Shrek;Dukke tager hjemmefra og opdager patriarkatet=Barbie;Kvinde på ferie har tre mulige fædre=Mamma Mia!
+Gått ut på dato|2|Hvad brugte man {} til?
+en telefonbog=At finde telefonnumre;en diskette=At gemme filer;en fax=At sende papir over telefonen;en blyant og et kassettebånd=At spole båndet tilbage;en walkman=At høre musik på farten;en personsøger=At få at vide, at man skulle ringe;en skrivemaskine=At skrive breve;karbonpapir=At lave en kopi, mens man skrev;en videomaskine=At optage programmer fra tv;et mørkekammer=At fremkalde billeder;en rulle=At glatte vasketøj;et blækhus=At have blæk til pennen;en regnestok=At regne;en smørkærne=At lave smør af fløde;et vaskebræt=At skrubbe tøj;et solur=At se, hvad klokken er;en overheadprojektor=At vise gennemsigtige ark i skolen
+Penger|2|Hvilket land har eller havde valutaen {}?
+rubel=@RU;yen=@JP;yuan=@CN;rupee=@IN;zloty=@PL;baht=@TH;rand=@ZA;won=@KR;forint=@HU;hryvnia=@UA;real=@BR;drakmer før euroen=@GR;lire før euroen=@IT;pesetas før euroen=@ES;escudos før euroen=@PT;gylden før euroen=@NL;D-mark før euroen=@DE;shekel=@IL
+Hjemme|2|Hvad betyder vaskesymbolet med {}?
+en balje med vand=Tåler vask;en trekant=Handler om blegning;et strygejern=Tåler strygning;en cirkel i en firkant=Handler om tørretumbling;en hånd i en balje=Vask i hånden;en cirkel=Handler om kemisk rensning
+Barndom|1|Hvilken figur {}?
+er verdens stærkeste pige=Pippi Langstrømpe;snitter træmænd i snedkerskuret=Emil fra Lønneberg;er en bjørn med prikkede seler og en pelikan som ven=Rasmus Klump;bor på taget og har propel=Karlsson på taget;har en kat, der hedder Findus=Peddersen;er en trold fra Finland=Mumitrolden;bor i en ananas under havet=Svampebob Firkant;har en onkel, der bader i penge=Anders And
+Matte|2|Hvad kalder man {}?
+det tal, man får, når man lægger sammen=Sum;det tal, man får, når man trækker fra=Differens;det tal, man får, når man ganger=Produkt;det tal, man får, når man dividerer=Kvotient;et tal, der kun kan deles med ét og sig selv=Primtal;en trekant, hvor alle sider er lige lange=Ligesidet;linjen tværs gennem cirklens midte=Diameter;afstanden rundt om en cirkel=Omkreds

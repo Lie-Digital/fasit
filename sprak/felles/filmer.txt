@@ -1,0 +1,67 @@
+# Filmtitler slik de heter i hvert land. id|en|sv|da|fi|nl|de|fr|es|it|pl|el|tr
+lovenes|The Lion King|Lejonkungen|Løvernes Konge|Leijonakuningas|De Leeuwenkoning|Der König der Löwen|Le Roi lion|El rey león|Il re leone|Król Lew|Ο Βασιλιάς των Λιονταριών|Aslan Kral
+titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Titanic|Τιτανικός|Titanik
+nemo|Finding Nemo|Hitta Nemo|Find Nemo|Nemoa etsimässä|Finding Nemo|Findet Nemo|Le Monde de Nemo|Buscando a Nemo|Alla ricerca di Nemo|Gdzie jest Nemo?|Ψάχνοντας τον Νέμο|Kayıp Balık Nemo
+potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Harry Potter|Χάρι Πότερ|Harry Potter
+ringene|The Lord of the Rings|Sagan om ringen|Ringenes Herre|Taru sormusten herrasta|The Lord of the Rings|Der Herr der Ringe|Le Seigneur des anneaux|El señor de los anillos|Il Signore degli Anelli|Władca Pierścieni|Ο Άρχοντας των Δαχτυλιδιών|Yüzüklerin Efendisi
+spokelser|Ghostbusters|Ghostbusters|Ghostbusters|Haamujengi|Ghostbusters|Ghostbusters|SOS Fantômes|Cazafantasmas|Ghostbusters|Pogromcy duchów|Ghostbusters|Hayalet Avcıları
+jurassic|Jurassic Park|Jurassic Park|Jurassic Park|Jurassic Park|Jurassic Park|Jurassic Park|Jurassic Park|Parque Jurásico|Jurassic Park|Park Jurajski|Jurassic Park|Jurassic Park
+hjemme|Home Alone|Ensam hemma|Alene hjemme|Yksin kotona|Home Alone|Kevin – Allein zu Haus|Maman, j’ai raté l’avion !|Solo en casa|Mamma, ho perso l’aereo|Kevin sam w domu|Μόνος στο Σπίτι|Evde Tek Başına
+toystory|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Toy Story|Oyuncak Hikayesi
+frost|Frozen|Frost|Frost|Frozen|Frozen|Die Eiskönigin|La Reine des neiges|Frozen|Frozen|Kraina lodu|Ψυχρά κι Ανάποδα|Karlar Ülkesi
+spider|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Örümcek Adam
+batman|Batman|Batman|Batman|Batman|Batman|Batman|Batman|Batman|Batman|Batman|Μπάτμαν|Batman
+ratatouille|Ratatouille|Råttatouille|Ratatouille|Rottatouille|Ratatouille|Ratatouille|Ratatouille|Ratatouille|Ratatouille|Ratatuj|Ρατατούης|Ratatuy
+oppe|Up|Upp|Op|Up – kohti korkeuksia|Up|Oben|Là-haut|Up|Up|Odlot|Ψηλά στον Ουρανό|Yukarı Bak
+et|E.T.|E.T.|E.T.|E.T.|E.T.|E.T.|E.T.|E.T.|E.T.|E.T.|Ε.Τ. ο Εξωγήινος|E.T.
+haisommer|Jaws|Hajen|Dødens gab|Tappajahai|Jaws|Der weiße Hai|Les Dents de la mer|Tiburón|Lo squalo|Szczęki|Τα Σαγόνια του Καρχαρία|Jaws
+panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda|Kung Fu Panda
+askepott|Cinderella|Askungen|Askepot|Tuhkimo|Assepoester|Cinderella|Cendrillon|La Cenicienta|Cenerentola|Kopciuszek|Σταχτοπούτα|Külkedisi
+pirates|Pirates of the Caribbean|Pirates of the Caribbean|Pirates of the Caribbean|Pirates of the Caribbean|Pirates of the Caribbean|Fluch der Karibik|Pirates des Caraïbes|Piratas del Caribe|Pirati dei Caraibi|Piraci z Karaibów|Οι Πειρατές της Καραϊβικής|Karayip Korsanları
+charlie|Charlie and the Chocolate Factory|Kalle och chokladfabriken|Charlie og Chokoladefabrikken|Jali ja suklaatehdas|Sjakie en de chocoladefabriek|Charlie und die Schokoladenfabrik|Charlie et la Chocolaterie|Charlie y la fábrica de chocolate|La fabbrica di cioccolato|Charlie i fabryka czekolady|Ο Τσάρλι και το Εργοστάσιο Σοκολάτας|Charlie’nin Çikolata Fabrikası
+havfrue|The Little Mermaid|Den lilla sjöjungfrun|Den lille havfrue|Pieni merenneito|De kleine zeemeermin|Arielle, die Meerjungfrau|La Petite Sirène|La sirenita|La sirenetta|Mała Syrenka|Η Μικρή Γοργόνα|Küçük Deniz Kızı
+udyret|Beauty and the Beast|Skönheten och odjuret|Skønheden og Udyret|Kaunotar ja hirviö|Belle en het Beest|Die Schöne und das Biest|La Belle et la Bête|La bella y la bestia|La bella e la bestia|Piękna i Bestia|Η Πεντάμορφη και το Τέρας|Güzel ve Çirkin
+shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Shrek|Σρεκ|Shrek
+biler|Cars|Bilar|Biler|Autot|Cars|Cars|Cars|Cars|Cars|Auta|Αυτοκίνητα|Arabalar
+walle|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E|WALL-E
+aladdin|Aladdin|Aladdin|Aladdin|Aladdin|Aladdin|Aladdin|Aladdin|Aladdín|Aladdin|Aladyn|Αλαντίν|Alaaddin
+kingkong|King Kong|King Kong|King Kong|King Kong|King Kong|King Kong|King Kong|King Kong|King Kong|King Kong|Κινγκ Κονγκ|King Kong
+rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Rocky|Ρόκι|Rocky
+sultlekene|The Hunger Games|The Hunger Games|The Hunger Games|The Hunger Games – Nälkäpeli|The Hunger Games|Die Tribute von Panem|Hunger Games|Los juegos del hambre|Hunger Games|Igrzyska śmierci|The Hunger Games|Açlık Oyunları
+zootropolis|Zootropolis|Zootropolis|Zootropolis|Zootropolis – eläinten kaupunki|Zootropolis|Zoomania|Zootopie|Zootrópolis|Zootropolis|Zwierzogród|Ζωούπολη|Zootropolis: Hayvanlar Şehri
+dalmatinere|101 Dalmatians|Pongo och de 101 dalmatinerna|101 dalmatinere|101 dalmatialaista|101 Dalmatiërs|101 Dalmatiner|Les 101 Dalmatiens|101 dálmatas|La carica dei 101|101 dalmatyńczyków|Τα 101 Σκυλιά της Δαλματίας|101 Dalmaçyalı
+martian|The Martian|The Martian|The Martian|Yksin Marsissa|The Martian|Der Marsianer|Seul sur Mars|Marte|Sopravvissuto|Marsjanin|Η Διάσωση|Marslı
+forrest|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Forrest Gump|Φόρεστ Γκαμπ|Forrest Gump
+matrix|The Matrix|The Matrix|The Matrix|Matrix|The Matrix|Matrix|Matrix|Matrix|Matrix|Matrix|The Matrix|Matrix
+oz|The Wizard of Oz|Trollkarlen från Oz|Troldmanden fra Oz|Ihmemaa Oz|De tovenaar van Oz|Der Zauberer von Oz|Le Magicien d’Oz|El mago de Oz|Il mago di Oz|Czarnoksiężnik z Oz|Ο Μάγος του Οζ|Oz Büyücüsü
+poppins|Mary Poppins|Mary Poppins|Mary Poppins|Maija Poppanen|Mary Poppins|Mary Poppins|Mary Poppins|Mary Poppins|Mary Poppins|Mary Poppins|Μαίρη Πόπινς|Mary Poppins
+barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie|Barbie
+tilbake|Back to the Future|Tillbaka till framtiden|Tilbage til fremtiden|Paluu tulevaisuuteen|Back to the Future|Zurück in die Zukunft|Retour vers le futur|Regreso al futuro|Ritorno al futuro|Powrót do przyszłości|Επιστροφή στο Μέλλον|Geleceğe Dönüş
+mamma|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!|Mamma Mia!
+jungel|The Jungle Book|Djungelboken|Junglebogen|Viidakkokirja|Jungle Book|Das Dschungelbuch|Le Livre de la jungle|El libro de la selva|Il libro della giungla|Księga dżungli|Το Βιβλίο της Ζούγκλας|Orman Çocuğu
+mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Mulan|Μουλάν|Mulan
+innsiden|Inside Out|Insidan ut|Inderst inde|Inside Out – mielen sopukoissa|Binnenstebuiten|Alles steht Kopf|Vice-versa|Del revés|Inside Out|W głowie się nie mieści|Τα Μυαλά που Κουβαλάς|Ters Yüz
+vaiana|Moana|Vaiana|Vaiana|Vaiana|Vaiana|Vaiana|Vaiana|Vaiana|Oceania|Vaiana|Βαϊάνα|Moana
+coco|Coco|Coco|Coco|Coco|Coco|Coco|Coco|Coco|Coco|Coco|Coco|Koko
+pinocchio|Pinocchio|Pinocchio|Pinocchio|Pinokkio|Pinokkio|Pinocchio|Pinocchio|Pinocho|Pinocchio|Pinokio|Πινόκιο|Pinokyo
+peterpan|Peter Pan|Peter Pan|Peter Pan|Peter Pan|Peter Pan|Peter Pan|Peter Pan|Peter Pan|Le avventure di Peter Pan|Piotruś Pan|Πίτερ Παν|Peter Pan
+rapunzel|Tangled|Trassel|To på flugt|Kaksin karkuteillä|Rapunzel|Rapunzel – Neu verföhnt|Raiponce|Enredados|Rapunzel – L’intreccio della torre|Zaplątani|Μαλλιά Κουβάρια|Karmakarışık
+grusomme|Despicable Me|Dumma mej|Grusomme mig|Itse ilkimys|Verschrikkelijke Ikke|Ich – Einfach unverbesserlich|Moi, moche et méchant|Gru, mi villano favorito|Cattivissimo me|Jak ukraść Księżyc|Εγώ, ο Απαισιότατος|Çılgın Hırsız
+drage|How to Train Your Dragon|Draktränaren|Sådan træner du din drage|Näin koulutat lohikäärmeesi|Hoe tem je een draak|Drachenzähmen leicht gemacht|Dragons|Cómo entrenar a tu dragón|Dragon Trainer|Jak wytresować smoka|Πώς να Εκπαιδεύσετε τον Δράκο σας|Ejderhanı Nasıl Eğitirsin
+utrolige|The Incredibles|Superhjältarna|De utrolige|Ihmeperhe|The Incredibles|Die Unglaublichen|Les Indestructibles|Los Increíbles|Gli Incredibili|Iniemamocni|Οι Απίθανοι|İnanılmaz Aile
+madagaskar|Madagascar|Madagaskar|Madagascar|Madagascar|Madagascar|Madagascar|Madagascar|Madagascar|Madagascar|Madagaskar|Μαδαγασκάρη|Madagaskar
+istid|Ice Age|Ice Age|Ice Age|Ice Age|Ice Age|Ice Age|L’Âge de glace|Ice Age: La edad de hielo|L’era glaciale|Epoka lodowcowa|Η Εποχή των Παγετώνων|Buz Devri
+tornerose|Sleeping Beauty|Törnrosa|Tornerose|Prinsessa Ruusunen|Doornroosje|Dornröschen|La Belle au bois dormant|La bella durmiente|La bella addormentata|Śpiąca królewna|Η Ωραία Κοιμωμένη|Uyuyan Güzel
+snohvit|Snow White and the Seven Dwarfs|Snövit och de sju dvärgarna|Snehvide og de syv små dværge|Lumikki ja seitsemän kääpiötä|Sneeuwwitje en de zeven dwergen|Schneewittchen und die sieben Zwerge|Blanche-Neige et les Sept Nains|Blancanieves y los siete enanitos|Biancaneve e i sette nani|Królewna Śnieżka i siedmiu krasnoludków|Η Χιονάτη και οι Επτά Νάνοι|Pamuk Prenses ve Yedi Cüceler
+bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Bambi|Μπάμπι|Bambi
+monster|Monsters, Inc.|Monsters, Inc.|Monsters, Inc.|Monsterit Oy|Monsters en co.|Die Monster AG|Monstres et Cie|Monstruos, S.A.|Monsters & Co.|Potwory i spółka|Μπαμπούλας Α.Ε.|Sevimli Canavarlar
+encanto|Encanto|Encanto|Encanto|Encanto|Encanto|Encanto|Encanto|Encanto|Encanto|Nasze magiczne Encanto|Encanto|Enkanto
+paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Paddington|Πάντινγκτον|Ayı Paddington
+gudfaren|The Godfather|Gudfadern|The Godfather|Kummisetä|The Godfather|Der Pate|Le Parrain|El padrino|Il padrino|Ojciec chrzestny|Ο Νονός|Baba
+schindler|Schindler’s List|Schindler’s List|Schindlers liste|Schindlerin lista|Schindler’s List|Schindlers Liste|La Liste de Schindler|La lista de Schindler|Schindler’s List|Lista Schindlera|Η Λίστα του Σίντλερ|Schindler’in Listesi
+psycho|Psycho|Psycho|Psycho|Psyko|Psycho|Psycho|Psychose|Psicosis|Psyco|Psychoza|Ψυχώ|Sapık
+gudfluene|The Birds|Fåglarna|Fuglene|Linnut|The Birds|Die Vögel|Les Oiseaux|Los pájaros|Gli uccelli|Ptaki|Τα Πουλιά|Kuşlar
+terminator|The Terminator|The Terminator|The Terminator|Terminator|The Terminator|Terminator|Terminator|Terminator|Terminator|Terminator|Εξολοθρευτής|Terminatör
+simpsons|The Simpsons|Simpsons|Simpsons|Simpsonit|The Simpsons|Die Simpsons|Les Simpson|Los Simpson|I Simpson|Simpsonowie|Οι Σίμπσονς|Simpsonlar
+got|Game of Thrones|Game of Thrones|Game of Thrones|Game of Thrones|Game of Thrones|Game of Thrones|Game of Thrones|Juego de tronos|Il Trono di Spade|Gra o tron|Game of Thrones|Game of Thrones
+friends|Friends|Vänner|Venner|Frendit|Friends|Friends|Friends|Friends|Friends|Przyjaciele|Τα Φιλαράκια|Friends

@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Το Fasit χρησιμοποιεί την κάμερα όταν βγάζετε φωτογραφίες προφίλ και φωτογραφίες σήμανσης στο παιχνίδι.";
+"NSLocalNetworkUsageDescription" = "Το Fasit βρίσκει τα κινητά που είναι στο ίδιο δωμάτιο.";
+"NSPhotoLibraryAddUsageDescription" = "Το Fasit αποθηκεύει την εικόνα της ετυμηγορίας όταν το ζητήσετε.";

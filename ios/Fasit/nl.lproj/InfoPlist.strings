@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Fasit gebruikt de camera als jullie profielfoto’s en politiefoto’s maken in het spel.";
+"NSLocalNetworkUsageDescription" = "Fasit vindt de telefoons die in dezelfde kamer zitten.";
+"NSPhotoLibraryAddUsageDescription" = "Fasit bewaart de foto van het vonnis als jullie daarom vragen.";

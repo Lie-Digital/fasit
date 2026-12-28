@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Fasit bruger kameraet, når I tager profilbilleder og forbryderbilleder i spillet.";
+"NSLocalNetworkUsageDescription" = "Fasit finder de telefoner, der er med i samme rum.";
+"NSPhotoLibraryAddUsageDescription" = "Fasit gemmer billedet af dommen, når I beder om det.";

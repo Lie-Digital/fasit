@@ -4,8 +4,10 @@ import WebKit
 /// Spillfilene ligger i appen, i mappa Web. De får en egen adresse, fasit://spill/,
 /// slik at lagring og bilder virker som på et vanlig nettsted.
 enum Nettside {
+    static let mappe = Bundle.main.resourceURL!.appendingPathComponent("Web").standardizedFileURL
+
     static func adresse(tv: String? = nil) -> URL {
-        URL(string: "fasit://spill/" + (Sprak.engelsk ? "en.html" : "index.html") + (tv.map { "?tv=" + $0 } ?? ""))!
+        URL(string: "fasit://spill/" + (Sprak.kode == "nb" ? "index.html" : Sprak.kode + ".html") + (tv.map { "?tv=" + $0 } ?? ""))!
     }
 
     static func lag(tv: Bool, mottaker: WKScriptMessageHandler) -> WKWebView {
@@ -59,7 +61,7 @@ private final class Svak: NSObject, WKScriptMessageHandler {
 final class Filer: NSObject, WKURLSchemeHandler {
     private static let typer = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8",
                                 "webp": "image/webp", "svg": "image/svg+xml", "woff2": "font/woff2"]
-    private let mappe = Bundle.main.resourceURL!.appendingPathComponent("Web").standardizedFileURL
+    private let mappe = Nettside.mappe
 
     func webView(_ webView: WKWebView, start oppgave: WKURLSchemeTask) {
         let url = oppgave.request.url!
@@ -80,18 +82,28 @@ final class Filer: NSObject, WKURLSchemeHandler {
 
 /// Språket spillet vises på. Valget gjøres i Innstillinger i spillet, og huskes av appen.
 enum Sprak {
-    static var engelsk: Bool { (Lager.les("fasit.sprak") ?? forvalg(Locale.preferredLanguages, omrade)) == "en" }
+    /// Tekstene appen viser selv, for hvert språk spillet finnes på. Ligger i ios/web/tekster.json.
+    static let tekster: [String: [String: String]] = {
+        guard let data = try? Data(contentsOf: Nettside.mappe.appendingPathComponent("tekster.json")) else { return [:] }
+        return (try? JSONDecoder().decode([String: [String: String]].self, from: data)) ?? [:]
+    }()
 
-    /// Norsk for dem som har norsk på telefonen eller bor i Norge, ellers engelsk.
-    static func forvalg(_ sprak: [String], _ omrade: String?) -> String {
-        let forste = sprak.first?.prefix(2).lowercased() ?? ""
-        return ["nb", "nn", "no"].contains(forste) || omrade == "NO" ? "nb" : "en"
+    static var kode: String {
+        if let valgt = Lager.les("fasit.sprak"), tekster[valgt] != nil { return valgt }
+        return forvalg(Locale.preferredLanguages, Locale.current.region?.identifier)
     }
 
-    /// Tekst appen viser selv, utenfor nettsiden.
-    static func tekst(_ norsk: String, _ english: String) -> String { engelsk ? english : norsk }
+    /// Telefonens språk når spillet finnes på det, ellers engelsk. Med engelsk telefon i Norge blir det norsk.
+    static func forvalg(_ sprak: [String], _ omrade: String?) -> String {
+        let forste = String(sprak.first?.split(separator: "-").first ?? "").lowercased()
+        if ["nb", "nn", "no"].contains(forste) { return "nb" }
+        if forste != "en", tekster[forste] != nil { return forste }
+        return omrade == "NO" ? "nb" : "en"
+    }
 
-    private static var omrade: String? { Locale.current.region?.identifier }
+    static func tekst(_ navn: String, _ verdi: String = "") -> String {
+        (tekster[kode]?[navn] ?? tekster["en"]?[navn] ?? "").replacingOccurrences(of: "{0}", with: verdi)
+    }
 }
 
 /// En kopi av nettlagringen i appens egen mappe.

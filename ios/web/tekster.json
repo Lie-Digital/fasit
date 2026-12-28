@@ -1,0 +1,145 @@
+{
+ "nb": {
+  "nettTittel": "Fasit når ikke de andre mobilene",
+  "nett": "Slå på Lokalt nettverk for Fasit i Innstillinger, så virker rommet.",
+  "aapneInnst": "Åpne Innstillinger",
+  "ikkeNaa": "Ikke nå",
+  "postTittel": "Fant ingen e-postapp",
+  "post": "Skriv til {0}",
+  "kopier": "Kopier adressen",
+  "lukk": "Lukk",
+  "vent": "Trykk «Vis på TV» på mobilen"
+ },
+ "en": {
+  "nettTittel": "Fasit can’t reach the other phones",
+  "nett": "Turn on Local Network for Fasit in Settings, and the room will work.",
+  "aapneInnst": "Open Settings",
+  "ikkeNaa": "Not now",
+  "postTittel": "No email app found",
+  "post": "Write to {0}",
+  "kopier": "Copy the address",
+  "lukk": "Close",
+  "vent": "Tap “Show on TV” on your phone"
+ },
+ "sv": {
+  "nettTittel": "Fasit når inte de andra mobilerna",
+  "nett": "Slå på Lokalt nätverk för Fasit i Inställningar, så fungerar rummet.",
+  "aapneInnst": "Öppna Inställningar",
+  "ikkeNaa": "Inte nu",
+  "postTittel": "Hittade ingen mejlapp",
+  "post": "Skriv till {0}",
+  "kopier": "Kopiera adressen",
+  "lukk": "Stäng",
+  "vent": "Tryck på ”Visa på tv” på mobilen"
+ },
+ "da": {
+  "nettTittel": "Fasit kan ikke nå de andre telefoner",
+  "nett": "Slå Lokalt netværk til for Fasit i Indstillinger, så virker rummet.",
+  "aapneInnst": "Åbn Indstillinger",
+  "ikkeNaa": "Ikke nu",
+  "postTittel": "Fandt ingen mailapp",
+  "post": "Skriv til {0}",
+  "kopier": "Kopiér adressen",
+  "lukk": "Luk",
+  "vent": "Tryk på »Vis på tv« på telefonen"
+ },
+ "fi": {
+  "nettTittel": "Fasit ei saa yhteyttä muihin puhelimiin",
+  "nett": "Laita Paikallinen verkko päälle Fasitille Asetuksissa, niin huone toimii.",
+  "aapneInnst": "Avaa Asetukset",
+  "ikkeNaa": "Ei nyt",
+  "postTittel": "Sähköpostiappia ei löytynyt",
+  "post": "Kirjoita osoitteeseen {0}",
+  "kopier": "Kopioi osoite",
+  "lukk": "Sulje",
+  "vent": "Napauta puhelimessa ”Näytä TV:ssä”"
+ },
+ "nl": {
+  "nettTittel": "Fasit kan de andere telefoons niet bereiken",
+  "nett": "Zet Lokaal netwerk aan voor Fasit in Instellingen, dan werkt de kamer.",
+  "aapneInnst": "Open Instellingen",
+  "ikkeNaa": "Niet nu",
+  "postTittel": "Geen mailapp gevonden",
+  "post": "Schrijf naar {0}",
+  "kopier": "Kopieer het adres",
+  "lukk": "Sluit",
+  "vent": "Tik op je telefoon op ‘Toon op tv’"
+ },
+ "de": {
+  "nettTittel": "Fasit erreicht die anderen Handys nicht",
+  "nett": "Schalte in den Einstellungen „Lokales Netzwerk“ für Fasit ein, dann klappt der Raum.",
+  "aapneInnst": "Einstellungen öffnen",
+  "ikkeNaa": "Nicht jetzt",
+  "postTittel": "Keine Mail-App gefunden",
+  "post": "Schreib an {0}",
+  "kopier": "Adresse kopieren",
+  "lukk": "Schließen",
+  "vent": "Tippe auf dem Handy auf „Auf dem TV zeigen“"
+ },
+ "fr": {
+  "nettTittel": "Fasit ne trouve pas les autres téléphones",
+  "nett": "Active « Réseau local » pour Fasit dans Réglages, et le salon fonctionnera.",
+  "aapneInnst": "Ouvrir Réglages",
+  "ikkeNaa": "Pas maintenant",
+  "postTittel": "Aucune app de mail trouvée",
+  "post": "Écris à {0}",
+  "kopier": "Copier l’adresse",
+  "lukk": "Fermer",
+  "vent": "Touche « Afficher sur la télé » sur ton téléphone"
+ },
+ "es": {
+  "nettTittel": "Fasit no encuentra los otros móviles",
+  "nett": "Activa «Red local» para Fasit en Ajustes y la sala funcionará.",
+  "aapneInnst": "Abrir Ajustes",
+  "ikkeNaa": "Ahora no",
+  "postTittel": "No hay ninguna app de correo",
+  "post": "Escribe a {0}",
+  "kopier": "Copiar la dirección",
+  "lukk": "Cerrar",
+  "vent": "Toca «Ver en la tele» en el móvil"
+ },
+ "it": {
+  "nettTittel": "Fasit non trova gli altri telefoni",
+  "nett": "Attiva “Rete locale” per Fasit in Impostazioni e la stanza funzionerà.",
+  "aapneInnst": "Apri Impostazioni",
+  "ikkeNaa": "Non ora",
+  "postTittel": "Nessuna app di posta trovata",
+  "post": "Scrivi a {0}",
+  "kopier": "Copia l’indirizzo",
+  "lukk": "Chiudi",
+  "vent": "Tocca “Mostra sulla TV” sul telefono"
+ },
+ "pl": {
+  "nettTittel": "Fasit nie widzi innych telefonów",
+  "nett": "Włącz „Sieć lokalna” dla Fasit w Ustawieniach, a pokój zadziała.",
+  "aapneInnst": "Otwórz Ustawienia",
+  "ikkeNaa": "Nie teraz",
+  "postTittel": "Nie znaleziono aplikacji poczty",
+  "post": "Napisz na {0}",
+  "kopier": "Skopiuj adres",
+  "lukk": "Zamknij",
+  "vent": "Dotknij „Pokaż na TV” na telefonie"
+ },
+ "el": {
+  "nettTittel": "Το Fasit δεν βρίσκει τα άλλα κινητά",
+  "nett": "Ενεργοποίησε το «Τοπικό δίκτυο» για το Fasit στις Ρυθμίσεις και το δωμάτιο θα δουλέψει.",
+  "aapneInnst": "Άνοιγμα Ρυθμίσεων",
+  "ikkeNaa": "Όχι τώρα",
+  "postTittel": "Δεν βρέθηκε εφαρμογή email",
+  "post": "Γράψε στο {0}",
+  "kopier": "Αντιγραφή διεύθυνσης",
+  "lukk": "Κλείσιμο",
+  "vent": "Πάτησε «Δείξε στην τηλεόραση» στο κινητό"
+ },
+ "tr": {
+  "nettTittel": "Fasit diğer telefonlara ulaşamıyor",
+  "nett": "Ayarlar’da Fasit için Yerel Ağ’ı aç, oda çalışsın.",
+  "aapneInnst": "Ayarlar’ı aç",
+  "ikkeNaa": "Şimdi değil",
+  "postTittel": "E-posta uygulaması bulunamadı",
+  "post": "{0} adresine yaz",
+  "kopier": "Adresi kopyala",
+  "lukk": "Kapat",
+  "vent": "Telefonda “TV’de göster”e dokun"
+ }
+}

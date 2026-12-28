@@ -110,13 +110,13 @@ final class FasitTests: XCTestCase {
         XCTAssertEqual(Sprak.forvalg(["nb-NO"], "US"), "nb")
         XCTAssertEqual(Sprak.forvalg(["en-GB"], "NO"), "nb")
         XCTAssertEqual(Sprak.forvalg(["en-US"], "US"), "en")
-        XCTAssertEqual(Sprak.forvalg(["de-DE", "nb-NO"], "DE"), "en")
+        XCTAssertEqual(Sprak.forvalg(["de-DE", "nb-NO"], "DE"), "de")
         let web = mobil.web!
         try await forsiden(web)
         XCTAssertEqual(Nettside.adresse().absoluteString, "fasit://spill/index.html")
         let innst = "const b = document.createElement('button'); b.dataset.a = 'ga'; b.dataset.v = 'innst'; document.getElementById('app').append(b); b.click(); "
         _ = try await js(web, innst + "return 1")
-        _ = try? await js(web, "document.querySelector('[data-a=sprak]').click(); return 1")
+        _ = try? await js(web, "document.querySelector('[data-v=sprak]').click(); setTimeout(() => document.querySelector('[data-a=sprak][data-v=en]').click(), 600); return 1")
         try await vent("den engelske siden", web, "document.documentElement.lang === 'en-GB' && document.body.innerText.includes('Join a room')", sek: 60)
         XCTAssertEqual(Lager.les("fasit.sprak"), "en")
         XCTAssertEqual(Nettside.adresse(tv: "ABCD").absoluteString, "fasit://spill/en.html?tv=ABCD")
@@ -125,7 +125,7 @@ final class FasitTests: XCTestCase {
         let tekst = try await js(web, "return document.body.innerText + document.querySelector('.personvern').href")
         XCTAssertTrue(tekst.contains("Settings") && tekst.contains("liedigital.com/fasit/privacy"), tekst)
         try await bilde(web, "1d-settings")
-        _ = try? await js(web, "document.querySelector('[data-a=sprak]').click(); return 1")
+        _ = try? await js(web, "document.querySelector('[data-v=sprak]').click(); setTimeout(() => document.querySelector('[data-a=sprak][data-v=nb]').click(), 600); return 1")
         try await vent("tilbake til norsk", web, "document.documentElement.lang === 'nb' && !!document.querySelector('[data-a]')", sek: 60)
         XCTAssertEqual(Lager.les("fasit.sprak"), "nb")
     }

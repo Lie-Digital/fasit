@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Fasit utilise l’appareil photo quand vous prenez des photos de profil et des photos d’identité judiciaire dans le jeu.";
+"NSLocalNetworkUsageDescription" = "Fasit trouve les téléphones qui sont dans le même salon.";
+"NSPhotoLibraryAddUsageDescription" = "Fasit enregistre l’image du verdict quand vous le demandez.";

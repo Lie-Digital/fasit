@@ -1,0 +1,2125 @@
+// Domande e carte in italiano. Le liste sono scritte per la lingua, non tradotte parola per parola
+>HVEM
+Chi resisterebbe meno da solo su un’isola deserta?
+Chi scrive “sto arrivando” quando è ancora a letto?
+Chi abboccherebbe a un SMS chiaramente falso?
+Chi diventerà famoso per qualcosa di totalmente inutile?
+Chi ha più messaggi non letti?
+Chi si perderebbe con una mappa in mano?
+Chi ride per primo quando bisogna essere seri?
+Chi eviterebbe una multa a forza di parlare?
+Chi cerca la risposta su Google di nascosto?
+Chi sarebbe un pessimo presidente del Consiglio?
+Chi arriva sempre per primo a tavola?
+Chi ha più schede aperte sul telefono?
+Chi piangerebbe per una pubblicità?
+Chi vincerebbe una discussione contro un muro?
+Chi ha comprato qualcosa che non ha mai usato?
+Chi si offrirebbe per andare su Marte?
+Chi tiene meglio un segreto?
+Chi si iscriverebbe a un reality?
+Chi trasforma un raffreddore in una tragedia?
+Chi si addormenta per primo davanti a un film?
+Chi fonderebbe una band senza saper suonare?
+Chi ha i gusti musicali più strani?
+Chi resisterebbe di più senza telefono?
+Chi parla di più con gli animali?
+Chi dimenticherebbe il proprio compleanno?
+Chi si porta troppi bagagli per un weekend?
+Chi legge prima le istruzioni?
+Chi avrà un giorno la sua statua?
+Chi ingannerebbe tutti come sabotatore?
+Chi fotografa di più il cibo?
+Chi perderebbe a scacchi contro un bambino di dieci anni?
+Chi protesta di più per le risposte?
+>OPPDRAG
+Di’ l’alfabeto al contrario dalla L alla A, senza errori.
+Stai su un piede solo e di’ dieci capitali.
+Racconta una barzelletta che faccia ridere almeno una persona in 30 secondi.
+Disegna il giudice a occhi chiusi, così bene che gli altri lo riconoscano.
+Commenta quello che fa chi ti sta accanto come se fosse la finale dei Mondiali.
+Parla per 30 secondi delle fette biscottate senza dire “ehm” e senza fermarti.
+Di’ sette animali che iniziano per C in 30 secondi.
+Fai sbadigliare qualcuno in meno di un minuto.
+Conduci un telegiornale serissimo su quello che c’è sul tavolo.
+Batti con le mani il ritmo di una canzone famosa finché qualcuno la riconosce.
+Di’ tre volte “Sopra la panca la capra campa, sotto la panca la capra crepa” senza errori e senza ridere.
+Tieni un cucchiaio in equilibrio sul naso per dieci secondi.
+Vendi al giudice una forchetta normale in 30 secondi.
+Di’ otto Paesi europei con la loro capitale.
+Cammina come tre animali diversi. Gli altri devono indovinarli tutti.
+Conta all’indietro di tre in tre da 50, più che puoi, senza errori.
+Resta serissimo per 30 secondi mentre gli altri provano a farti ridere.
+Inventa una rima su ogni persona al tavolo.
+Ripeti al contrario una frase di otto parole inventata dal giudice.
+Costruisci con cinque oggetti una torre che resti in piedi dieci secondi.
+>OPPDRAG_MER
+Leggi il tuo ultimo messaggio con voce drammatica.
+Lascia che gli altri scrivano il tuo stato, senza pubblicarlo.
+Fai un’arringa in difesa della tua peggiore abitudine.
+Fai uno spot pubblicitario per la persona alla tua destra.
+Chiama qualcuno e canta “Tanti auguri a te”, anche se non è il compleanno di nessuno.
+--
+Inventa un ballo, dagli un nome e insegnalo a tutti in 60 secondi.
+Fai un discorso di nozze per due oggetti sul tavolo.
+Fai il DJ per 30 secondi, solo con la bocca.
+Fai cantare un ritornello a tutta la stanza.
+Imita una persona presente. Gli altri devono indovinare chi è.
+--
+Prova la tua peggiore frase da rimorchio su una lampada.
+Scrivi un profilo di incontri per la persona di fronte e leggilo ad alta voce.
+Racconta il tuo peggior appuntamento in esattamente 30 secondi.
+Guarda un avversario negli occhi per 30 secondi senza ridere.
+>FORKLAR
+Titanic
+Frozen
+Harry Potter
+Il Signore degli Anelli
+Mary Poppins
+Il re leone
+Jurassic Park
+James Bond
+Star Wars
+Mamma, ho perso l’aereo
+La vita è bella
+Shrek
+Cenerentola
+Il mago di Oz
+Alice nel Paese delle Meraviglie
+Spider-Man
+Pinocchio
+Fantozzi
+Alla ricerca di Nemo
+Bohemian Rhapsody
+Tu scendi dalle stelle
+Azzurro
+Volare
+Dancing Queen
+Usain Bolt
+Valentino Rossi
+Neil Armstrong
+La Befana
+Il papa
+Batman
+Cappuccetto Rosso
+Paperino
+Napoleone
+Cleopatra
+Riccioli d’oro e i tre orsi
+La fabbrica di cioccolato
+Minecraft
+Mario Kart
+Montalbano
+Dentista
+>TABLA
+Titanic
+Lo sbarco sulla Luna
+L’ultima cena
+Romolo e Remo con la lupa
+Un rigore nella finale dei Mondiali
+I tre porcellini
+Mamma, ho perso l’aereo
+Un matrimonio in cui va tutto storto
+Il cenone della vigilia in famiglia
+I passeggeri di un aereo con turbolenze
+Cenerentola prova la scarpetta
+Una foto di famiglia del 1890
+Il traguardo di una maratona
+Il primo giorno di scuola
+Turisti che raddrizzano la torre di Pisa
+>LYD
+Macchina del caffè
+Gabbiano
+Motosega
+Sveglia
+Mucca
+Treno
+Popcorn
+Aspirapolvere
+Cavallo
+Russare
+Elicottero
+Campanello
+Due gatti che litigano
+Pioggia
+Fuochi d’artificio
+Trattore
+Neonato
+Asciugacapelli
+Gufo
+Auto da corsa
+Fantasma
+Macchina da scrivere
+Gomma da masticare
+Maiale
+Bicicletta
+Ascensore
+Tamburo
+Zanzara
+Sega
+Bolle di sapone
+Pecora
+Trapano del dentista
+>HENT
+Portate qualcosa che vi mostra al contrario|Uno specchio
+Portate qualcosa che ha i denti ma non morde|Un pettine o una sega
+Portate qualcosa che ha il manico ma non apre nessuna porta|Una tazza
+Portate qualcosa che si accorcia con l’età|Una candela o una matita
+Portate qualcosa che ha il dorso ma non le zampe|Un libro
+Portate qualcosa pieno di buchi che però trattiene l’acqua|Una spugna
+Portate qualcosa con quattro angoli fatto per una testa|Un cuscino
+Portate qualcosa che una volta era un albero|Carta, una matita o qualcosa di legno
+Portate qualcosa di dentellato che serve solo per una serratura|Una chiave
+Portate qualcosa fatto in Cina|Guardate l’etichetta
+Portate qualcosa più vecchio di tutti i presenti|Dovete spiegare perché
+Portate qualcosa che misura ma non è un orologio|Un righello, un termometro o una bilancia
+Portate qualcosa che ha la linguetta e cammina per strada|Una scarpa
+Portate qualcosa di blu e rotondo che non si mangia|Decide il giudice
+Portate qualcosa che inizia per W, X o Y|Valgono anche i marchi
+Portate qualcosa che ha esattamente dodici di qualcosa|Per esempio un orologio
+>OMVENDT
+Solo il martedì
+Quattro, ma solo se piove
+Perché il vicino l’ha visto
+Sotto il divano
+No, era una capra
+Circa cinquecento euro
+Chiedilo a tua madre
+Sta scritto in piccolo
+Con un po’ di senape
+1492
+Solo in retromarcia
+Quello a sinistra
+Mai nella vasca da bagno
+Due volte al giorno
+Il presidente del Consiglio
+In Molise è normalissimo
+>KJENNER
+Qual è la cosa più strana di cui hai paura?
+Quale piatto potresti mangiare ogni giorno per un anno?
+Che cosa compreresti per prima cosa se vincessi un milione?
+Quale superpotere sceglieresti?
+Quale app usi di più?
+Dove andresti se potessi partire domani?
+Quale rumore ti dà più sui nervi?
+Che cosa volevi fare da grande?
+Di quale canzone sai tutte le parole?
+A quale animale somigli di più?
+Di che cosa vai più fiero o fiera quest’anno?
+Che cosa salveresti per prima se la casa andasse a fuoco?
+Qual è la tua stagione preferita?
+Qual è il tuo trucco migliore per non lavare i piatti?
+Con quale personaggio famoso vorresti cenare?
+Qual è l’ultima cosa che ti ha fatto ridere davvero?
+>HVISKE
+Quanti angoli hanno in tutto tre quadrati e un triangolo?|15
+Quale lettera viene due posti dopo la P nell’alfabeto?|R
+Quante zampe hanno in tutto due gatti e una gallina?|Dieci
+Quale colore viene mescolando blu e giallo?|Verde
+Quale mese viene quattro mesi dopo marzo?|Luglio
+Quanti minuti ci sono in un’ora e mezza?|90
+Quale animale fa “qua qua” e nuota nello stagno?|L’anatra
+Quale giorno viene tre giorni dopo sabato?|Martedì
+Quante ruote hanno in tutto due auto e un triciclo?|11
+Qual è la capitale del Paese a forma di stivale?|Roma
+>SKATT
+un calzino che nessuno ha ai piedi
+qualcosa di giallo
+un cucchiaino
+un libro con un numero nel titolo
+un caricatore
+qualcosa che profuma
+una calamita da frigo
+qualcosa con le ruote
+>FORBUDT
+sì
+no
+io
+okay
+cosa
+allora
+>TABU
+sì e no
+sì, no e io
+“ehm” e “cioè”
+tutti i numeri
+i nomi dei presenti
+le parole che iniziano per S
+>EDER
+Giuro di dire la verità, di sparare fandonie solo quando ne vale la pena e di non dire mai che lo sapevo già dopo aver letto la soluzione.
+Giuro sul mio onore e sull’ultima fetta di pizza che perderò con dignità e vincerò senza pietà.
+Non cercherò su Google, non sussurrerò e non darò la colpa alla mia squadra. Almeno non ad alta voce.
+Riconosco che il giudice ha sempre ragione, soprattutto quando sbaglia.
+Prometto di protestare ad alta voce, di ridere di me e di non scappare in cucina quando tocca a me.
+So che tutto quello che dirò stasera potrà essere e sarà usato contro di me nel gruppo WhatsApp.
+>DEBATT
+L’ananas sulla pizza dovrebbe essere vietato?
+Si può bere il cappuccino dopo pranzo?
+Il proprio compleanno dovrebbe essere festivo?
+Si può prendere l’ultima fetta di torta senza chiedere?
+I gatti sono meglio dei cani?
+Si lavano i piatti prima o dopo il dolce?
+Si possono tenere gli addobbi di Natale tutto l’anno?
+Si possono spezzare gli spaghetti?
+La carta igienica va srotolata dal davanti?
+Bisognerebbe abolire i compiti?
+Si può dire che l’acqua è bagnata?
+Il latte va messo prima dei cereali?
+I calzini con i sandali sono accettabili?
+Panettone o pandoro?
+--
+Si possono leggere i messaggi degli altri se sono in vista?
+Deve pagare chi invita a cena?
+Si può andare al cinema da soli il sabato sera?
+Si può uscire da un gruppo senza spiegazioni?
+È peggio arrivare tardi o troppo presto?
+Bisogna dire agli amici che cantano male?
+Un vocale di più di un minuto è un reato?
+--
+Si può andare via da una festa senza salutare?
+Il karaoke dovrebbe essere obbligatorio?
+I postumi sono una buona scusa per annullare un impegno?
+Il DJ deve accettare richieste?
+È meglio cantare che ballare?
+--
+Si può restare amici di un ex?
+Si può uscire con due persone nello stesso periodo?
+Bisogna cercare su Google la persona prima dell’appuntamento?
+Guardare la puntata successiva senza il partner è tradire?
+Bisogna dire che non si è interessati o basta sparire?
+>LINEUP
+tornerebbe dal corso di ceramica con un blocco senza forma
+resisterebbe di più su un’isola deserta
+farebbe amicizia con l’orso
+si perderebbe da IKEA
+ha più cose in tasca in questo momento
+dimenticherebbe il proprio compleanno
+vincerebbe “MasterChef”
+uscirebbe per primo dall’“Isola dei famosi”
+riderebbe al funerale in un film
+parla agli animali come se rispondessero
+ci mette di più a scegliere il gusto del gelato
+convincerebbe i prof ad abolire i compiti
+si addormenta al cinema
+potrebbe avere un gemello segreto
+legge le istruzioni solo alla fine
+risponderebbe “anche a te” al cameriere che dice “buon appetito”
+ha più screenshot inutili
+vincerebbe una gara di pisolini
+mangia dal piatto degli altri giurando di non avere fame
+ha la voce arrabbiata migliore
+piangerebbe per una pubblicità
+resisterebbe di più senza telefono
+apre i regali con più cura
+dice “allora vado” e resta un’altra ora
+ha più cibo nello zaino
+adotterebbe un piccione
+perderebbe una gara di sguardi con un gatto
+sarebbe il prof migliore
+sarebbe la spia peggiore
+risponde al saluto destinato a un altro
+ha più progetti lasciati a metà
+premerebbe il pulsante con scritto “Non premere”
+darebbe a una stella il nome di un biscotto
+resterebbe incastrato in una porta girevole
+ride della propria battuta prima di finirla
+vincerebbe al gioco delle sedie a ogni costo
+sarebbe primo in fila per gli assaggi gratis
+ha un piano per l’invasione degli zombi
+chiederebbe scusa a un lampione
+porterebbe un gioco da tavolo sull’isola deserta
+--
+risponde “arrivo” dalla doccia
+farebbe un podcast che nessuno ha chiesto
+farebbe cacciare il gruppo dall’escape room
+litiga con il navigatore
+ha 4000 email non lette
+si iscrive a una maratona e se ne pente il giorno dopo
+venderebbe sabbia nel Sahara
+manda un messaggio su qualcuno proprio a quella persona
+cerca i sintomi su Google e scrive testamento
+diventa influencer di qualcosa di molto strano
+finirebbe per litigare con un sindaco
+compra una barca senza saper navigare
+ci mette di più a scrivere “ok”
+si prende i complimenti per l’idea di un altro
+ha l’elenco di scuse più lungo
+dà una stella su cinque al meteo
+sa le password di tutti
+litiga con la cassa automatica
+ha letto tutto il gruppo senza rispondere
+si licenzia con una cartolina
+--
+balla per primo sulla pista vuota
+vuole un cornetto alle quattro del mattino
+si impossessa della cassa senza chiedere
+finisce la serata a casa di sconosciuti
+ha “perso” più volte la giacca
+canta più forte e sa meno parole
+fa un discorso che nessuno ha chiesto
+conosce tutta la festa in dieci minuti
+filosofeggia in cucina
+dice “solo un’oretta” e va via per ultimo
+crea un gruppo nuovo in piena notte
+sfida sconosciuti a braccio di ferro
+si sveglia con le scarpe di un altro
+fa amicizia con il tassista
+prepara la spaghettata di mezzanotte per tutti
+piange per l’ultima canzone
+--
+scriverebbe a un ex stasera
+ha evitato un conto facendo gli occhi dolci
+andrebbe a “Primo appuntamento”
+ha la cronologia più interessante
+si sposerebbe a Las Vegas dopo una settimana
+ha lasciato più messaggi visualizzati e senza risposta
+arriva fino al 2014 nel profilo di chi gli piace
+dimenticherebbe il nome dell’appuntamento
+avrebbe più match con il profilo peggiore
+ha un segreto che lascerebbe tutti a bocca aperta
+userebbe la peggior frase da rimorchio
+direbbe “ti amo” per primo e troppo presto
+mentirebbe sull’età e si farebbe scoprire
+ha baciato più persone senza saperne il nome
+>HVEM_MER
+Chi sarebbe peggio a un primo appuntamento?
+Chi ci mette di più a rispondere nel gruppo?
+Chi ha la cronologia più imbarazzante?
+Chi venderebbe gli amici per una pizza gratis?
+Chi ha raccontato più volte la stessa storia?
+Chi si sposerà per primo?
+Chi sarebbe il coinquilino peggiore?
+Chi spende di più in cose inutili?
+Chi ha la scusa migliore per tutto?
+Chi verrebbe licenziato il primo giorno?
+Chi dà i consigli peggiori con più sicurezza?
+Chi resisterebbe di più senza wifi?
+Chi verrebbe riconosciuto dal cane poliziotto?
+Chi ha la vita più movimentata?
+Chi diventerebbe milionario per sbaglio?
+Chi ha annullato un impegno per restare a letto?
+Chi leggerebbe un diario trovato in giro?
+Chi si dimentica sempre di restituire i soldi?
+Chi sa perdere peggio?
+Chi entrerebbe in una setta per il buffet?
+--
+Chi va per primo in pista?
+Chi si addormenta sul divano prima di mezzanotte?
+Chi si impossessa della musica senza chiedere?
+Chi manda più messaggi di cui si pente?
+Chi racconta segreti dopo l’una?
+Chi vuole sempre fare l’ultimo giro?
+Chi perderebbe le chiavi stasera?
+Chi fa il discorso più lungo?
+Chi balla peggio con più gioia?
+Chi ha il miglior talento nascosto a una festa?
+Chi farebbe amicizia con il buttafuori?
+Chi sparisce senza salutare?
+Chi domani sarà fresco come una rosa?
+Chi ordinerebbe da mangiare per dieci?
+Chi diventa più sincero a tarda notte?
+Chi farebbe partire un trenino in salotto?
+--
+Chi ha avuto l’appuntamento peggiore?
+Chi manderebbe il messaggio sbagliato alla persona sbagliata?
+Chi ha baciato la persona più inaspettata?
+Chi farebbe match con il proprio capo?
+Chi ha le foto più compromettenti sul telefono?
+Chi si sposerebbe per soldi?
+Chi si innamora più in fretta?
+Chi ha i gusti peggiori in amore?
+Chi tornerebbe con un ex?
+Chi ci prova senza accorgersene?
+Chi ha più segreti?
+Chi farebbe per primo il bagno senza costume?
+Chi ha la frase da rimorchio migliore?
+Chi scriverebbe l’autobiografia più scandalosa?
+>KJENNER_MER
+Qual è la cosa più stupida che hai comprato?
+Chi dei presenti porteresti su un’isola deserta?
+Qual è la tua abitudine più fastidiosa?
+Che cosa hai notato per prima della persona alla tua sinistra?
+Su che cosa hai mentito nel curriculum?
+Qual è la cosa più infantile che fai ancora?
+Quale regola infrangi più spesso?
+Che cosa dici che ti piace anche se non è vero?
+--
+Qual è la tua canzone da festa?
+Qual è la cosa più stupida che hai detto a una festa?
+Qual è il tuo momento più imbarazzante in pubblico?
+Che cosa dici sempre quando ti diverti troppo?
+Dove ti sei addormentato o addormentata per sbaglio?
+Qual è la tua mossa di ballo segreta?
+Qual è stata la festa migliore della tua vita?
+Che cosa ti aiuta il giorno dopo?
+--
+Che cosa noti per prima a un appuntamento?
+Qual è la tua peggior frase da rimorchio?
+Che cosa non hai mai confessato a un ex o a una ex?
+Dove hai dato il primo bacio?
+Che cosa ti fa scappare a gambe levate?
+Qual è stata la tua cotta più breve?
+Per quale personaggio famoso hai perso la testa?
+Qual è il tuo motivo di rottura più strano?
+>VITNET
+{n} è invisibile per un giorno. Che cosa succede per prima?|Spaventa qualcuno|Va al cinema gratis|Origlia dietro le porte|Dorme tutto il giorno
+{n} vince un milione. Che cosa compra per prima?|Un viaggio|Qualcosa per la famiglia|Qualcosa di inutile|Niente, mette tutto da parte
+{n} incontra un orso nel bosco. Che cosa fa?|Scappa|Fa finta di niente|Ci parla|Lo filma
+Che cosa farebbe {n} in un circo?|Domare i leoni|Fare il pagliaccio|Camminare sul filo|Vendere popcorn
+{n} inventa un nuovo giorno festivo. Che cosa si festeggia?|Il sonno|Il cibo|Gli animali|{n}
+Che cosa sarebbe {n} in una città medievale?|Al comando|Il giullare di corte|Il fabbro|In prigione
+{n} resta in un ascensore bloccato. Che cosa succede?|Preme tutti i pulsanti|Fa nuove amicizie|Si fa un pisolino|Canta per passare il tempo
+{n} riceve in regalo un drago. Che cosa succede?|Gli dà un nome ridicolo|Il drago brucia la cucina|Dormono insieme|Lo usa come taxi la mattina
+Che cosa fa {n} in una domenica di pioggia?|Una torta|Resta sotto la coperta|Esce lo stesso|Riordina un cassetto e si arrende
+{n} apre un ristorante. Che cosa c’è nel menu?|Solo panini|Sette tipi di pasta|Qualcosa di impronunciabile|Gli avanzi del frigo
+{n} viaggia nel passato. Dove va?|Dai dinosauri|Nell’antico Egitto|A martedì scorso, per rimediare|Negli anni ’80
+{n} si mette al timone di una nave. Che cosa succede?|Prende un iceberg|Trova un tesoro|Ha il mal di mare|Alla fine cantano tutti
+--
+{n} finisce in un film horror. Che cosa succede?|Muore per primo|Era l’assassino|È chi sopravvive|Dice “dividiamoci” e rovina tutto
+{n} usa il tuo telefono per cinque minuti. Che cosa fa?|Legge i tuoi messaggi|Cambia lo sfondo|Ordina da mangiare|Cinquanta selfie
+Perché {n} è in ritardo?|Non sapeva che cosa mettersi|È uscito all’inizio della festa|Se n’è dimenticato|Non è mai in ritardo
+{n} diventa influencer. Di che cosa parla il profilo?|Di sport|Di cibo|Di lamentele|Del suo animale
+{n} litiga online. Su che cosa?|Sul calcio|Su come si fa il caffè|Su un dettaglio inutile|Mai, {n} legge soltanto
+{n} viene a vivere da te. Qual è il problema?|I piatti|La musica|Il cibo che sparisce|Le docce infinite
+{n} è a un festival. Che cosa va storto?|La tenda|Il tempo|Il cibo dimenticato a casa|Niente, {n} si diverte
+{n} si fa un tatuaggio. Che cos’è?|Un animale|Un errore di ortografia|Una pizza|Un piccolo simbolo importante
+--
+Sono le tre di notte. Dov’è {n}?|In pista|In cucina, a parlare della vita|In fila per il kebab|A casa dalle dieci
+{n} prende il microfono al karaoke. Che cosa succede?|Un trionfo|Si rifiuta|Canta una ballata e piange|Rifà la canzone tre volte
+Che cosa dice {n} il giorno dopo una festa?|“Mai più”|“Che facciamo oggi?”|“Che cosa ho fatto di preciso?”|Niente, telefono spento
+La festa è a casa di {n}. Che cosa va storto?|I vicini protestano|Finisce il cibo|{n} dorme prima di tutti|Niente, che sospetto
+Che ruolo ha {n} a una festa?|La musica|Le confidenze|I giochi|La guardia alle borse
+{n} sparisce per un’ora. Dov’è?|In bagno a dormire|Fuori con nuovi amici|In cerca di cibo|Con un gatto
+{n} fa un discorso. Come va?|Lunghissimo|Commovente, a sorpresa|Una sola parola|Parla solo di {n}
+--
+{n} fa match con il proprio ex. Che cosa succede?|Cancella l’app|“Ehiiii”|Screenshot nel gruppo|Venerdì stanno di nuovo insieme
+Chi esce con {n} odia la pizza. Che cosa fa {n}?|Se ne va|Discute per due ore|Si sposa lo stesso|Finge che vada bene
+Come finisce {n} un brutto appuntamento?|Con sincerità|Con una finta telefonata urgente|Scappa dal bagno|Resta per educazione fino all’una
+Che cosa c’è nel profilo di incontri di {n}?|Una battuta scarsa|Solo foto del cane|L’altezza e basta|Un’autobiografia intera
+{n} si sveglia in un posto sconosciuto. Che cosa fa per prima?|Cerca i pantaloni|Guarda il telefono|Prepara la colazione|Sgattaiola via
+{n} riceve per sbaglio un messaggio piccante. Che cosa risponde?|Sta al gioco|“Chi sei?”|Lo mostra a tutti|Blocca il numero
+>TILTALE
+Si pensa che {n} abbia rubato …
+{n} è stato colto sul fatto con …
+Nell’armadio di {n} la polizia ha trovato …
+{n} nega di avere mai …
+Diversi testimoni hanno visto {n} scappare con …
+{n} non può più entrare al supermercato per colpa di …
+{n} è ricercato in tre Paesi per …
+L’unica difesa di {n} è stata …
+Il giudice è svenuto quando {n} …
+{n} ha provato a pagare la multa con …
+La telecamera di sorveglianza mostra {n} mentre …
+{n} è stato trovato addormentato in …
+--
+{n} è stato cacciato dal gruppo WhatsApp per …
+Il peggior regalo fatto da {n} è stato …
+{n} è stato licenziato il primo giorno per …
+Nel suo diario {n} scrive …
+{n} ha un tatuaggio che dice …
+Quando nessuno guarda, a {n} piace …
+La cronologia di {n} rivela …
+I vicini si lamentano di {n} per …
+{n} ha una collezione segreta di …
+--
+{n} ha dovuto lasciare la festa per …
+Alle due di notte {n} ha scritto …
+{n} ha perso la voce a forza di …
+Nel suo discorso di nozze {n} ha detto …
+Il buttafuori chiama {n} …
+{n} si è svegliato con … in testa
+{n} ha convinto tutta la festa a …
+--
+{n} è stato lasciato per …
+La peggior frase da rimorchio di {n} è …
+L’appuntamento è scappato quando {n} …
+Sul comodino {n} tiene sempre …
+L’ex descrive {n} come …
+{n} è stato cacciato dall’app di incontri per …
+{n} arrossisce quando qualcuno parla di …
+>FANGE
+Ti hanno appena beccato con l’ultimo arancino
+Fai finta di non aver fatto una puzzetta
+Mordi un limone e dici che è squisito
+Vedi un fantasma dietro la fotocamera
+Governi un regno e ti hanno servito la zuppa sbagliata
+Cerchi di non ridere al funerale di un pesce rosso
+Ti sei appena ricordato che il forno è acceso
+Sei il gatto che ha fatto cadere il vaso
+Apri un regalo e sono di nuovo calzini
+Senti l’odore del gorgonzola per la prima volta in vita tua
+Non hai vinto il Festival di Sanremo, ma sorridi lo stesso
+Sei una statua che deve starnutire
+--
+Leggi il messaggio “dobbiamo parlare”
+Incontri il tuo prof in spiaggia
+Fai finta di aver capito la battuta
+Scopri che la telecamera era accesa
+Scopri il prezzo dell’appartamento
+Hai detto “anche a te” al cameriere
+--
+Senti la tua canzone preferita dall’altra parte della stanza
+Cerchi di sembrare una persona seria davanti ai tuoi
+Ti vedi allo specchio alle quattro del mattino
+Leggi quello che hai mandato ieri notte
+Annusi il latte la mattina dopo
+--
+Incontri il tuo ex con un’altra persona
+Vedi che l’appuntamento non somiglia per niente alla foto
+Qualcuno mostra una foto che credevi cancellata
+Ti accorgi che il microfono era acceso
+Dici “io non faccio mai queste cose”
+>TILSTA
+Ho mangiato caramelle a colazione
+Ho riso così tanto che mi è uscito da bere dal naso
+Sono entrato nel bagno sbagliato
+Ho dato a un altro la colpa di una puzzetta
+Mi sono addormentato al cinema
+Mi sono rotto un osso
+Ho finto di stare male per restare a casa
+Ho parlato con una pianta
+Ho dimenticato un nome appena sentito
+Oggi ho i calzini spaiati
+Ho pianto per un cartone animato
+Mi sono perso nella mia città
+Ho mangiato qualcosa caduto per terra
+Ho salutato per sbaglio uno sconosciuto
+Questa settimana ho cantato sotto la doccia
+Ho visto lo stesso film più di cinque volte
+Mi ha punto una vespa
+Sono rimasto chiuso fuori di casa
+Ho incontrato una persona famosa
+Ho spinto una porta con scritto “Tirare”
+--
+Ho letto i messaggi di un’altra persona
+Ho scritto “sto arrivando” dal divano
+Ho messo “mi piace” per sbaglio a una foto vecchissima
+Questo mese ho usato una scusa falsa
+Ho mandato un messaggio su qualcuno proprio a quella persona
+Ho avuto una cotta per un amico o un’amica
+Ho riciclato un regalo
+Ho finto di conoscere una canzone
+Mi sono nascosto da un conoscente in un negozio
+Ho detto di aver letto un libro che non ho letto
+Ho silenziato questo gruppo
+Ho comprato follower o “mi piace”
+--
+Ho ballato su un tavolo
+Mi sono addormentato a una festa
+Ho perso le chiavi durante una serata fuori
+Sono tornato a casa con l’autobus sbagliato
+Ho mangiato un kebab alle quattro del mattino
+Ho cantato da solo al karaoke
+Sono tornato a casa con la giacca di un altro
+Mi hanno cacciato da un locale
+Ho pianto a una festa
+Mi sono svegliato con le scarpe ai piedi
+Ho chiamato qualcuno che non dovevo chiamare
+Non ricordo come sono tornato a casa una notte
+--
+Sono scappato da un appuntamento
+Ho baciato uno dei presenti
+Ho fatto il bagno senza costume
+Ho mentito sul numero delle mie conquiste
+Ho mandato una foto alla persona sbagliata
+Sono uscito con due persone dello stesso gruppo di amici
+Ho avuto una cotta per un insegnante
+Sono tornato con un ex o una ex
+Ho avuto un appuntamento al buio
+Ho fatto gli occhi dolci per avere qualcosa gratis
+Mi sono innamorato di qualcuno in treno
+Ho scritto una lettera d’amore
+>ROLLE
+Vichingo
+Astronauta
+Pizza
+Supereroe
+Neonato
+Re o regina
+Pirata
+Gatto
+Mago
+Robot
+Chef
+Pupazzo di neve
+Ballerina classica
+Dinosauro
+Detective
+Sirena
+Pagliaccio
+Vampiro
+--
+Rockstar
+Influencer
+Persona di cent’anni
+Ricercato su un manifesto
+Cattivo di James Bond
+Contadino
+Insegnante severo
+Statua in un parco
+--
+DJ
+Persona con i postumi
+Sposo o sposa in fuga
+Palla da discoteca
+Buttafuori
+--
+Foto profilo in un’app di incontri
+Modello da calendario
+Protagonista di un romanzo rosa
+Amante in fuga dalla finestra
+>STRAFF
+lavare i piatti.
+fare un discorso di ringraziamento in onore di chi ha vinto.
+parlare come un telecronista sportivo per cinque minuti.
+lasciare che chi ha vinto scelga la sua foto del profilo per un giorno.
+portare gli snack a tutti per il resto della serata.
+cantare il ritornello di una canzone scelta da chi ha vinto.
+fare un complimento sincero a ogni persona nella stanza.
+iniziare ogni frase con “Vostro Onore” per dieci minuti.
+>PASTAND
+0|La Grande Muraglia cinese si vede a occhio nudo dalla Luna|È troppo stretta
+1|In Svizzera è vietato tenere un solo porcellino d’India|È considerato un animale sociale
+1|Cleopatra è vissuta più vicino allo sbarco sulla Luna che alla costruzione della piramide di Cheope|Ai suoi tempi la piramide aveva già circa 2500 anni
+1|L’Università di Oxford è più antica della capitale azteca|Lì si insegnava già prima del 1100; la città è del 1325
+0|I vichinghi combattevano con elmi con le corna|È un’immagine nata nell’Ottocento
+0|Un pesce rosso ha una memoria di soli tre secondi|Può ricordare le cose per mesi
+0|Lo struzzo nasconde la testa sotto la sabbia quando ha paura|Si schiaccia a terra o scappa
+1|I fenicotteri diventano rosa per quello che mangiano|Il colore viene da alghe e piccoli crostacei
+1|Un fulmine è più caldo della superficie del Sole|Diverse volte più caldo
+0|Un fulmine non cade mai due volte nello stesso posto|Gli edifici alti ne ricevono diversi ogni anno
+1|Nintendo è stata fondata nell’Ottocento|Nel 1889, per produrre carte da gioco
+0|È il colore rosso a far infuriare il toro|Reagisce al movimento
+0|Einstein andava male in matematica a scuola|Andava benissimo
+0|I pipistrelli sono ciechi|Tutte le specie ci vedono
+0|Gli orsi polari cacciano i pinguini|Vivono ai due estremi opposti della Terra
+0|Le unghie continuano a crescere dopo la morte|È la pelle che si ritira
+1|Saturno è meno denso dell’acqua|Circa 0,7 volte
+1|Un giorno su Marte dura un po’ di più che sulla Terra|Circa 40 minuti in più
+1|Per i botanici il pomodoro è un frutto|Una bacca, per la precisione
+0|Nell’emisfero sud l’acqua del lavandino gira sempre al contrario|Lo decidono il lavandino e il rubinetto, non la Terra
+0|Lo zucchero rende iperattivi i bambini|Gli studi controllati non l’hanno trovato
+0|I cammelli conservano l’acqua nelle gobbe|È grasso
+1|Un polpo ha tre cuori|Due per le branchie e uno per il resto del corpo
+1|Gli squali non hanno ossa|Il loro scheletro è di cartilagine
+0|Napoleone era molto basso per la sua epoca|Era più o meno di altezza media
+1|Il miele si può conservare per moltissimi anni|Ha poca acqua ed è acido
+1|Prima dell’arancione, le carote erano spesso viola|Quelle arancioni si sono diffuse in Europa nel Seicento
+1|Sulla Terra ci sono più alberi che stelle nella Via Lattea|Circa tremila miliardi di alberi
+0|All’inizio la Coca-Cola era verde|È una leggenda. Verdi erano le bottiglie
+1|I giorni sulla Terra si allungano molto lentamente|La Luna frena un po’ la Terra
+1|Il suono va più veloce nell’acqua che nell’aria|Più di quattro volte
+0|Per prendere il raffreddore basta avere freddo|Serve un virus
+0|Tutti i cigni sono bianchi|In Australia ci sono cigni neri
+0|Per i botanici l’arachide è una noce|È un legume, come il pisello
+1|Venere gira al contrario rispetto alla Terra|Lì il Sole sorgerebbe a ovest
+1|Un gufo non può muovere gli occhi|Per questo gira tanto la testa
+1|La torre Eiffel cresce un po’ d’estate|Il metallo si dilata con il caldo
+0|A luglio la Terra è più vicina al Sole|Succede all’inizio di gennaio
+1|Big Ben è il nome della campana, non della torre|La torre si chiama Elizabeth Tower
+0|Le banane crescono sugli alberi|Il banano è un’erba gigante
+0|Il cranio umano è un unico osso|Di solito se ne contano 22
+0|Il koala è un orso|È un marsupiale
+1|Conosciamo meglio la superficie della Luna che il fondo del mare|Le mappe della Luna sono molto più dettagliate
+0|Una gomma ingoiata resta sette anni nello stomaco|Esce come tutto quello che non si digerisce
+1|I delfini dormono con metà cervello alla volta|L’altra metà sta attenta e li fa respirare
+1|Aglio e cipolla possono essere pericolosi per i cani|Possono danneggiare i globuli rossi
+1|La scatola nera di un aereo in realtà è arancione|Così si trova più facilmente
+0|Ingoiamo otto ragni all’anno nel sonno|È una leggenda
+1|Nintendo è più antica della Rivoluzione russa|Nintendo 1889, rivoluzione 1917
+1|La Coca-Cola è più antica della torre Eiffel|1886 e 1889
+1|Il fax è stato brevettato prima del telefono|1843 e 1876
+0|Il fiammifero è stato inventato prima dell’accendino|C’era già un accendino nel 1823, il fiammifero a sfregamento è del 1826
+1|Google è più vecchio di YouTube|1998 e 2005
+0|Spotify è più vecchio di Netflix|Netflix 1997, Spotify 2006
+1|Il mattoncino Lego di oggi è più vecchio di Barbie|1958 e 1959
+1|L’uomo è arrivato sulla Luna prima che il primo Star Wars arrivasse al cinema|1969 e 1977
+1|Il cibo in scatola è nato prima dell’apriscatole|La latta è del 1810 circa, l’apriscatole è arrivato decenni dopo
+0|I conigli sono roditori|Formano un ordine a parte con le lepri
+1|Le api possono riconoscere i volti umani|Si può insegnare loro a distinguere le foto dei volti
+0|Gli squali non possono avere il cancro|È una leggenda
+1|I ratti ridono se si fa loro il solletico|Il suono è così acuto che non lo sentiamo
+0|Usiamo solo il dieci per cento del cervello|Lo usiamo tutto
+0|Sulla lingua ci sono zone fisse per dolce, salato e acido|Tutti i gusti si sentono su tutta la lingua
+1|Un uovo vecchio galleggia nell’acqua|La camera d’aria cresce con il tempo
+1|L’oceano Pacifico è più grande di tutte le terre emerse insieme|Circa 165 milioni di km² contro 149
+0|I peli ricrescono più spessi se li radi|È solo la punta tagliata dritta
+1|Le banane sono leggerissimamente radioattive|Contengono potassio. Nessun pericolo
+0|Gli ananas crescono sugli alberi|Crescono su una pianta vicino a terra
+1|I vichinghi sono arrivati in America prima di Colombo|Circa cinquecento anni prima
+0|L’essere umano ha solo cinque sensi|Sentiamo anche l’equilibrio, la temperatura e altro
+1|Le mele galleggiano nell’acqua|Quasi un quarto della mela è aria
+1|Al Polo Sud fa più freddo che al Polo Nord|Il Polo Sud è in alta quota e sulla terraferma
+0|Le palline da tennis sono sempre state gialle|Lo sono dagli anni ’70, per vederle meglio in TV
+0|La Luna produce la propria luce|Riflette quella del Sole
+1|Circa il 97 per cento dell’acqua della Terra è salata|Gran parte dell’acqua dolce è ghiaccio
+0|Un normale foglio di carta si può piegare quante volte si vuole|Di solito ci si ferma a circa sette
+0|Visto dallo spazio, il Sole è giallo|Senza l’aria di mezzo è bianco
+1|In Nuova Zelanda ci sono più pecore che persone|Quattro o cinque a testa
+1|I pinguini hanno le ginocchia|Sono nascoste sotto le piume
+1|Il colore arancione prende il nome dal frutto|Prima in Europa non aveva quasi un nome suo
+1|I pesci possono affogare nell’acqua|Se non c’è abbastanza ossigeno
+0|I conigli sono di solito più grandi delle lepri|È il contrario
+1|Le anguille europee nascono nel mar dei Sargassi|Le adulte attraversano l’Atlantico per riprodursi
+1|L’Australia è più larga della Luna|Circa 4000 km contro 3474 km
+1|L’animale nazionale della Scozia è l’unicorno|È un simbolo scozzese dal Medioevo
+0|La guerra dei cent’anni è durata esattamente cent’anni|Con le pause, 116
+1|Il territorio italiano circonda del tutto due Stati|Il Vaticano e San Marino
+0|In Brasile la lingua ufficiale è lo spagnolo|È il portoghese
+1|L’Etna è più alto del Vesuvio|Circa 3400 metri contro 1281
+0|Per i botanici la fragola è una bacca|La banana invece sì
+1|L’Africa è più grande della Russia|30 milioni di km² contro 17
+0|I cani vedono solo in bianco e nero|Distinguono bene il blu e il giallo
+1|Marie Curie ha vinto due premi Nobel|Quello per la fisica e quello per la chimica
+0|Sydney è la capitale dell’Australia|È Canberra
+1|Istanbul si trova su due continenti|Europa e Asia, divise dal Bosforo
+1|Torino è stata la prima capitale del Regno d’Italia|Poi Firenze e infine Roma
+0|Marco Polo portò la pasta in Italia dalla Cina|In Italia si mangiava già prima
+0|La Sardegna è più grande della Sicilia|La Sicilia è l’isola più grande del Mediterraneo
+>TIDSLINJE
+-753|La fondazione di Roma secondo la leggenda
+-44|L’assassinio di Giulio Cesare
+79|L’eruzione del Vesuvio che distrugge Pompei
+476|La caduta dell’Impero romano d’Occidente
+800|Carlo Magno viene incoronato imperatore
+1066|La battaglia di Hastings
+1265|Nasce Dante Alighieri
+1348|La peste nera arriva a Firenze
+1492|Colombo arriva in America
+1504|Michelangelo termina il David
+1564|Nascono Galileo e Shakespeare
+1789|La presa della Bastiglia
+1796|Napoleone scende in Italia
+1815|La battaglia di Waterloo
+1839|La prima ferrovia italiana, da Napoli a Portici
+1861|Nasce il Regno d’Italia
+1876|Bell ottiene il brevetto del telefono
+1889|Viene completata la torre Eiffel
+1896|Le prime Olimpiadi moderne
+1909|Il primo Giro d’Italia
+1911|Amundsen arriva al Polo Sud
+1912|Affonda il Titanic
+1928|Viene scoperta la penicillina
+1934|L’Italia vince il suo primo Mondiale di calcio
+1946|L’Italia diventa una repubblica
+1954|La Rai inizia le trasmissioni televisive regolari
+1960|Le Olimpiadi di Roma
+1969|L’uomo cammina sulla Luna
+1982|L’Italia vince il Mondiale in Spagna
+1989|Cade il Muro di Berlino
+1995|Esce Toy Story
+2001|Nasce Wikipedia
+2004|Nasce Facebook
+2007|Il primo iPhone
+2016|Esce Pokémon Go
+2019|Brucia Notre-Dame a Parigi
+>AARSTALL
+1776|Gli Stati Uniti dichiarano l’indipendenza
+1789|Inizia la Rivoluzione francese
+1860|La spedizione dei Mille
+1870|Roma entra nel Regno d’Italia con la breccia di Porta Pia
+1901|I primi premi Nobel
+1908|Il terremoto di Messina
+1914|Inizia la Prima guerra mondiale
+1915|L’Italia entra nella Prima guerra mondiale
+1917|La Rivoluzione russa
+1918|Finisce la Prima guerra mondiale
+1922|Viene scoperta la tomba di Tutankhamon
+1928|Topolino in Steamboat Willie
+1929|Il crollo di Wall Street
+1939|Inizia la Seconda guerra mondiale
+1945|Finisce la Seconda guerra mondiale
+1948|Entra in vigore la Costituzione italiana
+1951|Il primo Festival di Sanremo
+1953|Viene scalato l’Everest per la prima volta
+1954|Una spedizione italiana conquista il K2
+1957|Viene lanciato lo Sputnik
+1958|Domenico Modugno canta “Nel blu dipinto di blu” a Sanremo
+1962|La crisi dei missili di Cuba
+1963|Viene assassinato il presidente Kennedy
+1974|Gli ABBA vincono l’Eurovision con Waterloo
+1975|Viene fondata Microsoft
+1976|Viene fondata Apple
+1977|Il primo film di Star Wars
+1978|Il rapimento di Aldo Moro
+1980|Esce Pac-Man
+1985|Esce Super Mario Bros.
+1986|L’incidente di Chernobyl
+1989|Esce il Game Boy
+1990|L’Italia ospita i Mondiali con la mascotte Ciao
+1991|Finisce l’Unione Sovietica
+1997|Esce il primo libro di Harry Potter
+1998|Viene fondata Google
+2002|Arrivano monete e banconote in euro
+2005|Nasce YouTube
+2006|L’Italia vince il Mondiale in Germania
+2012|Le Olimpiadi di Londra
+2015|L’Expo di Milano
+2020|Il mondo si ferma per il covid
+2021|I Måneskin vincono l’Eurovision
+2022|Muore la regina Elisabetta II
+2024|Le Olimpiadi di Parigi
+>TALL
+=
+38|Quanti minuti è durata la guerra più breve della storia?|minuti|Gran Bretagna contro Zanzibar, nel 1896. Le fonti dicono da 38 a 45
+13|A quanti anni Magnus Carlsen è diventato grande maestro di scacchi?|anni|Nel 2004
+50.5|Quanti chilometri è lungo il tunnel della Manica?|km|Di cui 38 sotto il mare
+=Kroppen
+206|Quante ossa ha un adulto?|ossa|Un neonato ne ha circa 300
+32|Quanti denti ha un adulto con tutti i denti del giudizio?|denti
+24|Quante costole ha di solito una persona?|costole|Dodici paia
+5|Quanti gusti fondamentali si distinguono di solito?|gusti|Dolce, acido, salato, amaro e umami
+60|Quale percentuale del corpo è acqua, più o meno?|per cento
+7|Quante vertebre ha il collo umano?|vertebre|Una giraffa ne ha altrettante
+5|Quanti litri di sangue ha un adulto, più o meno?|litri
+100000|Quante volte batte il cuore in un giorno, più o meno?|battiti
+=Geografi
+193|Quanti Paesi sono membri dell’ONU?|Paesi
+40075|Quanti chilometri è lungo l’equatore?|km
+50|Quanti Stati hanno gli Stati Uniti?|Stati
+20|Quante regioni ha l’Italia?|regioni|Cinque sono a statuto speciale
+6|Con quanti Stati confina l’Italia?|Stati|Francia, Svizzera, Austria, Slovenia, San Marino e Vaticano
+7|Quante sono le isole Eolie?|isole
+11|Quanti fusi orari ha la Russia?|fusi
+8849|Quanti metri è alto l’Everest?|metri
+4806|Quanti metri è alto il Monte Bianco, più o meno?|metri
+652|Quanti chilometri è lungo il Po?|km
+405|Quanti chilometri è lungo il Tevere, più o meno?|km
+=Historie
+116|Quanti anni è durata la guerra dei cent’anni?|anni|Dal 1337 al 1453, con pause
+1912|In che anno è affondato il Titanic?
+28|Quanti anni è rimasto in piedi il Muro di Berlino?|anni|Dal 1961 al 1989
+70|Quanti anni ha regnato Elisabetta II?|anni|Dal 1952 al 2022
+6|Quante mogli ha avuto Enrico VIII?|mogli
+7|Quanti sono i re di Roma della tradizione?|re|Da Romolo a Tarquinio il Superbo
+23|Quante pugnalate ricevette Giulio Cesare secondo gli storici antichi?|pugnalate
+2|Quanti re d’Italia si chiamavano Vittorio Emanuele?|re|Il secondo e il terzo
+=Dyr
+22|Quanti mesi dura la gravidanza di un’elefantessa, più o meno?|mesi
+20|Quante ore al giorno dorme un koala, più o meno?|ore
+110|A che velocità può correre un ghepardo, più o meno?|km/h
+320|A che velocità può scendere in picchiata un falco pellegrino, più o meno?|km/h|Alcuni sono andati ancora più veloci
+42|Quanti denti ha un cane adulto?|denti
+21|Quanti giorni cova le uova una gallina?|giorni
+10|Quante zampe ha un astice, contando le chele?|zampe
+8|Quanti occhi ha la maggior parte dei ragni?|occhi
+50|Quante volte al secondo batte le ali un colibrì, più o meno?|volte|Alcune specie anche di più
+=Steder og severdigheter
+330|Quanti metri è alta la torre Eiffel, antenne comprese?|metri
+56|Quanti metri è alta la torre di Pisa, più o meno?|metri
+93|Quanti metri è alta la statua della Libertà con il piedistallo?|metri
+108|Quanti metri è alto il Duomo di Milano con la Madonnina, più o meno?|metri
+48|Quanti metri è alto il Colosseo, più o meno?|metri
+80|Quanti archi aveva il Colosseo al piano terra?|archi
+=Spill
+21|Quanti punti ci sono in tutto su un dado?|punti
+64|Quante caselle ha una scacchiera?|caselle
+9|Quanti quadratini ha una faccia del cubo di Rubik?|quadratini
+40|Quante caselle ha il tabellone del Monopoly?|caselle
+63|Quante caselle ha il gioco dell’oca?|caselle
+40|Quante carte ha un mazzo per la briscola?|carte
+90|Quanti numeri ci sono nella tombola?|numeri
+28|Quante tessere ha un domino normale?|tessere
+54|Quanti pezzi ha una Jenga?|pezzi
+2011|In che anno è uscita la versione completa di Minecraft?
+=Verdensrommet
+8|Quanti minuti impiega la luce del Sole ad arrivare sulla Terra?|minuti|Poco più di otto
+300000|Quanti chilometri percorre la luce in un secondo, più o meno?|km al secondo
+384400|A quanti chilometri è la Luna, più o meno?|km
+27|Quanti giorni impiega la Luna a girare intorno alla Terra, più o meno?|giorni
+12|Quante persone avevano camminato sulla Luna fino alla fine del 2025?|persone|Tutte tra il 1969 e il 1972
+109|Quante Terre stanno in fila nel diametro del Sole, più o meno?|Terre
+5500|Che temperatura ha la superficie del Sole, più o meno?|gradi
+=Sport
+42.2|Quanti chilometri è lunga una maratona?|km|42,195 per la precisione
+305|A che altezza è un canestro da basket?|cm
+15|Quanti giocatori ha in campo una squadra di rugby a 15?|giocatori
+501|Da quanti punti partono i professionisti delle freccette?|punti
+18|Quante buche ha un campo da golf completo?|buche
+6|Quanti giocatori ha in campo una squadra di pallavolo?|giocatori
+9|Quanti titoli mondiali ha vinto Valentino Rossi?|titoli
+9.8|In quanti secondi Marcell Jacobs ha vinto i 100 metri a Tokyo?|secondi|Oro olimpico nel 2021
+=Penger
+499|Quanto costava il primo iPhone meno caro negli Stati Uniti nel 2007?|dollari|Con 4 GB e contratto di due anni
+399|Quanto costava il primo iPod nel 2001?|dollari
+299|Quanto costava la prima PlayStation negli Stati Uniti?|dollari|Nel 1995
+450|Per quanti milioni di dollari è stato venduto il Salvator Mundi?|milioni di dollari|Il quadro più caro mai venduto all’asta, nel 2017
+222|Quanti milioni di euro ha pagato il PSG per Neymar?|milioni di euro|Nel 2017
+1936|Quante lire valeva un euro, arrotondando?|lire|1936,27 per la precisione
+7.2|Quanti milioni di dollari pagarono gli Stati Uniti per l’Alaska nel 1867?|milioni di dollari
+44|Quanti miliardi di dollari ha pagato Elon Musk per Twitter?|miliardi di dollari|Nel 2022
+10000|Quanti bitcoin sono costate due pizze nel 2010?|bitcoin|Si dice che siano le pizze più care del mondo
+=Rekorder
+21196|Quanti chilometri è lunga la Grande Muraglia con tutte le sue parti?|km|Secondo le autorità cinesi, nel 2012
+828|Quanti metri è alto il Burj Khalifa di Dubai?|metri
+272|Quanti centimetri era alto Robert Wadlow, l’uomo più alto della storia?|cm
+10935|Qual è la profondità massima del mare, più o meno?|metri|Nella fossa delle Marianne
+9.58|Qual è il record mondiale di Usain Bolt sui 100 metri?|secondi|Nel 2009
+6650|Quanti chilometri è lungo il Nilo, più o meno?|km
+122|A quanti anni è morta la persona più longeva conosciuta?|anni|Jeanne Calment, in Francia, nel 1997
+-89.2|Qual è la temperatura più bassa misurata in una stazione meteorologica?|gradi|A Vostok, in Antartide, nel 1983
+=Fotball
+105|Quanti metri è lungo il campo nella maggior parte delle partite internazionali?|metri
+7.32|Quanti metri è larga una porta da calcio?|metri
+2.44|Quanti metri è alta una porta da calcio?|metri
+11|A quanti metri dalla porta si tira un rigore?|metri
+9.15|A quanti metri deve stare la barriera su punizione?|metri
+48|Quante nazionali hanno giocato il Mondiale maschile del 2026?|nazionali
+4|Quanti Mondiali ha vinto l’Italia maschile?|Mondiali|1934, 1938, 1982 e 2006
+8|Quanti Paesi avevano vinto il Mondiale maschile fino al 2022?|Paesi|Brasile, Germania, Italia, Argentina, Francia, Uruguay, Inghilterra e Spagna
+=Lov og rett
+9|Quanti giudici ha la Corte suprema degli Stati Uniti?|giudici
+15|Quanti giudici ha la Corte costituzionale italiana?|giudici
+400|Quanti deputati si eleggono in Italia dal 2022?|deputati|Prima erano 630
+7|Quanti anni dura il mandato del presidente della Repubblica italiana?|anni
+139|Quanti articoli ha la Costituzione italiana?|articoli|Più le disposizioni transitorie
+=Musikk
+36|Quanti tasti neri ha un pianoforte?|tasti
+88|Quanti tasti ha in tutto un pianoforte?|tasti
+47|Quante corde ha un’arpa da concerto?|corde
+6|Quante corde ha una chitarra classica?|corde
+35|A quanti anni è morto Mozart?|anni
+1977|In che anno è morto Elvis?
+9|Quante sinfonie ha completato Beethoven?|sinfonie
+=Eurovision
+7|Quanti Paesi parteciparono al primo Eurovision, nel 1956?|Paesi
+=Film og serier
+10|Quante stagioni ha Friends?|stagioni
+8|Quanti film di Harry Potter ci sono?|film
+11|Quanti Oscar ha vinto Titanic?|Oscar
+3|Quanti Oscar ha vinto La vita è bella?|Oscar
+=Bøker
+7|Quanti libri ha la saga principale di Harry Potter?|libri
+13|Quanti nani viaggiano con Bilbo ne Lo Hobbit?|nani
+14|Quanti versi ha un sonetto?|versi
+100|Quanti canti ha la Divina Commedia?|canti
+100|Quante novelle ha il Decameron?|novelle|Dieci al giorno per dieci giorni
+80|In quanti giorni Phileas Fogg deve fare il giro del mondo?|giorni
+=90- og 2000-tallet
+151|Quanti Pokémon c’erano nella prima generazione?|Pokémon
+160|Quanti caratteri stavano in un normale SMS?|caratteri
+140|Quanti caratteri stavano in un tweet all’inizio?|caratteri
+1.44|Quanti megabyte stavano in un normale floppy disk?|MB
+=Tall og mål
+366|Quanti giorni ha un anno bisestile?|giorni
+3600|Quanti secondi ci sono in un’ora?|secondi
+52|Quante carte ha un mazzo francese senza jolly?|carte
+2.54|Quanti centimetri è un pollice?|cm
+168|Quante ore ci sono in una settimana?|ore
+360|Quanti gradi ha un cerchio completo?|gradi
+400|Che numero è CD in numeri romani?
+1440|Quanti minuti ci sono in un giorno?|minuti
+102|Quanto fa 17 per 6?
+625|Quanto fa 25 per 25?
+=Naturfag
+1200|Che temperatura può raggiungere la lava, più o meno?|gradi
+118|Quanti elementi ha la tavola periodica?|elementi
+343|A quanti metri al secondo va il suono nell’aria, più o meno?|metri al secondo
+=Natur og vær
+7|Quanti colori si dice che abbia l’arcobaleno?|colori
+=Teknologi
+2007|In che anno è uscito il primo iPhone?
+2005|In che anno è stato fondato YouTube?
+1998|In che anno è stata fondata Google?
+2001|In che anno è nata Wikipedia?
+=Språk
+24|Quante lettere ha l’alfabeto greco?|lettere
+21|Quante lettere ha l’alfabeto italiano tradizionale?|lettere|Senza J, K, W, X e Y
+=Jul
+24|Quante finestrelle ha di solito un calendario dell’Avvento?|finestrelle
+9|Quante renne tirano la slitta, contando Rudolph?|renne
+12|Quanti giorni passano da Natale all’Epifania?|giorni
+>FAKTA
+La cacca del vombato ha la forma di ____.|un cubo|una salsiccia;una stella;un anello|Gliela dà l’intestino, e così non rotola via
+L’animale nazionale della Scozia è ____.|l’unicorno|il mostro di Loch Ness;la pecora;l’aquila|È un simbolo scozzese dal Medioevo
+In Svizzera non si può tenere un solo ____.|porcellino d’India|gallo;zoccolo;acquario|Vive in gruppo, quindi ne servono almeno due
+La Guardia reale norvegese ha come mascotte ____ nello zoo di Edimburgo.|un pinguino|un alce;un orso polare;un corvo|Sir Nils Olav è stato persino nominato cavaliere
+Una volta, durante una caccia, Napoleone fu inseguito da ____.|conigli|oche;maiali;scimmie|Lo racconta uno dei suoi generali
+Nel 1919 una parte di Boston fu allagata da ____.|melassa|birra;latte;ketchup|L’onda appiccicosa uccise 21 persone
+Nel 1932 l’esercito australiano entrò in guerra contro ____.|gli emù|i canguri;i conigli;i coccodrilli|Vinsero gli uccelli
+L’imperatore Vespasiano mise una tassa ____.|sull’urina|sull’ombra;sulle risate;sulla pioggia|Serviva a lavare i panni. “Il denaro non puzza”
+Il primo prodotto con codice a barre venduto in un negozio fu un pacchetto di ____.|gomme da masticare|sigarette;sapone;biscotti|Nel 1974, in Ohio
+In Russia, Pietro il Grande mise una tassa ____.|sulle barbe|sui cani;sulle canzoni;sui cappelli|Chi pagava riceveva un gettone come prova
+Il miele trovato nelle tombe egizie era ____.|ancora commestibile|radioattivo;nero come il catrame;duro come il vetro|Il miele si conserva per tantissimo tempo
+Per i botanici la fragola non è una bacca, ma ____ sì.|la banana|la mora;il lampone;la ciliegia|Anche l’anguria e il pomodoro sono bacche
+Tra i cavallucci marini, a portare i piccoli è ____.|il maschio|la nonna;il più vecchio;tutto il gruppo|Tiene le uova in una tasca
+Quando dormono, le lontre marine a volte ____.|si tengono per zampa|si fanno il solletico;si scambiano di posto;si cantano canzoni|Così la corrente non le separa
+Le impronte digitali del ____ somigliano molto a quelle umane.|koala|castoro;criceto;pappagallo|Persino al microscopio
+Le mucche hanno delle migliori amiche e ____ quando vengono separate.|si stressano|tacciono per una settimana;sono più felici;dimagriscono|Uno studio britannico lo ha visto dal battito
+Le strisce forse proteggono la zebra ____.|dalle punture di insetti|dal freddo;dalle scottature;dai fotografi|Le mosche fanno fatica ad atterrare
+Le farfalle sentono i sapori con ____.|le zampe|le ali;gli occhi;la pancia|Così capiscono se la pianta va bene per le uova
+Una chiocciola può avere migliaia di ____.|denti|zampe;occhi;nasi|Sono sulla lingua
+Il bradipo scende dall’albero circa una volta a settimana per ____.|fare i bisogni|mangiare;fare il bagno;vedere gli amici|È il suo viaggio più pericoloso
+Il nome completo di Bangkok ha più di 160 ____.|lettere|templi;vocali di fila;parole|La gente del posto dice Krung Thep
+Si dice che il Canada abbia più ____ di tutto il resto del mondo messo insieme.|laghi|alci;piste di ghiaccio;alberi|Dipende da quanto deve essere grande per contare
+Il volo di linea più breve del mondo, in Scozia, dura di solito meno di ____.|due minuti|cinque secondi;dieci minuti;mezz’ora|Tra le isole Westray e Papa Westray
+Tutto il Vaticano è più piccolo di ____.|Central Park|un campo da calcio;il giardino della Casa Bianca;un normale supermercato|Circa 0,44 chilometri quadrati
+L’Arabia Saudita ha comprato ____ dall’Australia.|cammelli|sabbia del deserto;cactus;sandali|In Australia ci sono grandi branchi selvatici
+Parte delle ceneri dell’inventore del tubo delle Pringles è stata ____.|sepolta in un tubo di Pringles|mandata nello spazio;mescolata alle patatine;sparsa su un campo di patate|Fredric Baur, nel 2008
+Nintendo, fondata nel 1889, all’inizio produceva ____.|carte da gioco|kimono;robot giocattolo;pentole per il riso|Molto prima di Super Mario
+La Lego produce ogni anno centinaia di milioni di minuscoli ____.|pneumatici|volanti;motori;monopattini|Più di qualsiasi marca di pneumatici veri
+Il primo mouse per computer era di ____.|legno|osso;acciaio;gomma|Lo costruì il gruppo di Doug Engelbart negli anni ’60
+La parola robot viene da una parola ceca che significa ____.|lavoro forzato|macchina;servo;uomo di ferro|Da un’opera teatrale del 1920
+Il Bluetooth prende il nome da ____.|un re vichingo|un dentista;un pesce;una canzone rock|Aroldo Dente Azzurro unì la Danimarca; la tecnologia unisce i dispositivi
+Gli ultimi mammut erano ancora vivi quando ____.|si costruivano le piramidi|nacque Gesù;partirono i vichinghi;Colombo salpò|Su un’isola a nord della Siberia
+Gli squali esistono da più tempo ____.|degli alberi|del mare;dei sassi;della Luna|Nuotano da più di 400 milioni di anni
+Su Venere un giro su se stessa dura più di ____.|un anno locale|un secolo;un decennio;una vita umana|Il pianeta gira lentissimo
+Le impronte sulla Luna possono durare milioni di anni perché non c’è ____.|vento|sabbia;sole;gravità|Né vento né pioggia le cancellano
+Secondo gli astronauti, lo spazio odora un po’ di ____.|bistecca bruciata e metallo|erba bagnata;vaniglia;cloro|L’odore resta sulle tute dopo una passeggiata spaziale
+Una normale nuvoletta bianca può pesare più o meno come ____.|cento elefanti|un sacco di patate;un’auto;un gatto|Circa 500 tonnellate, sparse in tantissima aria
+Al mattino siamo un po’ più ____ che alla sera.|alti|pesanti;vecchi;caldi|I dischi della schiena si schiacciano durante il giorno
+L’osso più piccolo del corpo si trova ____.|nell’orecchio|nel naso;nel mignolo del piede;nella mano|La staffa misura circa tre millimetri
+Negli anni 1830, negli Stati Uniti il ketchup era venduto come ____.|medicina|vernice;sapone;profumo|Contro il mal di stomaco
+Nelle regole europee sulle marmellate, la carota conta come ____.|frutta|spezia;noce;pesce|In Portogallo si fa la marmellata di carote
+La pizza hawaiana è stata inventata in ____.|Canada|Hawaii;Italia;Australia|La creò un uomo nato in Grecia
+Alle prime Olimpiadi moderne i vincitori ricevettero ____ invece dell’oro.|una medaglia d’argento|una mucca;dei soldi;una medaglia di bronzo|Nel 1896, ad Atene
+Dal 1912 al 1948 si poteva vincere una medaglia olimpica per ____.|pittura e musica|cucina;scacchi;mongolfiera|L’arte aveva le sue gare
+La partita di tennis più lunga del mondo è durata tre giorni e più di ____ ore.|11|5;20;31|Isner contro Mahut, a Wimbledon, nel 2010
+Nel 1966 la Coppa del Mondo fu rubata in Inghilterra, e la ritrovò ____.|un cane|uno scolaro;un tassista;un cavallo della polizia|Si chiamava Pickles
+In Finlandia si tiene il campionato mondiale di ____, con un premio in birra pari al peso della moglie.|trasporto della moglie|calcio nel fango;chitarra invisibile;lancio dello stivale|Si svolge a Sonkajärvi
+In Giappone è tipico mangiare KFC ____.|a Natale|a Pasqua;ai matrimoni;a Capodanno|Grazie a una campagna pubblicitaria degli anni ’70
+A Ivrea, ogni Carnevale, la gente si tira ____.|arance|pomodori;uova;cuscini|È la Battaglia delle arance
+Per un compito di scuola, un adolescente americano restò sveglio ____ giorni.|11|4;21;35|Randy Gardner, nel 1964. Non provateci
+Il gatto più vecchio del mondo è vissuto ____ anni.|38|22;29;51|Creme Puff viveva in Texas
+A Christchurch, in Nuova Zelanda, un uomo è stato per anni ____ ufficiale della città.|il mago|il pirata;l’interprete dei sogni;il guardiano degli elefanti|La città lo ha pagato fino al 2021
+Uno scienziato ha vinto il premio Ig Nobel per aver fatto levitare ____ con i magneti.|una rana|un gatto;un hamburger;un professore|Andre Geim ha poi vinto un Nobel vero
+La prima persona sopravvissuta alle cascate del Niagara in un barile fu ____.|un’insegnante di 63 anni|un acrobata di 20 anni;un cuoco francese;un prete|Annie Edson Taylor, il giorno del suo compleanno nel 1901
+Il pluriball all’inizio era pensato come ____.|carta da parati|materassino;cuffia da bagno;soletta|Nel 1957. Nessuno lo voleva sul muro
+La pasta modellabile Play-Doh all’inizio serviva a ____.|pulire la carta da parati|lavarsi i denti;fare il pane;incollare la carta|I bambini preferivano giocarci
+Il ghiacciolo lo ha inventato ____ con una bibita rimasta fuori di notte.|un bambino di undici anni|un esploratore polare;una nonna;un bidello|Frank Epperson, nel 1905
+Il microonde è nato perché a un ingegnere si sciolse ____ in tasca.|il cioccolato|una chiave;il telefono;il burro|Percy Spencer lavorava con i radar
+Le meduse esistono da più tempo ____.|dei dinosauri|del mare;dei batteri;della Luna|Almeno 500 milioni di anni. E senza cervello
+Uno scarafaggio può vivere diversi giorni senza ____.|testa|pancia;aria;sangue|Respira da piccoli fori sul corpo
+L’astice fa pipì ____.|dalla testa|dalla coda;dalla schiena;dalla zampa sinistra|È il suo modo di comunicare
+Gli occhi della rana la aiutano a ____.|ingoiare|respirare;sentire;saltare|Spingono giù il cibo
+Il pinguino maschio regala spesso alla femmina ____.|un sassolino|un pesce;una pigna;un cubetto di ghiaccio|Serve per costruire il nido
+Un pesce pagliaccio come Nemo può ____ se serve.|cambiare sesso|diventare blu;volare;parlare con gli squali|Nascono tutti maschi
+Negli ospedali si usano ancora le larve di mosca per ____.|pulire le ferite|misurare la febbre;fare le pillole;lavare i pavimenti|Mangiano solo tessuto morto
+La Luna si allontana dalla Terra più o meno alla velocità con cui ____.|crescono le unghie|va un treno;cadono i capelli;avanza una lumaca|Poco meno di quattro centimetri all’anno
+Su Nettuno e Urano probabilmente piovono ____.|diamanti|chiodi;gocce di vino;granelli di sale|L’enorme pressione comprime il carbonio
+Un americano ha contato ad alta voce fino a un milione. Ci ha messo ____.|89 giorni|due giorni;una settimana;tre anni|Jeremy Harper, nel 2007, in diretta su internet
+Il primo SMS della storia, nel 1992, diceva ____.|“Buon Natale”|“Ciao”;“Prova 1”;“Chiamami”|In inglese, inviato da Neil Papworth il 3 dicembre
+La prima cosa venduta sul sito che poi diventò eBay fu ____.|un puntatore laser rotto|un computer guasto;un monopattino;un vecchio tostapane|Il compratore collezionava puntatori laser rotti
+Il nome Google allude al googol, un 1 seguito da ____ zeri.|cento|dieci;mille;dodici|La parola l’ha inventata un bambino di nove anni
+L’attore dentro il costume di Darth Vader scoprì con sorpresa che ____.|gli avevano cambiato la voce|il film era a colori;faceva il cattivo;ci sarebbe stato un seguito|In inglese la voce è di James Earl Jones
+In Jurassic Park il ruggito del T. rex viene in parte da ____.|un cucciolo di elefante|un aspirapolvere;un cuoco affamato;una motosega|Mescolato a una tigre e a un alligatore
+Ne Il mago di Oz la neve era fatta di ____.|amianto|zucchero;purè;sapone|All’epoca era normale. È pericoloso
+All’inizio Super Mario si chiamava ____.|Jumpman|Joe l’idraulico;Luigi;Mister Baffo|In Donkey Kong, nel 1981
+Pac-Man è ispirato in parte a ____ senza una fetta.|una pizza|una torta;una moneta;un’arancia|Lo racconta il suo creatore, Toru Iwatani
+In Islanda, per costruire le strade, a volte si è tenuto conto ____.|degli elfi|degli dei dei vulcani;dei troll;delle balene|Dopo le proteste sono state spostate delle rocce
+Alle Svalbard, nell’estremo nord, sono vietati ____.|i gatti|i cani;le biciclette;i tamburi|Per proteggere gli uccelli
+Ogni anno in Inghilterra la gente si butta giù da una collina ripidissima per prendere ____.|una forma di formaggio|un barile;un maiale;un sindaco|A Cooper’s Hill, nel Gloucestershire
+Nel 1992 Singapore ha vietato la vendita di ____.|gomme da masticare|ketchup;palloncini;cappelli|Per tenere pulita la metropolitana. Alcune sono di nuovo permesse
+Nella Seconda guerra mondiale, 32 ____ ricevettero una medaglia al valore.|piccioni|cacatua;capre;trote|Portavano messaggi
+Secondo la leggenda, il regno cadrà se ____ lasciano la Torre di Londra.|i corvi|i leoni;i cani;i gatti|Ce ne sono sempre almeno sei
+La torre Eiffel doveva essere smontata dopo ____ anni.|20|2;50;100|La salvò il suo ruolo di antenna
+>LISTER
+Rekorder|er høyest|Più alto|Più basso|metri|byggverk|Burj Khalifa=828;Empire State Building=443;Torre Eiffel=330;Torre Unicredit di Milano=231;Mole Antonelliana=167;Torre del Big Ben=96;The Shard di Londra=310;Torre di Pisa=56;Piramide di Cheope=139;CN Tower=553;Shanghai Tower=632;Basilica di San Pietro=136;Duomo di Milano=108;Space Needle=184;London Eye=135;Torri Petronas=452;Atomium=102
+Geografi|er høyest|Più alto|Più basso|metri|fjell|Everest=8849;Kilimangiaro=5895;Monte Bianco=4806;Denali=6190;Aconcagua=6961;Monte Fuji=3776;Vesuvio=1281;Galdhøpiggen=2469;Ben Nevis=1345;Monte Olimpo=2918;Uluru=863;Teide=3715;Etna=3400;Cervino=4478;Gran Sasso=2912;Marmolada=3343;Gran Paradiso=4061
+Dyr|er raskest|Più veloce|Più lento|km/h|dyr|Ghepardo=110;Leone=80;Cavallo=70;Alce=56;Elefante=40;Gatto domestico=48;Maiale=17;Tartaruga gigante=0.3;Topo=13;Ippopotamo=30;Delfino=37;Falco pellegrino in picchiata=320
+Dyr|er tyngst|Più pesante|Più leggero|kg|dyr|Balenottera azzurra=150000;Elefante africano=6000;Rinoceronte=2300;Giraffa=1200;Orso polare=450;Leone=190;Pinguino imperatore=30;Gatto domestico=4.5;Struzzo=120;Riccio=0.8;Topo=0.02;Canguro=85
+Geografi|har flest innbyggere|Più|Meno|milioni|land|India=1440;Stati Uniti=340;Indonesia=280;Nigeria=225;Brasile=212;Russia=144;Giappone=124;Egitto=114;Germania=84;Regno Unito=69;Francia=68;Sudafrica=63;Italia=59;Spagna=49;Canada=40;Australia=27;Paesi Bassi=18;Portogallo=10.7;Svezia=10.5;Svizzera=9;Danimarca=6;Nuova Zelanda=5.3;Croazia=3.9;Islanda=0.39;Malta=0.56
+Geografi|ligger lengst fra Oslo|Più lontano|Più vicino|km in linea d’aria|byer|Napoli=188;Venezia=394;Palermo=427;Milano=477;Marsiglia=603;Monaco di Baviera=697;Vienna=764;Barcellona=859;Praga=921;Atene=1051;Parigi=1105;Berlino=1183;Amsterdam=1296;Madrid=1364;Londra=1434;Copenaghen=1531;Lisbona=1863;Oslo=2006;Il Cairo=2133;Mosca=2375;Reykjavík=3302;New York=6890;Pechino=8125;Tokyo=9852;Buenos Aires=11152;Sydney=16321
+Verdensrommet|er størst|Più grande|Più piccolo|km di diametro|himmellegemer|Mercurio=4879;Venere=12104;Marte=6779;Giove=139820;Saturno=116460;Urano=50724;La Luna=3474;Il Sole=1391000;Plutone=2377
+Geografi|er lengst|Più lungo|Più corto|km|elver|Nilo=6650;Danubio=2850;Reno=1230;Tamigi=346;Mississippi=3770;Volga=3530;Senna=777;Po=652;Tevere=405;Arno=241
+Film og serier|er lengst|Più lungo|Più corto|minuti|filmer|Titanic=194;Frozen=102;Toy Story=81;Avengers: Endgame=181;Barbie=114;Il ritorno del re=201;Il cavaliere oscuro=152;Shrek=90;La vita è bella=116
+Penger|Che cosa costava di più all’uscita|Più caro|Più economico|dollari|dingser|Primo iPhone=499;Primo iPod=399;Prima PlayStation=299;PlayStation 3=599;Game Boy=90;Nintendo 64=199;Nintendo Wii=249;Sega Saturn=399;3DO=699;Game Boy Color=70
+>HINT
+Polpo,Piovra|Ho tre cuori|Il mio sangue è blu|Posso cambiare colore|Spruzzo inchiostro|Ho otto braccia
+Parigi|Mi attraversa un fiume|Ho ospitato tre volte le Olimpiadi estive|Le coppie mettono lucchetti sui miei ponti|Il Louvre si trova da me|La torre Eiffel si trova da me
+Microonde,Forno a microonde|Mi hanno scoperto per caso|L’idea venne da un cioccolato sciolto in tasca|Dentro di me tutto gira|Il metallo mi mette di cattivo umore|Scaldo i vostri avanzi
+Luna,La Luna|Mi allontano di qualche centimetro all’anno|Vi mostro sempre la stessa faccia|Faccio muovere il mare|Mi hanno calpestata dodici persone|Sono piena circa una volta al mese
+Giraffa|Dormo pochissimo|La mia lingua è scura e lunga quasi mezzo metro|Il mio collo ha tante vertebre quante il vostro|Mangio dalle cime degli alberi|Sono l’animale più alto del mondo
+Islanda|Non ho quasi boschi|Non ho un esercito|Sto sopra due placche|Ho geyser e vulcani|La mia capitale è Reykjavík
+Graffetta,Fermaglio,Clip|Sono piccola e di metallo|Una volta ero un filo dritto|Servo a premere minuscoli pulsanti di reset|Microsoft mi ha dato gli occhi|Tengo insieme i vostri fogli
+Sole,Il Sole|Ho circa 4,6 miliardi di anni|Sono fatto soprattutto di idrogeno|Tutti i pianeti mi girano intorno|Sono una stella|Non bisogna guardarmi direttamente
+Lego,Mattoncino Lego,Mattoncini Lego|Il mio nome viene da due parole danesi|Ho iniziato con giocattoli di legno|Pestarmi fa malissimo|Ho i miei parchi a tema|Sono dei mattoncini colorati che si incastrano
+Scacchi|Probabilmente vengo dall’India|Ho 32 pezzi|La regina è la più forte|Di solito finisco con una stretta di mano|Mi si vince con un matto
+Pinguino|Alcuni di noi corteggiano con dei sassolini|Sono un uccello|Nuoto meglio di come cammino|Non vivo al Polo Nord|Sembro in smoking
+Pizza|Mi si mangia piegata, a fette o con le posate|Una delle mie versioni ha il nome di una regina|L’ananas su di me fa litigare|Vengo da Napoli|Sono rotonda e viaggio in una scatola quadrata
+Caffè|Sono un seme che chiamano chicco|Si dice che io venga dall’Etiopia|Sono una bevanda e anche un posto dove sedersi|Vi tengo svegli|Mi bevete ristretto, lungo o macchiato
+Giappone|Sono fatto di migliaia di isole|Ho un imperatore|Ho treni velocissimi|Il sushi viene da me|La mia bandiera ha un sole rosso
+Arcobaleno|Nessuno è mai arrivato alla mia fine|In realtà sono un cerchio|Ho bisogno di sole e acqua|Si dice che ai miei piedi ci sia un tesoro|Ho sette colori
+Leonardo da Vinci,Da Vinci,Leonardo|Scrivevo spesso al contrario|Ho disegnato macchine volanti|Sono morto in Francia|Una Tartaruga Ninja porta il mio nome|Ho dipinto la Gioconda
+Vampiro,Dracula|Non mi piace l’aglio|Non mi vedo allo specchio|Spesso bisogna invitarmi a entrare|Dormo in una bara|Bevo sangue
+Paracadute|Leonardo da Vinci disegnò una mia versione|Mi piegano con grandissima cura|Sono di tessuto|Conviene aprirmi in tempo|Vi servo quando saltate da un aereo
+Ascensore|Ho i miei alti e bassi|Dentro di me la gente tace|Spesso ho uno specchio|Ho dei pulsanti|Senza di me bisogna fare le scale
+Harry Potter,Harry|Vivevo in un sottoscala|Parlo con i serpenti|Ho una civetta|Ho una cicatrice sulla fronte|Vado a Hogwarts
+Oro,Medaglia d’oro|Sono l’elemento numero 79|Non arrugginisco|La mia purezza si misura in carati|Per me c’è stata una corsa in California|Mi mettono al collo di chi vince
+Aspirapolvere|Ho sempre fame e non sono mai sazio|Il gatto mi odia|Vivo nel ripostiglio|Mangio facendo molto rumore|Pulisco il tappeto
+Dentista|Da me si guarda il soffitto|Faccio domande a cui non potete rispondere|La mia poltrona si abbassa|Ho un piccolo trapano|Vi guardo i denti
+Telecomando|Sparisco quando vi servo|Di solito sto tra i cuscini|Chi mi ha comanda|Ho bisogno di pile|Cambio canale
+Riccio|Mi appallottolo quando ho paura|D’inverno dormo|Esco di notte|Ce n’è uno di mare che si chiama come me|Ho migliaia di aculei
+Pallone,Pallone da calcio,Palla|Sul lavoro mi prendono a calci|Tutti mi corrono dietro|Finisco in fondo alla rete|Solo una persona per squadra può prendermi con le mani|Giocate con me per 90 minuti
+Paperino|Non porto i pantaloni|Perdo spesso la pazienza|La mia auto è targata 313|Mi occupo di tre nipotini|Mio zio è ricchissimo
+Lavatrice|Sul lavoro giro e rigiro|Danno la colpa a me quando manca qualcosa|Mi piace il sapone|Tremo soprattutto alla fine|I vostri calzini sono passati da me
+Bicicletta,Bici|Ho le marce, ma non il motore|Vi serve equilibrio|Se non pedalate, non si va|Il Giro d’Italia si corre con me|Ho due ruote e un campanello
+Pupazzo di neve|Sto bene quando avete freddo|Le mie braccia sono spesso di legno|Mi restringo in primavera|Il mio naso si mangia|Sono fatto di grosse palle di neve
+Macchina fotografica,Fotocamera|Sbatto le palpebre più in fretta di voi|Ho un obiettivo, ma nessuna ambizione|La gente dice “cheese” davanti a me|Vivo nel vostro telefono|Faccio foto
+Londra|Uno dei miei ponti viene spesso chiamato con il nome sbagliato|Ho otto parchi reali|La mappa della mia metropolitana è famosa|Ho ospitato tre volte le Olimpiadi estive|Il Big Ben si trova da me
+Ape|Ballo per indicare la strada|Ho cinque occhi|Ho una regina|Porto le strisce|Faccio il miele
+Titanic|Andavo a New York|La mia orchestra suonò fino alla fine|Avevo troppo poche scialuppe|C’è un film su di me con Leonardo DiCaprio|Ho colpito un iceberg nel 1912
+Spazzolino,Spazzolino da denti|Vivo in bagno|Conviene cambiarmi ogni tre mesi|Ho le setole|Mi usate per due minuti|Vi lascio i denti puliti
+Egitto|Sono fatto soprattutto di sabbia|Da me si adoravano i gatti|Scrivevamo con i disegni|Il Nilo mi attraversa|Ho le piramidi
+Ombrello|Mi dimenticano spesso in autobus|Il vento può rovesciarmi|Ho le stecche|Si dice che aprirmi in casa porti male|Evito che vi bagniate
+Farfalla|Sento i sapori con le zampe|Da giovane avevo un altro aspetto|Ho vissuto in una crisalide|Sono anche un tipo di pasta|Ho ali colorate
+Monopoly|Da me si esce di prigione pagando|Ho fatto arrabbiare molte famiglie|Vi do soldi quando passate dal Via|Ho case, alberghi e Imprevisti|Tutti vogliono Parco della Vittoria
+Drago|Esisto solo nelle leggende|Spesso faccio la guardia all’oro|Sono nell’oroscopo cinese|San Giorgio ha combattuto contro di me|Sputo fuoco
+Patata|Vengo dal Sud America|Divento gnocchi|Ho gli occhi, ma non vedo|Sto bene al forno con il rosmarino|Da me si fanno le patatine fritte
+Gallina,Pollo|Ho le ali, ma volo male|Sono parente dei dinosauri|Dormo su un bastone|Mio marito canta al mattino|Faccio le uova
+Chiave|Sparisco quando avete fretta|Ho i denti, ma non mordo|Ne esiste anche una inglese|Di solito sto in un portachiavi|Apro la porta
+Vulcano|Posso dormire per centinaia di anni|Posso fermare gli aerei|Ho distrutto Pompei|Ho un cratere|Sputo lava
+Sherlock Holmes,Sherlock,Holmes|Suono il violino|Mio fratello si chiama Mycroft|Il mio amico è un medico|Abito al 221B di Baker Street|Sono un detective famoso
+Canguro|Faccio fatica ad andare all’indietro|Faccio boxe|Sono sullo stemma di un Paese|Vengo dall’Australia|Porto il mio piccolo in una tasca
+Albero di Natale,Abete|La mia tradizione viene dalla Germania|Perdo aghi sul tappeto|Mi appendono palline|Porto una stella in cima|I regali stanno sotto di me
+Pinocchio|Sono nato da un pezzo di legno|Ho venduto l’abbecedario|Un grillo mi dà consigli|Mio padre si chiama Geppetto|Il mio naso cresce quando mento
+Tiramisù|Mi mangiano con il cucchiaio|Dentro di me ci sono uova e mascarpone|I miei biscotti sono inzuppati nel caffè|Ho il cacao in cima|Il mio nome dice che vi tiro su
+Gondola|Sono lunga undici metri e un po’ storta|Sono sempre nera|Chi mi guida sta in piedi|Mi trovate anche in versione souvenir|Porto i turisti sui canali di Venezia
+>FELLES
+Mercurio,Marte,Giove,Venere|Pianeti con il nome di un dio romano
+Silvio,Romano,Matteo,Giorgia|Nomi di presidenti del Consiglio italiani
+Pianoforte,Chitarra,Arpa,Violino|Strumenti a corde|Sì, anche il pianoforte
+Cruciverba,Sudoku,Rebus,Delitto|Cose che si risolvono
+Pinta,Niña,Santa Maria,Titanic|Navi famose
+Londra,Parigi,Roma,Barcellona|Città che hanno ospitato le Olimpiadi estive
+Scacchi,Dama,Risiko,Monopoly|Giochi da tavolo
+Pizza,Moneta,Ruota,Bottone|Cose di solito rotonde
+Palloncino,Pneumatico,Polmoni,Materassino|Cose che si riempiono d’aria
+Patata,Carota,Barbabietola,Ravanello|Ortaggi che crescono sottoterra
+Neve,Pioggia,Grandine,Rugiada|Forme dell’acqua
+Re,Regina,Alfiere,Torre|Pezzi degli scacchi
+Qui,Quo,Qua,Paperone|Paperi della Disney
+Giudice,Giuria,Testimone,Imputato|Persone di un processo
+Briscola,Scopa,Tressette,Poker|Giochi di carte
+Mars,Snickers,Twix,Bounty|Barrette al cioccolato
+Giallo,Rosso,Verde,Blu|Colori dei cerchi olimpici|Il quinto è nero
+Matita,Gomma,Righello,Penna|Cose di un astuccio
+Leonardo,Raffaello,Caravaggio,Botticelli|Pittori italiani
+Ross,Joey,Monica,Phoebe|Personaggi di Friends
+Ringo,Paul,John,George|I Beatles
+Slalom,Biathlon,Salto con gli sci,Sci di fondo|Sport con gli sci
+Stracciatella,Pistacchio,Nocciola,Fiordilatte|Gusti di gelato
+Leone,Bilancia,Gemelli,Pesci|Segni zodiacali
+Denari,Coppe,Spade,Bastoni|Semi delle carte italiane
+Belgio,Svezia,Norvegia,Spagna|Paesi che hanno un re|Nel 2026
+Neve,Zucchero,Sale,Latte|Cose bianche
+Pettine,Sega,Cerniera,Coccodrillo|Cose che hanno i denti
+Zebra,Tigre,Codice a barre,Ape|Cose a strisce
+Cipolla,Torta nuziale,Atmosfera,Lasagne|Cose a strati
+Coltello,Forchetta,Cucchiaio,Bacchette|Posate per mangiare
+Pulcino,Agnello,Vitello,Puledro|Cuccioli di animali
+Libro,Quaderno,Giornale,Diario|Cose che hanno le pagine
+Testa,Denti,Pancia,Schiena|Parti che fanno spesso male
+Java,Python,Ruby,Swift|Linguaggi di programmazione
+Pecorino,Gorgonzola,Taleggio,Asiago|Formaggi italiani
+Penne,Farfalle,Orecchiette,Rigatoni|Tipi di pasta
+Quercia,Faggio,Ulivo,Betulla|Alberi
+Tango,Salsa,Valzer,Tarantella|Balli
+Caviglia,Gomito,Ginocchio,Spalla|Articolazioni
+Benny,Björn,Agnetha,Anni-Frid|ABBA
+Capri,Ischia,Elba,Lampedusa|Isole italiane
+Po,Tevere,Arno,Adige|Fiumi italiani
+Etna,Vesuvio,Stromboli,Vulcano|Vulcani italiani
+Coccinella,Bombo,Formica,Libellula|Insetti
+Verdi,Puccini,Rossini,Vivaldi|Compositori italiani
+Panettone,Pandoro,Torrone,Struffoli|Dolci di Natale
+Benigni,Fellini,Sorrentino,Moretti|Registi italiani
+>QUIZ
+#Geografi
+1|Qual è l’oceano più grande del mondo?|L’oceano Pacifico|L’oceano Atlantico;L’oceano Indiano;Il mar Glaciale Artico
+1|In quale continente si trova la maggior parte dell’Egitto?|Africa|Asia;Europa;Sud America
+1|Quale Paese ha la superficie più grande del mondo?|Russia|Canada;Cina;Stati Uniti
+1|Quale fiume attraversa Roma?|Il Tevere|L’Arno;Il Po;L’Adige
+1|Quale fiume attraversa Firenze?|L’Arno|Il Tevere;Il Po;Il Ticino
+1|Qual è lo Stato più piccolo del mondo?|Città del Vaticano|Monaco;San Marino;Malta
+1|Qual è l’isola più grande del Mediterraneo?|La Sicilia|La Sardegna;Cipro;Creta
+2|Qual è il fiume più lungo d’Italia?|Il Po|Il Tevere;L’Adige;L’Arno
+2|Qual è il lago più grande d’Italia?|Il lago di Garda|Il lago Maggiore;Il lago di Como;Il lago Trasimeno
+2|Qual è il fiume più lungo d’Europa?|Il Volga|Il Danubio;Il Reno;Il Po
+2|Quale deserto copre gran parte del Nord Africa?|Il Sahara|Il Gobi;Il Kalahari;L’Atacama
+2|Quale stretto separa la Sicilia dalla Calabria?|Lo stretto di Messina|Lo stretto di Gibilterra;Il Bosforo;Le Bocche di Bonifacio
+2|Quale catena montuosa percorre l’Italia da nord a sud?|Gli Appennini|Le Alpi;I Pirenei;I Carpazi
+2|Qual è l’isola più grande del mondo?|La Groenlandia|Il Madagascar;Il Borneo;La Gran Bretagna
+2|Quale canale unisce il Mediterraneo al mar Rosso?|Il canale di Suez|Il canale di Panama;Il canale di Corinto;Il canale di Kiel
+2|Quale regione italiana ha per capoluogo Potenza?|Basilicata|Molise;Calabria;Abruzzo
+2|Quale regione non ha sbocco sul mare?|Umbria|Molise;Abruzzo;Basilicata
+2|Quale arcipelago comprende Lipari e Stromboli?|Le isole Eolie|Le isole Egadi;Le isole Tremiti;Le isole Pontine
+2|In quale Paese nasce il Danubio?|Germania|Austria;Ungheria;Romania
+2|Quale catena percorre il Sud America da nord a sud?|Le Ande|Le Montagne Rocciose;Gli Appalachi;L’Himalaya
+3|Qual è il lago più profondo del mondo?|Il lago Bajkal|Il lago di Loch Ness;Il lago Superiore;Il lago Titicaca
+3|Quale Paese ha la costa più lunga del mondo?|Canada|Australia;Indonesia;Norvegia
+3|Qual è l’unico Stato che confina con il Portogallo?|Spagna|Francia;Marocco;Andorra
+3|Quali sono i due Paesi del Sud America senza sbocco sul mare?|Bolivia e Paraguay|Perù e Uruguay;Cile ed Ecuador;Colombia e Guyana
+4|Qual è la montagna più alta del Sud America?|L’Aconcagua|Il Chimborazo;Il Cotopaxi;Il Fitz Roy
+#Dyr
+1|Quante zampe ha un ragno?|Otto|Sei;Dieci;Quattro
+1|Qual è l’animale più alto del mondo?|La giraffa|L’elefante;Lo struzzo;Il cammello
+1|Qual è l’animale più grande del mondo?|La balenottera azzurra|L’elefante;Il capodoglio;Lo squalo balena
+1|Che cosa mangiano soprattutto i panda?|Bambù|Pesce;Erba;Bacche
+1|Quale animale costruisce dighe?|Il castoro|La lontra;Il tasso;La talpa
+2|Quale uccello può volare all’indietro?|Il colibrì|La rondine;Il martin pescatore;Il pettirosso
+2|Quale mammifero sa volare davvero?|Il pipistrello|Lo scoiattolo volante;Il lemure;La lontra
+2|Quali mammiferi depongono le uova?|L’ornitorinco e l’echidna|Il koala e il vombato;Il pipistrello e la talpa;La foca e il tricheco
+2|Quale grande felino fa le fusa ma non ruggisce?|Il ghepardo|Il leone;La tigre;Il giaguaro
+2|Quanti cuori ha un polpo?|Tre|Uno;Due;Otto
+2|Quale animale terrestre ha la gravidanza più lunga?|L’elefante|La giraffa;Il rinoceronte;Il cavallo
+2|Che cosa mangia soprattutto un carnivoro?|Carne|Piante;Funghi;Semi
+2|Qual è il pinguino più grande?|Il pinguino imperatore|Il pinguino reale;Il pinguino di Humboldt;Il pinguino saltarocce
+2|Come si chiama il maschio della pecora?|L’ariete|Il caprone;Il verro;Il cervo
+2|Come si chiama un gruppo di lupi?|Un branco|Uno sciame;Uno stormo;Un gregge
+2|Quale orso vive nel Parco nazionale d’Abruzzo?|L’orso bruno marsicano|L’orso polare;L’orso nero;L’orso dagli occhiali
+2|Quale animale delle Alpi, con grandi corna, è il simbolo del Gran Paradiso?|Lo stambecco|Il capriolo;Il cinghiale;L’alce
+3|Quale di questi animali ha il morso più forte?|Il coccodrillo marino|Il leone;La iena;L’orso bruno
+#Mat og drikke
+1|Con quale frutto si fa il vino?|Con l’uva|Con le mele;Con le prugne;Con le ciliegie
+1|Con che cosa si fa l’hummus?|Con i ceci|Con le lenticchie;Con i piselli;Con i fagioli
+1|Quale formaggio va sulla pizza margherita?|Mozzarella|Pecorino;Gorgonzola;Ricotta
+1|Con quale farina si fa la polenta gialla?|Di mais|Di riso;Di ceci;Di castagne
+1|Che cosa succede a un acino d’uva se si secca?|Diventa uvetta|Diventa prugna;Diventa dattero;Diventa fico
+1|Quale formaggio si usa nel tiramisù?|Mascarpone|Ricotta;Stracchino;Mozzarella
+2|Quale spezia è la più cara al chilo?|Lo zafferano|La vaniglia;Il cardamomo;La cannella
+2|Quale Paese produce più caffè?|Brasile|Colombia;Etiopia;Italia
+2|Che cosa fa crescere il pane?|Il lievito|Il sale;Lo zucchero;Il burro
+2|Quale alcolico c’è nel mojito?|Rum|Gin;Vodka;Tequila
+2|Quale bevanda si fa con l’agave blu?|La tequila|Il rum;Il whisky;Il gin
+2|Quale salume va nella carbonara classica?|Guanciale|Bresaola;Mortadella;Speck
+2|Di quale regione è tipico il pesto alla genovese?|Della Liguria|Della Toscana;Della Campania;Della Puglia
+2|Di quale regione sono tipici gli arancini?|Della Sicilia|Del Veneto;Del Piemonte;Delle Marche
+2|Quale colore dà lo zafferano al risotto alla milanese?|Giallo|Verde;Rosso;Nero
+2|Che cosa c’è nel ripieno classico del cannolo siciliano?|Ricotta|Mascarpone;Crema al burro;Panna acida
+2|Come si chiama la pasta verde che accompagna il sushi?|Wasabi|Pesto;Guacamole;Chimichurri
+2|Di quale città è tipica la ribollita?|Di Firenze|Di Bari;Di Torino;Di Trieste
+2|Con che cosa si prepara la bagna cauda, oltre ad aglio e olio?|Con le acciughe|Con le cozze;Con i funghi;Con le noci
+2|Quale vino frizzante arriva dalle colline di Valdobbiadene?|Il prosecco|Il Barolo;Il Chianti;Il Primitivo
+3|Quale frutto porta i semi all’esterno?|La fragola|Il lampone;Il kiwi;Il fico
+3|Quale vitamina mancava ai marinai con lo scorbuto?|La vitamina C|La vitamina A;La vitamina D;La vitamina B12
+#Film og serier
+1|Come si chiama il bar di Friends?|Central Perk|Monk’s;Café Nervosa;MacLaren’s
+1|Come si chiama il cowboy di Toy Story?|Woody|Buzz;Rex;Andy
+1|Quale scuola frequenta Harry Potter?|Hogwarts|Durmstrang;Beauxbatons;Isola che non c’è
+1|Di che colore sono i Puffi?|Blu|Verdi;Gialli;Viola
+2|Quale film ha vinto undici Oscar nel 2004?|Il ritorno del re|Il gladiatore;Avatar;Titanic
+2|Che numero ha James Bond?|007|006;009;077
+2|In quale film un pugile russo dice “Ti spiezzo in due”?|Rocky IV|Rambo;Karate Kid;Toro scatenato
+2|Quale compositore ha scritto la musica di Star Wars, Lo squalo e Jurassic Park?|John Williams|Hans Zimmer;Ennio Morricone;Danny Elfman
+2|In quale città vivono i Simpson?|Springfield|Quahog;South Park;Bedrock
+2|Come si chiama lo hobbit che porta l’anello?|Frodo|Sam;Pipino;Merry
+2|Chi interpretava James Bond in Casino Royale nel 2006?|Daniel Craig|Pierce Brosnan;Timothy Dalton;Roger Moore
+2|Quale auto è la macchina del tempo di Ritorno al futuro?|Una DeLorean|Una Mustang;Una Corvette;Una Porsche
+2|Chi ha diretto La dolce vita e 8½?|Federico Fellini|Vittorio De Sica;Luchino Visconti;Sergio Leone
+2|Chi ha diretto Il buono, il brutto, il cattivo?|Sergio Leone|Dario Argento;Federico Fellini;Mario Monicelli
+2|Chi ha composto la musica di molti western di Sergio Leone?|Ennio Morricone|Nino Rota;Nicola Piovani;Ludovico Einaudi
+2|Chi interpreta il ragionier Ugo Fantozzi?|Paolo Villaggio|Alberto Sordi;Lino Banfi;Renato Pozzetto
+2|Quale film di Benigni parla di un padre e un figlio in un lager?|La vita è bella|Johnny Stecchino;Il mostro;Pinocchio
+2|In quale film di Tornatore un bambino passa le giornate in un cinema di paese?|Nuovo Cinema Paradiso|Malèna;Baarìa;La leggenda del pianista sull’oceano
+2|Quale film di Sorrentino ha vinto l’Oscar nel 2014?|La grande bellezza|Youth;Il divo;È stata la mano di Dio
+2|Con quale attore Bud Spencer faceva coppia?|Terence Hill|Franco Nero;Tomas Milian;Clint Eastwood
+3|Qual è stato il primo film in lingua non inglese a vincere l’Oscar come miglior film?|Parasite|La vita è bella;Il favoloso mondo di Amélie;Roma
+3|Chi è stato il primo James Bond del cinema?|Sean Connery|Roger Moore;George Lazenby;David Niven
+3|Quale film di Hitchcock ha una famosa scena sotto la doccia?|Psyco|La donna che visse due volte;La finestra sul cortile;Gli uccelli
+#Musikk
+1|Quanti erano i Beatles?|Quattro|Tre;Cinque;Sei
+1|In quale gruppo cantava Freddie Mercury?|Queen|Genesis;Pink Floyd;The Who
+1|Chi viene chiamato il re del pop?|Michael Jackson|Elvis Presley;Prince;Justin Bieber
+1|Quale strumento ha tasti bianchi e neri?|Il pianoforte|La chitarra;Il violino;Il flauto
+2|Di quale città erano i Beatles?|Liverpool|Manchester;Londra;Birmingham
+2|Quante corde ha un violino?|Quattro|Cinque;Sei;Tre
+2|Chi ha composto Le quattro stagioni?|Vivaldi|Bach;Mozart;Beethoven
+2|Quale compositore continuò a scrivere mentre diventava sordo?|Beethoven|Mozart;Chopin;Händel
+2|Che cosa significa “piano” sullo spartito?|Suonare a basso volume|Suonare in fretta;Suonare forte;Fermarsi
+2|Quale tour di Taylor Swift ha battuto i record nel 2023 e nel 2024?|The Eras Tour|The Reputation Tour;The Red Tour;The Midnights Tour
+2|Quale cantante si faceva chiamare Ziggy Stardust?|David Bowie|Marc Bolan;Elton John;Iggy Pop
+2|Chi cantava “Bocca di rosa”?|Fabrizio De André|Lucio Dalla;Francesco Guccini;Giorgio Gaber
+2|Chi canta “Albachiara”?|Vasco Rossi|Ligabue;Zucchero;Jovanotti
+2|Chi cantava “Azzurro” nel 1968?|Adriano Celentano|Gianni Morandi;Little Tony;Domenico Modugno
+2|Chi ha scritto e cantato “Caruso”?|Lucio Dalla|Andrea Bocelli;Pino Daniele;Lucio Battisti
+2|Chi canta “La solitudine”?|Laura Pausini|Giorgia;Elisa;Gianna Nannini
+2|Chi cantava “Tanti auguri” e “A far l’amore comincia tu”?|Raffaella Carrà|Mina;Loretta Goggi;Ornella Vanoni
+2|Chi è soprannominata la Tigre di Cremona?|Mina|Milva;Iva Zanicchi;Patty Pravo
+2|Quale gruppo romano ha vinto Sanremo 2021 con “Zitti e buoni”?|Måneskin|Negramaro;Lo Stato Sociale;Modà
+2|Di quale città era Pino Daniele?|Di Napoli|Di Roma;Di Bari;Di Palermo
+3|Come si chiama la casa di Elvis Presley a Memphis?|Graceland|Neverland;Paisley Park;Sun House
+3|Qual è la voce femminile più acuta?|Soprano|Contralto;Mezzosoprano;Tenore
+#Sport
+1|Quanti cerchi ha la bandiera olimpica?|Cinque|Quattro;Sei;Sette
+1|Di che colore è la maglia del leader del Giro d’Italia?|Rosa|Gialla;Verde;Rossa
+1|Di che colore è la maglia del leader del Tour de France?|Gialla|Verde;Rosa;Bianca
+1|Quale grande torneo di tennis si gioca sull’erba?|Wimbledon|Roland Garros;US Open;Australian Open
+2|Quale grande torneo di tennis si gioca sulla terra rossa?|Roland Garros|Wimbledon;US Open;Australian Open
+2|Come si dice nel golf finire una buca con un colpo in meno del par?|Birdie|Eagle;Bogey;Albatross
+2|Come si chiamano tre strike di fila nel bowling?|Turkey|Tripletta;Poker;Spare
+2|Quante prove ha il decathlon?|Dieci|Sette;Otto;Dodici
+2|Che cosa dice l’arbitro di tennis sul 40 pari?|Parità|Vantaggio;Tie-break;Set point
+2|Quale sport si gioca nella Ryder Cup?|Golf|Vela;Tennis;Canottaggio
+2|In quale sport è famosa Federica Pellegrini?|Nuoto|Scherma;Sci;Pallavolo
+2|In quale sport è famosa Sofia Goggia?|Sci alpino|Tennis;Nuoto;Atletica
+2|In quale sport è famosa Bebe Vio?|Scherma|Nuoto;Judo;Tennis
+2|Quale tennista altoatesino è stato numero uno del mondo nel 2024?|Jannik Sinner|Matteo Berrettini;Fabio Fognini;Lorenzo Musetti
+2|Quale sciatore bolognese era chiamato Tomba la bomba?|Alberto Tomba|Giorgio Rocca;Kristian Ghedina;Gustav Thöni
+2|Quale ciclista romagnolo era chiamato il Pirata?|Marco Pantani|Vincenzo Nibali;Mario Cipollini;Gino Bartali
+2|Chi era il grande rivale di Gino Bartali?|Fausto Coppi|Felice Gimondi;Francesco Moser;Learco Guerra
+2|In quale piazza si corre il Palio di Siena?|Piazza del Campo|Piazza della Signoria;Prato della Valle;Piazza Maggiore
+3|Chi corse per primo un miglio in meno di quattro minuti?|Roger Bannister|Sebastian Coe;Gunder Hägg;Jesse Owens
+3|Quanto è lunga una piscina olimpica?|50 metri|25 metri;75 metri;100 metri
+#Historie
+1|Quale nave affondò nel 1912 dopo aver urtato un iceberg?|Il Titanic|Il Lusitania;Il Vasa;La Bismarck
+1|Chi è stata la prima persona a camminare sulla Luna?|Neil Armstrong|Buzz Aldrin;Jurij Gagarin;Michael Collins
+1|Quale popolo costruì le piramidi di Giza?|Gli Egizi|I Romani;I Greci;Gli Aztechi
+1|Quale muro cadde nel 1989?|Il Muro di Berlino|Il Vallo di Adriano;La Grande Muraglia;Il Muro del Pianto
+1|Quali gemelli fondarono Roma secondo la leggenda?|Romolo e Remo|Castore e Polluce;Caino e Abele;Enea e Anchise
+2|Quale re inglese ebbe sei mogli?|Enrico VIII|Carlo I;Riccardo III;Giorgio III
+2|Quale città romana fu sepolta dal Vesuvio nel 79?|Pompei|Ostia;Cartagine;Ravenna
+2|In quale città fu ucciso John F. Kennedy?|Dallas|Chicago;Washington;Miami
+2|Quale regina d’Egitto ebbe una storia con Giulio Cesare?|Cleopatra|Nefertiti;Hatshepsut;Iside
+2|Dove fu sconfitto Napoleone per l’ultima volta nel 1815?|A Waterloo|A Trafalgar;Ad Austerlitz;A Lipsia
+2|Come si chiama la peste del Trecento?|La peste nera|La spagnola;La febbre rossa;Il colera
+2|Quale Paese regalò la statua della Libertà agli Stati Uniti?|Francia|Regno Unito;Italia;Germania
+2|Quale generale guidò la spedizione dei Mille?|Giuseppe Garibaldi|Camillo Cavour;Giuseppe Mazzini;Napoleone Bonaparte
+2|Da quale scoglio partirono i Mille?|Da Quarto|Da Livorno;Da Marsala;Da Gaeta
+2|Chi fu il primo re d’Italia?|Vittorio Emanuele II|Umberto I;Carlo Alberto;Vittorio Emanuele III
+2|Quale fiume passò Cesare dicendo “Il dado è tratto”?|Il Rubicone|Il Tevere;Il Po;Il Piave
+2|Come fu chiamata l’avanzata fascista dell’ottobre 1922?|Marcia su Roma|Breccia di Porta Pia;Cinque giornate;Vespri siciliani
+2|Che cosa scelsero gli italiani il 2 giugno 1946?|La repubblica|La monarchia;L’euro;La NATO
+2|Quale famiglia governò Firenze nel Rinascimento?|I Medici|Gli Sforza;I Gonzaga;Gli Este
+3|Come si chiamava il primo satellite?|Sputnik|Explorer;Vostok;Laika
+3|Su quale isola morì Napoleone?|Sant’Elena|Elba;Corsica;Malta
+3|Chi attraversò le Alpi con gli elefanti?|Annibale|Alessandro Magno;Attila;Spartaco
+#Teknologi
+1|Quale azienda produce l’iPhone?|Apple|Samsung;Google;Nokia
+1|Come si chiama in italiano il simbolo @?|Chiocciola|Cancelletto;Asterisco;Lumaca
+2|Come si chiama l’assistente vocale di Apple?|Siri|Alexa;Cortana;Bixby
+2|Chi ha inventato il World Wide Web?|Tim Berners-Lee|Bill Gates;Steve Jobs;Alan Turing
+2|Quanti bit ha un byte?|Otto|Quattro;Dieci;Sedici
+2|Quale pezzo viene chiamato il cervello del computer?|Il processore|Il disco rigido;Lo schermo;La tastiera
+2|Quale azienda fa Windows?|Microsoft|Apple;IBM;Google
+2|Che cosa vuole chi manda una mail di phishing?|Rubare i tuoi dati|Venderti pesce;Velocizzare il computer;Ordinare la tua posta
+2|Quale app di video brevi è di ByteDance?|TikTok|Vine;Twitch;Snapchat
+2|Quale computer batté Garri Kasparov a scacchi nel 1997?|Deep Blue|HAL;Watson;AlphaGo
+2|Come si chiama il famoso chatbot di OpenAI?|ChatGPT|Siri;Clippy;Watson
+2|Quale costruttore europeo fa l’A320?|Airbus|Boeing;Dassault;Embraer
+2|Quale azienda di Ivrea produceva macchine da scrivere e computer?|Olivetti|Zanussi;Ducati;Magneti Marelli
+3|Di che cosa parla la legge di Moore?|Dei transistor che stanno in un chip|Della velocità della luce;Della durata delle batterie;Del prezzo di internet
+3|Quale sistema di numeri usano i computer?|Quello binario|Quello decimale;I numeri romani;Quello babilonese
+#Kroppen
+1|Quale organo pompa il sangue?|Il cuore|Il fegato;I polmoni;I reni
+1|Con che cosa respiriamo?|Con i polmoni|Con il fegato;Con lo stomaco;Con i reni
+2|Qual è l’organo più grande del corpo?|La pelle|Il fegato;Il cervello;I polmoni
+2|Qual è l’osso più lungo del corpo?|Il femore|La tibia;La clavicola;L’omero
+2|Quali organi filtrano il sangue e producono l’urina?|I reni|Il cuore e il fegato;La milza e lo stomaco;I polmoni
+2|Come si chiama la parte colorata dell’occhio?|L’iride|La pupilla;La retina;Il cristallino
+2|Che cosa trasporta l’ossigeno nel sangue?|I globuli rossi|I globuli bianchi;Le piastrine;Il plasma
+2|Quale vitamina produce la pelle con il sole?|La vitamina D|La vitamina C;La vitamina A;La vitamina K
+2|Qual è il materiale più duro del corpo?|Lo smalto dei denti|Le ossa;Le unghie;La cartilagine
+2|Quante cavità ha il cuore?|Quattro|Due;Tre;Cinque
+2|Quale ormone abbassa lo zucchero nel sangue?|L’insulina|L’adrenalina;La melatonina;L’estrogeno
+3|Quante coppie di cromosomi ha di solito una persona?|23|21;46;32
+3|Quale gruppo sanguigno si può dare in emergenza quasi a tutti?|0 negativo|AB positivo;A positivo;B negativo
+3|Come si chiama l’osso più piccolo del corpo?|La staffa|Il martello;L’incudine;Il coccige
+#Språk
+1|Quale lettera italiana è muta?|La H|La Q;La Z;La V
+2|Come si chiama una parola che si legge uguale al contrario, come “anilina”?|Un palindromo|Un sinonimo;Un anagramma;Un acronimo
+2|Come si chiamano due parole che significano la stessa cosa?|Sinonimi|Contrari;Omonimi;Acronimi
+2|Come si chiamano due parole di significato opposto?|Contrari|Sinonimi;Anagrammi;Avverbi
+2|Quale lingua ha più madrelingua?|Il mandarino|L’inglese;Lo spagnolo;L’hindi
+2|Quale lingua si parla in Brasile?|Il portoghese|Lo spagnolo;Il tupi;Il francese
+2|A quale famiglia di lingue appartiene l’italiano?|Alle lingue romanze|Alle lingue germaniche;Alle lingue slave;Alle lingue celtiche
+2|Quale lingua si scrive da destra a sinistra?|L’arabo|Il greco;Il russo;Il turco
+2|Quale alfabeto si usa per il russo?|Il cirillico|Il latino;Il greco;L’arabo
+2|Qual è il plurale di “uovo”?|Uova|Uovi;Uove;Ovi
+2|Come si scrive correttamente?|Qual è|Qual’è;Quale’è;Qualè
+2|Quale accademia di Firenze si occupa della lingua italiana?|L’Accademia della Crusca|L’Accademia dei Lincei;La Scala;La Treccani
+2|Da quale dialetto nasce l’italiano letterario?|Dal fiorentino|Dal veneziano;Dal romanesco;Dal napoletano
+2|Quale parola si usa tra amici sia per salutarsi che per dirsi addio?|Ciao|Prego;Pronto;Salute
+3|Come si chiama lo studio dell’origine delle parole?|Etimologia|Entomologia;Fonologia;Ecologia
+3|Di che cosa sono esempi “bum” e “miao”?|Di onomatopee|Di allitterazioni;Di metafore;Di palindromi
+#Norge
+1|Quali sono i cinque Paesi nordici?|Danimarca, Norvegia, Svezia, Finlandia e Islanda|Danimarca, Norvegia, Svezia, Germania e Polonia;Danimarca, Norvegia, Finlandia, Estonia e Lettonia;Danimarca, Islanda, Irlanda, Scozia e Norvegia
+1|Che cosa si vede a volte nel cielo del nord della Norvegia nelle notti d’inverno?|L’aurora boreale|La Croce del Sud;Il sole di mezzanotte;Una luna verde
+2|Che cos’è il brunost norvegese?|Un formaggio marrone e dolce|Una salsiccia affumicata;Un cioccolato fondente;Un pane sottilissimo
+2|Che cosa significa la parola svedese “lagom”?|Né troppo né poco|La legge;Piano;Squisito
+2|Quale parola danese indica un momento accogliente e piacevole?|Hygge|Sisu;Sauna;Lagom
+2|Quale parola finlandese significa non arrendersi mai?|Sisu|Sauna;Kalsarikännit;Hygge
+2|Che cos’è il sole di mezzanotte?|Il sole che d’estate non tramonta|Una lampada di Oslo;Una bibita svedese;Una festa invernale
+2|Quali due Paesi nordici non sono nell’Unione europea?|Norvegia e Islanda|Danimarca e Finlandia;Norvegia e Danimarca;Finlandia e Islanda
+2|Come finiscono di solito i cognomi islandesi?|In -son o -dóttir|In -ski o -ska;In -ez;In -opoulos
+2|Quale premio si consegna ogni dicembre a Oslo?|Il Nobel per la pace|Il Nobel per la fisica;Il Leone d’oro;Il Polar Music Prize
+2|Quale ponte unisce Copenaghen e Malmö?|Il ponte di Øresund|Il ponte del Grande Belt;Il ponte di Svinesund;Il ponte di Fehmarn
+2|Di quale Paese è IKEA?|Della Svezia|Della Danimarca;Della Norvegia;Della Finlandia
+2|Quale nobile veneziano naufragò alle Lofoten e portò a casa lo stoccafisso?|Pietro Querini|Marco Polo;Giacomo Casanova;Sebastiano Caboto
+3|Chi attraversò il Pacifico sulla zattera Kon-Tiki?|Thor Heyerdahl|Roald Amundsen;Fridtjof Nansen;Leif Erikson
+3|Come si chiama il parlamento islandese?|Althing|Storting;Folketing;Riksdag
+#Rart
+2|Che cosa ottenne alla fine un canadese che cominciò a barattare con una graffetta rossa?|Una casa|Un aereo;Un cavallo da corsa;Un’isola
+2|Quale soprannome ha il mostro di Loch Ness?|Nessie|Lochy;Monty;Nora
+2|Perché in Inghilterra si pagava un “knocker-up”?|Per farsi svegliare al mattino|Per riparare le porte;Per comprare un batacchio;Per sentire i tamburi
+2|Quale Paese ha un museo dedicato al pene?|Islanda|Francia;Egitto;Brasile
+2|Quale animale fu il primo a girare intorno alla Terra?|Un cane|Una scimmia;Un gatto;Un topo
+2|Quale numero porta sfortuna in Italia, più del 13?|Il 17|Il 7;Il 21;Il 4
+2|Chi camminò nel 1974 su un cavo tra le Torri Gemelle di New York?|Philippe Petit|Alain Robert;David Blaine;Harry Houdini
+2|Quale frutto attaccato al muro con il nastro adesivo è un’opera di Maurizio Cattelan?|Una banana|Una mela;Un’arancia;Un limone
+3|Come si chiama l’odore della pioggia sulla terra secca?|Petricore|Ozonia;Pluviora;Terranolo
+3|Come si chiama il solco tra il naso e il labbro?|Filtro|Glabella;Diastema;Lunula
+#Lov og rett
+1|Chi dirige un processo?|Il giudice|Il bidello;Il pubblico ministero;Il testimone
+1|Che cosa deve dire un testimone in tribunale?|La verità|Una barzelletta;Solo il suo nome;Tutta la sua vita
+1|Con che cosa batte il giudice nei film americani?|Con un martelletto|Con una campana;Con uno scettro;Con un righello
+2|Come si chiama la persona sotto processo?|L’imputato|Il pubblico ministero;Il cancelliere;Il testimone
+2|Che cos’è un alibi?|La prova che eri da un’altra parte|Una confessione;Una multa;Un testimone segreto
+2|Che cosa commette un testimone che mente al giudice?|Falsa testimonianza|Furto;Danneggiamento;Evasione
+2|Che cosa tiene in mano la Giustizia, oltre alla spada?|Una bilancia|Una corona;Una fiaccola;Una chiave
+2|Che cosa porta spesso sugli occhi la figura della Giustizia?|Una benda|Gli occhiali;Un velo da sposa;Una maschera
+2|Qual è la legge fondamentale dell’Italia?|La Costituzione|Il codice civile;Il codice della strada;Lo Statuto
+2|Su che cosa è fondata la Repubblica secondo l’articolo 1?|Sul lavoro|Sulla famiglia;Sulla pizza;Sulla libertà
+2|Quale camera fa le leggi insieme alla Camera dei deputati?|Il Senato|La Corte dei conti;Il Consiglio di Stato;Il Quirinale
+2|Chi difende l’imputato?|L’avvocato difensore|Il pubblico ministero;La giuria;Il perito
+2|Chi sostiene l’accusa a nome dello Stato?|Il pubblico ministero|Il notaio;Il cancelliere;L’ufficiale giudiziario
+3|Quale gangster fu condannato per evasione fiscale?|Al Capone|John Dillinger;Bugsy Siegel;Lucky Luciano
+3|In quale città ha sede la Corte internazionale di giustizia?|All’Aia|A Bruxelles;A Ginevra;A Strasburgo
+#Verdensrommet
+1|Come si chiama la nostra galassia?|La Via Lattea|Andromeda;L’Orsa Maggiore;Orione
+1|Che cos’è il Sole?|Una stella|Un pianeta;Una luna;Una cometa
+1|Quanti pianeti ha il sistema solare?|Otto|Sette;Nove;Dieci
+2|Quale corpo celeste è diventato un pianeta nano nel 2006?|Plutone|Mercurio;Marte;Nettuno
+2|Chi è stata la prima persona nello spazio?|Jurij Gagarin|Neil Armstrong;John Glenn;Alan Shepard
+2|Chi è stata la prima donna nello spazio?|Valentina Tereškova|Sally Ride;Svetlana Savickaja;Mae Jemison
+2|Quale programma portò gli astronauti sulla Luna?|Apollo|Gemini;Mercury;Artemis
+2|Dove punta sempre la coda di una cometa?|Dalla parte opposta al Sole|Verso la Terra;Verso la Luna;Verso Giove
+2|Che cos’è una stella cadente?|Un granello che brucia nell’aria|Una stella che cade;Un satellite;Un pianeta
+2|Quale telescopio spaziale fu lanciato nel 1990?|Hubble|Kepler;Webb;Galileo
+2|Quale astronauta italiana ha comandato la Stazione spaziale nel 2022?|Samantha Cristoforetti|Rita Levi-Montalcini;Margherita Hack;Fabiola Gianotti
+2|Quale scienziato vide con il telescopio quattro lune di Giove?|Galileo Galilei|Isaac Newton;Leonardo da Vinci;Alessandro Volta
+2|Che cosa tiene i pianeti intorno al Sole?|La gravità|Il magnetismo;Il vento;La luce
+3|Qual è la stella più vicina al nostro sistema solare?|Proxima Centauri|Sirio;La stella polare;Betelgeuse
+3|Quanto impiega la Stazione spaziale a fare il giro della Terra, più o meno?|90 minuti|12 ore;24 ore;10 minuti
+3|Quale pianeta ha il giorno più corto?|Giove|Mercurio;La Terra;Venere
+#Gåter
+1|Che cosa bisogna rompere prima di usarlo?|Un uovo|Una porta;Una promessa;Una bottiglia
+1|Che cosa ha due mani che girano, ma non sa applaudire?|Un orologio|Un riccio;Un cactus;Un vigile
+1|Che cosa si bagna mentre asciuga?|Un asciugamano|Il sole;Un phon;Un fiume
+1|Che cosa sale sempre e non scende mai?|L’età|Un ascensore;Un palloncino;La temperatura
+1|Che cosa ha il collo ma non la testa?|Una bottiglia|Una giraffa;Un serpente;Un nodo
+1|Che cosa si può prendere ma non lanciare?|Un raffreddore|Una palla;Un pesce;Un boomerang
+1|Che cosa ha i denti ma non mangia?|Un pettine|Uno squalo;Un dentista;Una zebra
+2|Che cosa diventa più grande se si toglie qualcosa?|Una buca|Una torta;Un debito;Un’ombra
+2|Che cosa fa il giro del mondo restando in un angolo?|Un francobollo|Un pilota;Un mappamondo;Un ragno
+2|Che cosa è tuo, ma lo usano di più gli altri?|Il tuo nome|Il tuo telefono;La tua auto;Il tuo letto
+2|Che cosa è piena di buchi eppure tiene l’acqua?|Una spugna|Un colino;Un calzino;Una rete
+2|Ho città senza case e fiumi senz’acqua. Che cosa sono?|Una carta geografica|Un film;Un deserto;Un sogno
+2|Più ne fai, più ne lasci indietro. Che cosa sono?|I passi|I baci;I regali;I consigli
+2|Se dici il mio nome, sparisco. Che cosa sono?|Il silenzio|Un fantasma;Un segreto;Un’eco
+2|Alto alto, bianco bianco, piango e mi consumo. Che cosa sono?|Una candela|Un pupazzo di neve;Un campanile;Un lampione
+3|Un uomo spinge la sua auto fino a un albergo e perde tutti i soldi. Che cosa è successo?|Sta giocando a Monopoly|L’hanno rapinato;L’auto si è rotta;Sta sognando
+3|Quale mese ha 28 giorni?|Tutti|Solo febbraio;Nessuno;Aprile
+3|Un contadino ha 17 pecore e scappano tutte tranne nove. Quante gliene restano?|Nove|Otto;17;Nessuna
+#90- og 2000-tallet
+1|Come si chiamava l’animaletto virtuale da nutrire ogni giorno?|Tamagotchi|Furby;Pokémon;Nintendogs
+1|Quale cellulare quasi indistruttibile aveva il gioco del serpente?|Nokia 3310|iPhone 3G;BlackBerry;Motorola Razr
+2|Quale giocattolo peloso cominciò a parlare nel 1998?|Furby|Tamagotchi;Teletubbies;Gizmo
+2|In quale chat si mandavano i trilli verso il 2005?|MSN Messenger|Skype;WhatsApp;Winamp
+2|Quale servizio per scambiarsi canzoni fece arrabbiare l’industria musicale nel 1999?|Napster|Spotify;iTunes;Shazam
+2|Come si chiamava la pecora clonata in Scozia?|Dolly|Molly;Polly;Shaun
+2|Che cosa bisognava riavvolgere prima di riportarla al videonoleggio?|Una videocassetta|Un DVD;Un videogioco;Un CD
+2|Quale canzone delle Las Ketchup fu un tormentone nel 2002?|Aserejé|Macarena;Bomba;Vamos a bailar
+2|Quale gruppo lasciò Robbie Williams nel 1995?|I Take That|I Boyzone;I Westlife;Gli East 17
+2|Quale console con il telecomando a sensori lanciò Nintendo nel 2006?|La Wii|Il GameCube;La Switch;Il DS
+2|Quale suoneria irritante fu un enorme successo nel 2005?|Crazy Frog|Il pulcino Pio;Il ballo del qua qua;Hamster Dance
+2|Chi cantava “Una canzone d’amore” e “Hanno ucciso l’uomo ragno”?|Gli 883|I Lunapop;Gli Articolo 31;I Sottotono
+2|Quale gruppo di Cesare Cremonini cantava “50 Special”?|I Lunapop|Gli 883;I Gemelli DiVersi;I Tiromancino
+2|Come si chiamava la mascotte dei Mondiali di Italia ’90?|Ciao|Pique;Azzurra;Footix
+#Norsk TV
+1|Come si chiama la spugna gialla che vive in fondo al mare?|SpongeBob|Patrick;Squiddi;Sandy
+1|Che cosa gira un coach di The Voice quando gli piace un cantante?|La poltrona|Il microfono;Il palco;La lampada
+2|Come fa di cognome Ned, il vicino dei Simpson?|Flanders|Hibbert;Burns;Winchester
+2|In quale serie si lotta per un trono fatto di spade?|Il Trono di Spade|Vikings;The Witcher;The Last Kingdom
+2|Quale britannico dà la voce a molti documentari naturalistici della BBC?|David Attenborough|Brian Cox;Bear Grylls;Steve Irwin
+1|In quale programma si gioca alla Ghigliottina?|L’Eredità|Affari tuoi;Passaparola;Ok, il prezzo è giusto!
+1|In quale gioco si aprono pacchi con dentro soldi o sorprese?|Affari tuoi|L’Eredità;Chi vuol essere milionario?;Avanti un altro!
+2|Chi ha condotto Lascia o raddoppia? e La ruota della fortuna?|Mike Bongiorno|Pippo Baudo;Corrado;Raimondo Vianello
+2|Quale commissario siciliano lavora a Vigàta?|Montalbano|Ricciardi;Cattani;Rex
+2|Chi interpreta don Matteo nelle prime stagioni?|Terence Hill|Raoul Bova;Gigi Proietti;Lino Banfi
+2|In quale serie Lino Banfi era nonno Libero?|Un medico in famiglia|I Cesaroni;Boris;Un posto al sole
+2|In quale città è ambientato Un posto al sole?|Napoli|Roma;Palermo;Bari
+2|In quale quartiere romano vivono I Cesaroni?|Garbatella|Trastevere;Parioli;Testaccio
+2|Chi conduce Amici e C’è posta per te?|Maria De Filippi|Barbara D’Urso;Mara Venier;Antonella Clerici
+2|Quale pupazzo rosso di Antonio Ricci fa parte di Striscia la notizia?|Il Gabibbo|Topo Gigio;Uan;Dodò
+3|In quale città è ambientata The Wire?|Baltimora|Boston;Detroit;Chicago
+#Rekorder
+1|Qual è la montagna più alta del mondo sul livello del mare?|L’Everest|Il K2;Il Kilimangiaro;Il Monte Bianco
+1|Qual è l’animale terrestre più veloce?|Il ghepardo|Il leone;Il cavallo;Il levriero
+2|Qual era l’edificio più alto del mondo nel 2025?|Burj Khalifa|Shanghai Tower;One World Trade Center;Taipei 101
+2|Qual è il deserto caldo più grande del mondo?|Il Sahara|Il Gobi;Il deserto arabico;Il Kalahari
+2|Chi ha vinto più medaglie olimpiche?|Michael Phelps|Usain Bolt;Larisa Latynina;Carl Lewis
+2|Qual è l’uccello più grande del mondo?|Lo struzzo|L’emù;Il condor;L’albatro
+2|Qual è l’uccello più piccolo del mondo?|Il colibrì di Elena|Lo scricciolo;Il passero;Il merlo
+2|Quale Paese aveva più abitanti nel 2025?|India|Cina;Stati Uniti;Indonesia
+2|Qual è il videogioco più venduto?|Minecraft|Tetris;Wii Sports;Super Mario Bros.
+2|Qual è la barriera corallina più grande del mondo?|La Grande barriera corallina australiana|La barriera del mar Rosso;La barriera del Belize;La barriera della Florida
+2|Qual è il museo più visitato del mondo?|Il Louvre|Il British Museum;Gli Uffizi;I Musei Vaticani
+2|Quale città ha l’università più antica d’Europa, fondata secondo la tradizione nel 1088?|Bologna|Padova;Parigi;Salerno
+3|Qual è la cascata più alta del mondo?|Il Salto Angel|Le cascate del Niagara;Le cascate Vittoria;Le cascate dell’Iguazú
+3|Quale Paese avrebbe la bandiera più antica ancora in uso?|Danimarca|Giappone;Grecia;Brasile
+#Penger
+1|Quale valuta si usa negli Stati Uniti?|Dollaro|Sterlina;Euro;Peso
+1|Come si chiamano i soldi che si ricevono per il lavoro?|Stipendio|Tassa;Affitto;Prestito
+2|Chi c’è sulla banconota da un dollaro?|George Washington|Abraham Lincoln;Benjamin Franklin;Thomas Jefferson
+2|Come si chiama l’aumento generale dei prezzi?|Inflazione|Deflazione;Interesse;Dividendo
+2|Che cosa si paga in più quando si restituisce un prestito?|Gli interessi|L’affitto;La mancia;Il pedaggio
+2|Quale strada di New York è il simbolo della finanza?|Wall Street|Broadway;Fifth Avenue;Park Avenue
+2|Qual è stata la prima criptovaluta famosa?|Bitcoin|Ethereum;Dogecoin;Litecoin
+2|Qual era l’aliquota IVA ordinaria in Italia nel 2025?|22 per cento|10 per cento;18 per cento;25 per cento
+2|Come si chiama la parte degli utili che va agli azionisti?|Dividendo|Premio;Anticipo;Commissione
+2|Quale opera di Leonardo c’è sulla moneta italiana da un euro?|L’Uomo vitruviano|La Gioconda;L’ultima cena;La dama con l’ermellino
+2|Chi è ritratto sulla moneta italiana da due euro?|Dante Alighieri|Giuseppe Verdi;Galileo Galilei;Leonardo da Vinci
+2|Quale monumento c’è sulla moneta italiana da 5 centesimi?|Il Colosseo|La torre di Pisa;Il Duomo di Milano;La Fontana di Trevi
+2|In quale città si trova la Banca centrale europea?|A Francoforte|A Bruxelles;A Parigi;A Lussemburgo
+2|In quale città si trova la Borsa italiana?|A Milano|A Roma;A Torino;A Genova
+3|Quale Paese creò la prima carta moneta?|Cina|Italia;Svezia;Inghilterra
+#Natur og vær
+1|Che cosa perdono molti alberi in autunno?|Le foglie|Le radici;La corteccia;I rami
+1|Di che cosa hanno bisogno le piante dal Sole?|Di luce|Di rumore;Di sale;Di vento
+2|Come si chiama chi studia il tempo che fa?|Meteorologo|Geologo;Astronomo;Biologo
+2|Quali nuvole portano i temporali?|I cumulonembi|I cirri;Gli strati;Gli altocumuli
+2|Come producono il cibo le piante con la luce?|Con la fotosintesi|Con la digestione;Con la fermentazione;Con l’evaporazione
+2|Come si chiama la roccia fusa quando esce dal vulcano?|Lava|Magma;Granito;Cenere
+2|Quale scala misura la forza del vento?|Beaufort|Richter;Kelvin;Scoville
+2|Come si chiama il centro tranquillo di un uragano?|L’occhio|Il naso;Il cuore;Il buco
+2|Quale gas assorbono gli alberi?|Anidride carbonica|Elio;Idrogeno;Neon
+2|Che cosa si conta per sapere l’età di un albero tagliato?|Gli anelli|I rami;Le foglie;Le radici
+2|Quale vento freddo e fortissimo soffia a Trieste?|La bora|Lo scirocco;Il libeccio;Il ponentino
+2|Quale vento caldo porta in Italia la sabbia dell’Africa?|Lo scirocco|La bora;La tramontana;Il maestrale
+2|Che cosa provoca le maree?|L’attrazione della Luna e del Sole|Il vento;I vulcani sottomarini;Le balene
+2|Che cosa fanno le stalattiti?|Pendono dal soffitto di una grotta|Salgono dal pavimento;Galleggiano sul mare;Cadono dalle nuvole
+2|Come si chiama l’alta marea che allaga Venezia?|Acqua alta|Piena;Onda anomala;Risacca
+3|Qual è lo strato più basso dell’atmosfera?|La troposfera|La stratosfera;Lo strato di ozono;La mesosfera
+#Barndom
+1|A che cosa si gioca quando uno conta e gli altri si nascondono?|A nascondino|Alle sedie musicali;A mosca cieca;A palla avvelenata
+1|Chi porta i soldi in cambio del dente sotto il cuscino?|La fatina dei denti|L’uomo nero;Il lupo mannaro;Babbo Natale
+1|Chi porta dolci o carbone nella notte tra il 5 e il 6 gennaio?|La Befana|Babbo Natale;Santa Lucia;Il coniglietto pasquale
+1|Che cosa si fa alle sedie musicali quando si ferma la musica?|Ci si siede|Si resta in piedi;Si salta;Si applaude
+1|Quale orso con la maglietta rossa adora il miele?|Winnie the Pooh|Paddington;Yoghi;Baloo
+1|Che cosa piace a Paddington nei panini?|La marmellata di arance|Il miele;Il formaggio;Il pesce
+1|Quale gioco si fa con le caselle disegnate a terra con il gesso?|La campana|La corda;Le biglie;Nascondino
+1|Come si chiama la scimmietta di Pippi Calzelunghe?|Signor Nilsson|Zio Alfredo;Marcello;Ferdinando
+1|Che cosa si attacca alla schiena il primo aprile?|Un pesce di carta|Un naso rosso;Un calzino;Una stella
+1|Che cosa fa il mondo nel girotondo?|Casca|Dorme;Vola;Canta
+2|Quale topo in TV chiedeva un bacino della buonanotte?|Topo Gigio|Topolino;Geronimo Stilton;Jerry
+2|Come si chiama il topo giornalista dei libri per ragazzi?|Geronimo Stilton|Topo Gigio;Speedy Gonzales;Stuart Little
+2|Che cosa mangia il piccolo bruco Maisazio il lunedì?|Una mela|Due pere;Tre prugne;Una torta
+2|Quale cagnolina a pois rossi ha disegnato Altan?|La Pimpa|Peggy;Lilli;Lassie
+2|Con quale frase cominciano le fiabe italiane?|C’era una volta|E vissero felici e contenti;Apriti sesamo;Fine della storia
+2|Quale filastrocca parla di una casa senza soffitto e senza cucina?|La casa di Sergio Endrigo|La vecchia fattoria;Il coccodrillo come fa;Giro giro tondo
+#Hjemme
+1|Con che cosa si tolgono le pieghe da una camicia?|Con il ferro da stiro|Con il tostapane;Con il bollitore;Con il mocio
+1|Dove si tiene il latte aperto perché resti fresco?|In frigorifero|In forno;Nell’armadio;In bagno
+1|Con che cosa si pulisce un tappeto?|Con l’aspirapolvere|Con la lavastoviglie;Con l’asciugatrice;Con un rastrello
+1|Con che cosa si fa il caffè sul fornello in Italia?|Con la moka|Con la teiera;Con lo shaker;Con la centrifuga
+2|Che cosa non si deve mai mescolare, perché libera un gas tossico?|Candeggina e ammoniaca|Aceto e acqua;Sale e zucchero;Sapone e acqua
+2|A che cosa serve una livella a bolla?|A vedere se una cosa è dritta|A misurare il calore;A trovare i tubi;A tagliare il vetro
+2|Che cosa scioglie il calcare nel bollitore?|L’aceto|Il latte;L’olio;Il burro
+2|Quale attrezzo si usa per le viti esagonali di IKEA?|Una brugola|Un martello;Uno scalpello;Una leva
+2|Che cosa si fa se l’olio in padella prende fuoco?|Si copre e si spegne il fornello|Si butta acqua;Si porta fuori;Si soffia
+2|Come si chiama il riempimento tra le piastrelle?|Fuga|Spatola;Battiscopa;Intonaco
+2|Quale apparecchio del bagno italiano stupisce molti turisti?|Il bidet|Il lavandino;La doccia;Lo specchio
+2|Che cosa aiuta a non piangere quando si taglia la cipolla?|Una cipolla fredda e un coltello affilato|Cantare;Tagliarla al sole;Sbucciarla con il cucchiaio
+#Naturfag
+1|A quale temperatura bolle l’acqua al livello del mare?|100 °C|50 °C;80 °C;200 °C
+1|Che cos’è H₂O?|Acqua|Sale;Ossigeno;Zucchero
+2|Quali sono i tre stati più comuni della materia?|Solido, liquido e gassoso|Caldo, tiepido e freddo;Legno, metallo e vetro;Luce, suono e calore
+2|Quale gas ci serve respirare per vivere?|Ossigeno|Azoto;Elio;Monossido di carbonio
+2|Quale gas è più abbondante nell’aria?|L’azoto|L’ossigeno;L’anidride carbonica;L’argon
+2|Come si chiama il centro di un atomo?|Il nucleo|L’elettrone;Il guscio;L’anello
+2|Quale particella ha carica negativa?|L’elettrone|Il protone;Il neutrone;Il nucleo
+2|Com’è una sostanza con un pH inferiore a 7?|Acida|Basica;Neutra;Metallica
+2|Quale metallo è liquido a temperatura ambiente?|Il mercurio|Il piombo;Lo stagno;L’argento
+2|Che cosa vide cadere Isaac Newton, secondo la storia?|Una mela|Una piuma;Una pietra;Una palla di cannone
+2|Qual è il materiale naturale più duro?|Il diamante|Il granito;Il quarzo;Il ferro
+2|Che cos’è la ruggine su un vecchio chiodo?|Ferro che ha reagito con l’ossigeno|Una specie di vernice;Muffa;Rame fuso
+2|Quale scienziata italiana vinse il Nobel per la medicina nel 1986?|Rita Levi-Montalcini|Margherita Hack;Samantha Cristoforetti;Maria Montessori
+2|Quale formula si associa ad Albert Einstein?|E = mc²|a² + b² = c²;F = m · a;V = I · R
+3|Qual è l’elemento più leggero?|L’idrogeno|L’elio;L’ossigeno;Il litio
+3|Chi creò la prima tavola periodica famosa?|Dmitrij Mendeleev|Marie Curie;Niels Bohr;John Dalton
+3|Qual è lo zero assoluto, più o meno?|−273 °C|−100 °C;0 °C;−459 °C
+4|Quale particella fu scoperta al CERN nel 2012?|Il bosone di Higgs|Il neutrino;Il quark;Il fotone
+#Spill
+1|In quanti si gioca una normale partita a scacchi?|Due|Tre;Quattro;Sei
+1|Che cosa si grida quando resta una sola carta, in un famoso gioco colorato?|Uno|Tombola;Bingo;Jenga
+1|Di che colore è Pac-Man?|Giallo|Rosso;Blu;Verde
+1|Che cosa si grida quando si completa la cartella della tombola?|Tombola|Ambo;Scopa;Briscola
+2|Quale pezzo degli scacchi si muove a L?|Il cavallo|L’alfiere;La torre;La regina
+2|Quale pezzo degli scacchi si muove solo in diagonale?|L’alfiere|La torre;Il cavallo;Il re
+2|Come si chiama vincere due numeri sulla stessa riga della tombola?|Ambo|Terno;Quaterna;Cinquina
+2|Qual è la carta più preziosa a scopa?|Il sette di denari|L’asso di spade;Il re di coppe;Il cavallo di bastoni
+2|Quanto vale un asso a briscola?|Undici punti|Un punto;Dieci punti;Quattro punti
+2|Qual è la mano più forte a poker?|La scala reale massima|Il poker;Il full;Il colore
+2|Quale gioco di carte consiste nell’avvicinarsi a 21?|Il blackjack|Il bridge;La scopa;La canasta
+2|Come si chiama il fratello di Mario?|Luigi|Wario;Toad;Yoshi
+2|Con che cosa si catturano i Pokémon?|Con una Poké Ball|Con una rete;Con una canna da pesca;Con una trappola
+2|Quanti dadi servono per giocare a Yahtzee?|Cinque|Due;Tre;Sei
+2|In quale gioco si tolgono blocchetti da una torre di legno?|Jenga|Forza 4;Shangai;Dama
+2|Quante lettere ha ogni giocatore sul leggio nello Scrabble?|Sette|Sei;Otto;Dieci
+2|In quale gioco si conquista la Kamchatka?|Risiko|Monopoly;Cluedo;Scarabeo
+3|In che anno è uscita la Nintendo Switch?|2017|2015;2013;2020
+#Jul
+1|Di che colori si veste Babbo Natale?|Rosso e bianco|Verde e oro;Blu e bianco;Nero e rosso
+1|Che cosa ha Rudolph che le altre renne non hanno?|Il naso rosso|Gli occhi azzurri;Le corna d’oro;La coda lunga
+1|Quale dolce di Natale viene da Milano?|Il panettone|Il pandoro;Il torrone;Gli struffoli
+1|Quale dolce di Natale viene da Verona?|Il pandoro|Il panettone;Il panforte;La cassata
+1|Chi cerca di rubare il Natale nel libro del Dr. Seuss?|Il Grinch|Scrooge;Jack Frost;La regina delle nevi
+2|Quali legumi si mangiano a Capodanno per portare soldi?|Le lenticchie|I ceci;I fagioli;I piselli
+2|Con quale salume si mangiano le lenticchie a Capodanno?|Con il cotechino|Con la bresaola;Con il prosciutto cotto;Con lo speck
+2|Su che cosa vola la Befana?|Su una scopa|Su una slitta;Su un tappeto;Su un’oca
+2|Quali tre doni portarono i Re Magi?|Oro, incenso e mirra|Oro, argento e bronzo;Vino, pane e olio;Seta, spezie e oro
+2|Quale via di Napoli è famosa per i presepi?|San Gregorio Armeno|Via Toledo;Via Chiaia;Via Caracciolo
+2|Quale santo avrebbe fatto il primo presepe a Greccio nel 1223?|San Francesco|San Nicola;Sant’Antonio;San Gennaro
+2|Quale canzone di Mariah Carey torna ogni anno?|All I Want for Christmas Is You|Last Christmas;Santa Baby;Driving Home for Christmas
+2|Da dove scende Gesù in una famosa canzone di Natale italiana?|Dalle stelle|Dalle montagne;Dal camino;Dalla luna
+2|Quale film con il poliziotto John McClane si svolge durante una festa di Natale?|Trappola di cristallo|Arma letale;Gremlins;Love Actually
+2|Quale film con Eddie Murphy e Dan Aykroyd passa in TV ogni 24 dicembre in Italia?|Una poltrona per due|Il principe cerca moglie;Vacanze di Natale;Beverly Hills Cop
+2|Come si chiama il bambino dimenticato in Mamma, ho perso l’aereo?|Kevin|Buzz;Harry;Marv
+2|Da quale Paese viene il canto “Astro del ciel”?|Austria|Germania;Svizzera;Italia
+#Tall og mål
+1|Quante uova ci sono in una dozzina?|Dodici|Dieci;Venti;Sei
+1|Quanti centimetri ci sono in un metro?|100|10;1000;50
+1|Quanti lati ha un esagono?|Sei|Cinque;Sette;Otto
+2|Quanti zeri ha un milione?|Sei|Cinque;Sette;Nove
+2|Quanti zeri ha un miliardo?|Nove|Sei;Dodici;Dieci
+2|Quanti anni dura un millennio?|1000|100;10.000;500
+2|Quanto vale L nei numeri romani?|50|100;500;10
+2|Come si chiama la metà del diametro di un cerchio?|Raggio|Perimetro;Corda;Arco
+2|Quanto vale pi greco con due decimali?|3,14|3,41;2,72;1,62
+2|Quanti grammi sono due etti?|200|20;2000;120
+2|Quanti millilitri ci sono in un centilitro?|10|100;1000;5
+2|Che cosa si misura in decibel?|Il suono|Il peso;Il calore;La luce
+#Biler
+1|Quante ruote toccano terra in una normale auto?|Quattro|Tre;Cinque;Sei
+1|Quale pedale ferma l’auto?|Il freno|La frizione;L’acceleratore;Il clacson
+2|Che cosa evita l’ABS quando si frena forte?|Che le ruote si blocchino|Che si spengano i fari;Che il motore si fermi;Che si aprano le portiere
+2|Come si chiama la statuetta delle Rolls-Royce?|Spirit of Ecstasy|Angelo d’argento;Vittoria alata;Phantom
+2|Quale animale c’è nel logo della Ferrari?|Un cavallo|Un toro;Un leone;Un giaguaro
+2|Quale animale c’è nel logo della Lamborghini?|Un toro|Un cavallo;Un serpente;Un ariete
+2|Quale animale c’è nel logo della Peugeot?|Un leone|Un gallo;Un cavallo;Un’aquila
+2|Che cosa c’è nel logo della Maserati?|Un tridente|Un toro;Una stella;Uno scudo con la torre
+2|Che cosa significa la F di FIAT?|Fabbrica|Ferro;Famiglia;Firenze
+2|In quale città è nata la Fiat?|A Torino|A Milano;A Modena;A Bologna
+2|In quale città ha sede la Ferrari?|A Maranello|A Imola;A Monza;A Sassuolo
+2|Da che lato si guida in Giappone?|A sinistra|A destra;Su entrambi;Al centro
+2|Quale auto è Herbie nei film Disney?|Un Maggiolino|Una Mini;Una Fiat 500;Una 2 CV
+2|Quale auto guida Mr. Bean?|Una Mini|Un Maggiolino;Una Fiat Panda;Una 2 CV
+2|Che cosa pulisce la marmitta catalitica?|I gas di scarico|L’aria nell’abitacolo;L’olio;Il parabrezza
+2|Quale auto guida James Bond in Goldfinger?|Aston Martin DB5|Lotus Esprit;Jaguar E-Type;BMW Z3
+2|Quale auto gialla guida Lupin III nei film più famosi?|Una Fiat 500|Un Maggiolino;Una Ferrari;Un’Alfa Romeo Giulia
+3|Quale azienda rese famosa la catena di montaggio mobile per le auto?|Ford|General Motors;Benz;Renault
+#Fotball
+1|Quanto dura una normale partita di calcio?|90 minuti|60 minuti;80 minuti;100 minuti
+1|Quale cartellino si vede quando bisogna uscire dal campo?|Quello rosso|Quello giallo;Quello blu;Quello verde
+1|Quanti gol sono una tripletta?|Tre|Due;Quattro;Cinque
+1|Chi può usare le mani nel calcio?|Il portiere|Il capitano;L’attaccante;Il difensore
+1|Di che colore è la maglia della nazionale italiana?|Azzurra|Rossa;Bianca e verde;Gialla
+2|Quale Paese ha vinto più Mondiali maschili?|Brasile|Germania;Italia;Argentina
+2|Chi alzò la Coppa del Mondo da capitano nel 2006?|Fabio Cannavaro|Francesco Totti;Alessandro Del Piero;Gianluigi Buffon
+2|Chi segnò l’ultimo rigore nella finale del 2006?|Fabio Grosso|Andrea Pirlo;Marco Materazzi;Daniele De Rossi
+2|Chi colpì Materazzi con una testata nella finale del 2006?|Zinédine Zidane|Thierry Henry;Patrick Vieira;Franck Ribéry
+2|Chi fu il capocannoniere dei Mondiali del 1982?|Paolo Rossi|Dino Zoff;Marco Tardelli;Bruno Conti
+2|Chi sbagliò l’ultimo rigore della finale del 1994?|Roberto Baggio|Franco Baresi;Gianfranco Zola;Daniele Massaro
+2|Chi segnò con “la mano de Dios”?|Diego Maradona|Pelé;Thierry Henry;Mario Kempes
+2|Quale club ha vinto più Champions League?|Real Madrid|Milan;Liverpool;Bayern Monaco
+2|Quale club vinse a sorpresa il campionato inglese nel 2016 con Claudio Ranieri?|Leicester City|Burnley;Watford;Southampton
+2|Quale club è chiamato la Vecchia Signora?|Juventus|Torino;Inter;Genoa
+2|Quale club fece il “triplete” nel 2010?|Inter|Milan;Juventus;Roma
+2|A quale squadra Francesco Totti è rimasto fedele tutta la carriera?|Alla Roma|Alla Lazio;Al Napoli;Alla Fiorentina
+2|A chi è intitolato lo stadio di Napoli?|A Diego Armando Maradona|A San Gennaro;A Giuseppe Meazza;A Dino Zoff
+2|Chi ha vinto più Palloni d’oro?|Lionel Messi|Cristiano Ronaldo;Michel Platini;Johan Cruijff
+2|Come si dice passare la palla tra le gambe dell’avversario?|Fare un tunnel|Fare una rovesciata;Fare un ponte;Fare una sponda
+3|Quale Paese organizzò il primo Mondiale nel 1930?|Uruguay|Brasile;Italia;Francia
+#Eventyr
+1|In che cosa si trasforma la carrozza di Cenerentola a mezzanotte?|In una zucca|In una mela;In un topo;In una scarpa
+1|Quale animale diventa un principe nella fiaba?|Un ranocchio|Un pesce;Un cigno;Un topo
+1|Con che cosa si punge la Bella Addormentata?|Con un fuso|Con una rosa;Con un coltello;Con un cactus
+1|Con che cosa costruiscono le case i tre porcellini?|Con paglia, legno e mattoni|Con legno, fango e ghiaccio;Con carta, fango e vetro;Con fango, fieno e oro
+1|Che cosa lascia cadere Pollicino prima delle briciole?|Sassolini|Semi;Bottoni;Caramelle
+1|Che cosa succede al naso di Pinocchio quando mente?|Si allunga|Diventa rosso;Cade;Fischia
+1|Quale animale porta gli stivali in una fiaba famosa?|Un gatto|Un cane;Una volpe;Un gallo
+2|Quali fratelli raccolsero le fiabe tedesche?|I fratelli Grimm|I fratelli Lumière;I fratelli Karamazov;I fratelli Marx
+2|Che cosa accende la piccola protagonista di Andersen per scaldarsi?|I fiammiferi|Un falò;Una candela;Una stufa
+2|Con quali parole Alì Babà apre la caverna?|Apriti, sesamo|Abracadabra;C’era una volta;Bibbidi-bobbidi-bu
+2|Chi racconta le storie de Le mille e una notte?|Sheherazade|Aladino;Sinbad;Jasmine
+2|Quali due personaggi truffano Pinocchio e le sue monete d’oro?|Il Gatto e la Volpe|Mangiafuoco e Lucignolo;Geppetto e il Grillo;Il lupo e l’orso
+2|In che cosa si trasforma Pinocchio nel Paese dei Balocchi?|In un asino|In un pesce;In un cane;In un burattinaio
+2|Dove ritrova Geppetto Pinocchio?|Nella pancia del Pesce-cane|In prigione;Sulla Luna;Nel bosco
+2|Come si chiama l’amico di Gerda ne La regina delle nevi?|Kay|Hans;Peter;Emil
+2|Quale scrittore raccolse le Fiabe italiane nel 1956?|Italo Calvino|Gianni Rodari;Carlo Collodi;Emilio Salgari
+#Gått ut på dato
+1|Che cos’era una “mixtape”?|Una cassetta con canzoni scelte|Un nastro adesivo;Un film in due lingue;Una fascia elastica
+1|Dove si mettevano i gettoni per telefonare?|In una cabina|In una buca delle lettere;In un parchimetro;In un distributore di gomme
+1|Quale disco suona con una puntina?|Il vinile|Il CD;Il DVD;Il floppy
+2|Che cosa si faceva in un videonoleggio?|Si affittavano film|Si sviluppavano foto;Si compravano televisori;Si giocava online
+2|Che cosa si sentiva negli anni ’90 collegandosi a internet?|I fischi del modem|Una tromba;Degli uccellini;Niente
+2|Che cosa faceva un lampionaio?|Accendeva i lampioni|Vendeva candele;Costruiva lampade;Guardava il faro
+2|Che cosa faceva l’arrotino?|Affilava coltelli e forbici|Portava il latte;Riparava orologi;Vendeva gelati
+2|Che cos’era una Filofax?|Un’agenda di carta con fogli mobili|Un fax;Un’auto;Un videogioco
+2|Che cos’era il MiniDisc?|Un piccolo disco musicale di Sony|Una minipizza;Un telefono;Un apparecchio acustico
+2|Che cosa si scriveva tra le frasi di un telegramma?|STOP|FINE;PUNTO E VIRGOLA;OK
+2|Che cosa si vedeva in TV quando finivano le trasmissioni?|Il monoscopio|Una serie poliziesca;Un camino;Il meteo
+2|Che cosa si apriva in auto prima del navigatore?|Una cartina stradale|Un elenco telefonico;Un libretto degli assegni;Una tovaglia
+2|Quale programma del dopocena mandava i bambini a letto?|Carosello|Il Festival di Sanremo;Portobello;Lo Zecchino d’Oro
+#Oppfinnelser
+1|Che cosa costruirono i fratelli Wright?|Un aereo a motore che volava davvero|L’automobile;La bicicletta;Il telefono
+1|Che cosa fece brevettare Alexander Graham Bell nel 1876?|Il telefono|La radio;La lampadina;La macchina fotografica
+2|Che cosa inventò Alfred Nobel?|La dinamite|Il fiammifero;La polvere da sparo;Il fucile
+2|Che cosa creò Louis Braille?|Una scrittura per persone cieche|La lingua dei segni;Il codice Morse;La stenografia
+2|Che cosa rese famoso Levi Strauss?|I jeans|Le scarpe da ginnastica;Le magliette;Gli impermeabili
+2|Che cosa fecero volare i fratelli Montgolfier nel 1783?|Una mongolfiera|Un aquilone;Un razzo;Un aliante
+2|Che cosa costruì Carl Benz nel 1885 e 1886?|Un’auto a benzina|Una locomotiva a vapore;Una bicicletta;Una radio
+2|Che cosa mostrarono i fratelli Lumière a Parigi nel 1895?|Il cinema|L’elettricità;La televisione;Il telefono
+2|Che cosa inventò Alessandro Volta?|La pila|La lampadina;Il telegrafo;Il motore a vapore
+2|Per che cosa è famoso Guglielmo Marconi?|Per la radio|Per le pile;Per i telescopi;Per le macchine per la pasta
+2|Quale italiano costruì un telefono prima di Bell?|Antonio Meucci|Guglielmo Marconi;Enrico Fermi;Galileo Galilei
+2|Che cosa inventò Evangelista Torricelli?|Il barometro|Il termometro da cucina;Il microscopio;L’orologio da polso
+2|Quale mezzo a due ruote della Piaggio nacque nel 1946?|La Vespa|La Lambretta;La Graziella;Il Ciao
+2|Che cosa stampò Johannes Gutenberg verso il 1455?|La Bibbia|Il primo giornale;Banconote;Un libro di cucina
+3|Chi ideò un computer meccanico nell’Ottocento?|Charles Babbage|Alan Turing;Thomas Edison;Michael Faraday
+#Kunst
+1|Su che cosa si mescolano i colori?|Una tavolozza|Un cavalletto;Una tela;Una cornice
+1|Quali colori mescolati danno il verde?|Blu e giallo|Rosso e blu;Rosso e giallo;Nero e bianco
+1|Quale pittore si tagliò parte di un orecchio?|Vincent van Gogh|Claude Monet;Pablo Picasso;Salvador Dalí
+2|In quale museo si trova la Gioconda?|Al Louvre|Al Prado;Agli Uffizi;Al British Museum
+2|In quale museo si trova La nascita di Venere?|Agli Uffizi|Al Louvre;Alla Pinacoteca di Brera;Ai Musei Vaticani
+2|In quale città si trova l’Ultima cena di Leonardo?|A Milano|A Firenze;A Roma;A Venezia
+2|Chi dipinse la volta della Cappella Sistina?|Michelangelo|Raffaello;Leonardo da Vinci;Caravaggio
+2|In quale città Giotto affrescò la Cappella degli Scrovegni?|A Padova|Ad Assisi;A Firenze;A Siena
+2|Come si chiama un quadro di frutta e oggetti?|Natura morta|Ritratto;Affresco;Paesaggio
+2|A quale movimento appartiene Claude Monet?|All’impressionismo|Al cubismo;Al surrealismo;Alla pop art
+2|Quale movimento si associa a Picasso e Braque?|Il cubismo|L’impressionismo;Il Barocco;Il Romanticismo
+2|Quale pittore faceva ritratti con il collo lungo?|Amedeo Modigliani|Giorgio de Chirico;Giorgio Morandi;Giovanni Boldini
+2|Quale misterioso artista di strada sarebbe di Bristol?|Banksy|Basquiat;Keith Haring;Invader
+2|Quale pittrice messicana è famosa per gli autoritratti con le sopracciglia unite?|Frida Kahlo|Tamara de Lempicka;Georgia O’Keeffe;Yayoi Kusama
+2|Come si chiama l’arte giapponese di piegare la carta?|Origami|Ikebana;Manga;Haiku
+2|Come si chiama un’immagine fatta di pezzetti di pietra o vetro?|Mosaico|Collage;Affresco;Incisione
+2|Che cosa successe alla Bambina con palloncino di Banksy all’asta del 2018?|Si distrusse da sola in parte|La rubarono;Bruciò;La restituirono
+3|Come si chiama dipingere sull’intonaco umido?|Affresco|Batik;Guazzo;Rilievo
+#Superhelter
+1|Quale città protegge Batman?|Gotham City|Metropolis;New York;Star City
+1|Che cosa indebolisce Superman?|La kryptonite|L’argento;L’acqua;L’aglio
+1|Quale animale ha morso Peter Parker?|Un ragno|Un serpente;Un pipistrello;Un cane
+1|Di che colore è Hulk?|Verde|Rosso;Blu;Rosa
+1|Che cosa tiene in mano Thor?|Un martello|Una spada;Un arco;Uno scudo
+1|Come si chiama il maggiordomo di Batman?|Alfred|Jarvis;Hudson;Robin
+2|Che cosa fa il lazo di Wonder Woman?|Costringe a dire la verità|Fa volare;Fa addormentare;Guarisce le ferite
+2|Quale Paese governa Black Panther?|Wakanda|Zamunda;Genosha;Latveria
+2|Di quale metallo è lo scudo di Capitan America?|Vibranio|Adamantio;Titanio;Mithril
+2|Da quale pianeta viene Superman?|Krypton|Asgard;Marte;Titano
+2|Quante gemme dell’infinito raccoglie Thanos?|Sei|Cinque;Sette;Tre
+2|Chi interpreta Joker ne Il cavaliere oscuro?|Heath Ledger|Jack Nicholson;Joaquin Phoenix;Jared Leto
+2|Che cosa dice sempre Groot?|Io sono Groot|Ciao;Siamo uno;Bum
+2|Quale ladro in calzamaglia nera guida una Jaguar E-Type a Clerville?|Diabolik|Lupin;Kriminal;Satanik
+#Steder og severdigheter
+1|Con quale nome è nota la torre dell’orologio del Parlamento britannico?|Big Ben|The Shard;Colonna di Nelson;Marble Arch
+1|Quale monumento di Parigi fu costruito per l’Esposizione universale del 1889?|La torre Eiffel|Il Sacré-Cœur;L’Arco di Trionfo;Il Panthéon
+1|Che cosa si lancia nella Fontana di Trevi?|Una moneta|Un sasso;Un fiore;Una lettera
+2|Come si chiama la grande roccia al centro dell’Australia?|Uluru|Table Mountain;Il Pan di Zucchero;Half Dome
+2|Quale presidente non è sul monte Rushmore?|John F. Kennedy|George Washington;Thomas Jefferson;Abraham Lincoln
+2|Come si chiama il palazzo del re britannico nel centro di Londra?|Buckingham Palace|Windsor;Balmoral;Hampton Court
+2|In quale piazza di New York si festeggia il Capodanno?|Times Square|Union Square;Columbus Circle;Trafalgar Square
+2|Quale isola prigione si trova davanti a San Francisco?|Alcatraz|Robben Island;Rikers Island;L’isola d’If
+2|Perché pende la torre di Pisa?|Il terreno è troppo morbido|Un terremoto nel 1990;L’hanno progettata così;Per il vento
+2|Quale mausoleo di Agra fu costruito per una moglie molto amata?|Il Taj Mahal|Il Forte Rosso;Il Tempio del Loto;Il Tempio d’oro
+2|In quale città si trovano i Sassi?|A Matera|Ad Alberobello;A Lecce;A Ostuni
+2|In quale paese pugliese si trovano i trulli più famosi?|Ad Alberobello|A Matera;A Gallipoli;A Polignano a Mare
+2|In quale città si trova la grande Arena dell’opera lirica?|A Verona|A Parma;A Ravenna;A Pesaro
+2|In quale città si trova la Reggia dei Borbone più grande?|A Caserta|A Torino;A Palermo;A Mantova
+2|In quale regione si trovano le Cinque Terre?|In Liguria|In Toscana;In Campania;Nelle Marche
+2|Dove si trova la Valle dei Templi?|Ad Agrigento|A Siracusa;A Paestum;A Catania
+2|In quale città si trova il Museo egizio più importante d’Italia?|A Torino|A Roma;A Milano;A Bologna
+3|Chi progettò la cupola del Duomo di Firenze?|Filippo Brunelleschi|Michelangelo;Gian Lorenzo Bernini;Andrea Palladio
+#Bøker
+1|Chi abita al 221B di Baker Street?|Sherlock Holmes|Hercule Poirot;Miss Marple;Il dottor Jekyll
+1|Come si chiama il leone dei libri di Narnia?|Aslan|Simba;Mufasa;Leo
+1|Chi guida Dante nell’Inferno?|Virgilio|Beatrice;Omero;Ulisse
+1|Come si chiama la donna amata da Dante?|Beatrice|Laura;Fiammetta;Lucia
+2|Come si chiamano i promessi sposi di Manzoni?|Renzo e Lucia|Paolo e Francesca;Romeo e Giulietta;Orlando e Angelica
+2|Chi vuole impedire il matrimonio di Renzo e Lucia?|Don Rodrigo|Don Abbondio;Fra Cristoforo;Azzeccagarbugli
+2|Come si chiama l’amico di Sherlock Holmes?|Il dottor Watson|Lestrade;Moriarty;Mycroft
+2|Quale detective belga ha creato Agatha Christie?|Hercule Poirot|Jules Maigret;Tommy Beresford;Tintin
+2|In quale opera si dice “Essere o non essere”?|Amleto|Macbeth;Otello;Re Lear
+2|Quale animale è Moby Dick?|Un capodoglio|Uno squalo;Un polpo;Un cavallo
+2|Qual è la risposta a tutto nella Guida galattica per gli autostoppisti?|42|7;13;101
+2|In quale libro c’è un maiale di nome Napoleone?|La fattoria degli animali|I tre porcellini;Winnie the Pooh;Lo Hobbit
+2|Come si chiama il cane di Tintin?|Milù|Idefix;Rantanplan;Pluto
+2|Quale capitano comanda il Nautilus?|Nemo|Achab;Haddock;Uncino
+2|Qual è il motto dei moschettieri?|Uno per tutti, tutti per uno|Libertà, uguaglianza, fraternità;Onore e patria;Dividi e conquista
+2|Quale pirata di Salgari è chiamato la Tigre della Malesia?|Sandokan|Yanez;Il Corsaro Nero;Tremal-Naik
+2|Come comincia l’Infinito di Leopardi?|Sempre caro mi fu quest’ermo colle|Nel mezzo del cammin di nostra vita;M’illumino d’immenso;Quel ramo del lago di Como
+2|Con quale lago comincia I promessi sposi?|Con il lago di Como|Con il lago di Garda;Con il lago Maggiore;Con il lago Trasimeno
+3|Chi scrisse la poesia “M’illumino d’immenso”?|Giuseppe Ungaretti|Eugenio Montale;Salvatore Quasimodo;Umberto Saba
+#Merkevarer
+1|Quale azienda produce la PlayStation?|Sony|Nintendo;Microsoft;Sega
+1|Quale azienda produce la Xbox?|Microsoft|Sony;Nintendo;Apple
+1|Che cosa vende soprattutto IKEA?|Mobili|Vestiti;Auto;Telefoni
+2|Di quale azienda sono Instagram e WhatsApp?|Meta|Google;Apple;Microsoft
+2|Di quale azienda è YouTube?|Google|Meta;Amazon;Netflix
+2|Quale bibita ha una ricetta segreta in un caveau di Atlanta?|Coca-Cola|Pepsi;Dr Pepper;Fanta
+2|Quale animale c’è sulle polo Lacoste?|Un coccodrillo|Un cavallo;Un pinguino;Un cervo
+2|Che cosa mandava per posta Netflix all’inizio?|DVD|Libri;Giochi;Popcorn
+2|Quale marca fa le Air Jordan?|Nike|Adidas;Puma;Reebok
+2|Quale azienda di Alba produce la Nutella?|Ferrero|Barilla;Perugina;Lindt
+2|Quale azienda umbra è famosa per i Baci?|Perugina|Ferrero;Venchi;Caffarel
+2|In quale città è nata la Barilla?|A Parma|A Bologna;A Napoli;A Torino
+2|Quale marca di moda ha per simbolo la testa di Medusa?|Versace|Gucci;Prada;Armani
+2|In quale Paese è stata inventata la Fanta?|Germania|Stati Uniti;Spagna;Italia
+#Kjendiser
+1|Come si chiama di nome la cantante Swift?|Taylor|Tara;Tori;Tina
+1|Con chi è sposato David Beckham?|Con Victoria|Con Cheryl;Con Coleen;Con Geri
+2|Quale chef è famoso per le sfuriate nella TV britannica?|Gordon Ramsay|Jamie Oliver;Carlo Cracco;Massimo Bottura
+2|In quale gruppo cantava Harry Styles?|One Direction|Take That;Westlife;The Wanted
+2|Quale cantante ha una sorella di nome Solange?|Beyoncé|Rihanna;Alicia Keys;Janet Jackson
+2|Chi viene chiamato The Rock?|Dwayne Johnson|John Cena;Vin Diesel;Jason Statham
+2|Chi ha scritto il libro Spare?|Il principe Harry|Il principe Andrea;Re Carlo;Boris Johnson
+2|Chi ha creato il marchio Fenty?|Rihanna|Kylie Jenner;Selena Gomez;Beyoncé
+2|Quale imprenditrice digitale di Cremona è diventata famosa con The Blonde Salad?|Chiara Ferragni|Giulia De Lellis;Clio Zammatteo;Elisabetta Canalis
+2|Quale attrice vinse l’Oscar per La ciociara?|Sophia Loren|Claudia Cardinale;Monica Vitti;Gina Lollobrigida
+#Land og hovedsteder
+2|Qual è la capitale dell’Australia?|Canberra|Sydney;Melbourne;Perth
+2|Qual è la capitale della Turchia?|Ankara|Istanbul;Smirne;Antalya
+2|Qual è la capitale del Canada?|Ottawa|Toronto;Montréal;Vancouver
+2|Qual è la capitale della Svizzera?|Berna|Zurigo;Ginevra;Basilea
+2|Qual è il capoluogo dell’Abruzzo?|L’Aquila|Pescara;Chieti;Teramo
+2|Qual è il capoluogo della Calabria?|Catanzaro|Reggio Calabria;Cosenza;Crotone
+2|Qual è il capoluogo del Molise?|Campobasso|Isernia;Termoli;Benevento
+2|Qual è il capoluogo dell’Umbria?|Perugia|Terni;Assisi;Spoleto
+3|Il Sudafrica ha tre capitali. Quale città non è una di queste?|Johannesburg|Pretoria;Città del Capo;Bloemfontein
+#Flagg
+1|Che cosa c’è sulla bandiera del Galles?|Un drago rosso|Un porro;Un leone;Un narciso
+1|Quale foglia c’è sulla bandiera del Canada?|Una foglia d’acero|Una foglia di quercia;Un trifoglio;Una felce
+1|Quale colore della bandiera italiana sta vicino all’asta?|Il verde|Il rosso;Il bianco;L’azzurro
+2|Che cosa c’è sulla bandiera della Sicilia, oltre alla testa di Medusa?|Tre gambe|Tre limoni;Un vulcano;Un leone
+2|Quali teste ci sono sulla bandiera della Sardegna?|Quattro mori|Quattro leoni;Tre pecore;Due re
+2|Quali colori ha la bandiera del Belgio?|Nero, giallo e rosso|Blu, bianco e rosso;Verde, bianco e rosso;Rosso, bianco e giallo
+2|Quante stelle ha la bandiera degli Stati Uniti?|50|13;48;52
+2|Quante strisce ha la bandiera degli Stati Uniti?|13|50;11;15
+2|Quante stelle ha la bandiera dell’Unione europea?|Dodici|27;15;Dieci
+2|Quali animali ci sono sulla bandiera del Messico?|Un’aquila e un serpente|Un condor e un lama;Un giaguaro e un pappagallo;Un toro e un gallo
+3|Qual è l’unico Stato con una bandiera che non ha quattro lati?|Nepal|Svizzera;Bhutan;Qatar
+#Myter og sagn
+1|Che cosa ha l’unicorno sulla fronte?|Un corno|Una stella;Una corona;Un terzo occhio
+1|Chi estrasse la spada dalla roccia nella leggenda?|Re Artù|Robin Hood;Lancillotto;Merlino
+1|Chi rubava ai ricchi per dare ai poveri?|Robin Hood|Re Artù;Orlando;Barbanera
+1|Quale animale allattò Romolo e Remo?|Una lupa|Un’orsa;Una mucca;Una capra
+2|Che cosa aveva Medusa al posto dei capelli?|Serpenti|Fiamme;Piume;Alghe
+2|Che cosa succedeva a chi guardava Medusa?|Diventava di pietra|Si addormentava;Impazziva;Diventava un maiale
+2|Come si chiamava il mostro del labirinto, metà uomo e metà toro?|Il Minotauro|Il centauro;Il ciclope;Il satiro
+2|In quale animale di legno entrarono i Greci a Troia?|In un cavallo|In un toro;In un leone;In una civetta
+2|Chi volò troppo vicino al Sole?|Icaro|Pegaso;La fenice;Mercurio
+2|Quale uccello rinasce dalle sue ceneri?|La fenice|Il grifone;Il corvo;L’aquila
+2|Qual era il punto debole di Achille?|Il tallone|Il gomito;Il collo;L’occhio
+2|Che cosa chiese Ulisse ai compagni per ascoltare le sirene?|Di legarlo all’albero della nave|Di farlo dormire;Di chiuderlo a chiave;Di buttarlo in mare
+2|Quale eroe troiano è l’antenato dei Romani secondo Virgilio?|Enea|Ettore;Paride;Achille
+2|Quali mostri dello stretto di Messina erano il terrore dei marinai?|Scilla e Cariddi|Cerbero e l’Idra;Medusa e Polifemo;Castore e Polluce
+2|Quale nave fantasma naviga per sempre?|L’Olandese volante|La Perla Nera;La Mary Celeste;La Batavia
+2|Come si chiama il cavallo a otto zampe di Odino?|Sleipnir|Pegaso;Fenrir;Grani
+4|Quale cane a tre teste fa la guardia agli inferi?|Cerbero|Fenrir;Anubi;L’Idra
+#Ordtak
+2|Che cosa significa “dare buca”?|Non presentarsi a un appuntamento|Scavare in giardino;Giocare a golf;Licenziarsi
+2|Che cosa significa “avere la testa tra le nuvole”?|Essere distratti|Viaggiare in aereo;Essere altissimi;Avere freddo
+2|Che cosa significa “prendere in giro”?|Burlarsi di qualcuno|Fare una passeggiata;Rubare;Litigare
+2|Che cosa significa “costare un occhio della testa”?|Essere carissimo|Fare molto male;Essere gratis;Essere brutto
+2|Che cosa significa “fare una gaffe”?|Commettere un errore imbarazzante|Ballare;Preparare un dolce;Arrivare tardi
+2|Che cosa significa “piovere a catinelle”?|Piovere tantissimo|Esserci il sole;Nevicare;Esserci vento
+2|Che cosa significa “vuotare il sacco”?|Confessare tutto|Fare la spesa;Fare le pulizie;Partire
+2|Che cosa significa “in bocca al lupo”?|Buona fortuna|Buon appetito;Attento;Buonanotte
+2|Come si risponde di solito a “in bocca al lupo”?|Crepi|Prego;Altrettanto;Amen
+2|Che cosa significa “non avere peli sulla lingua”?|Dire quello che si pensa|Essere calvi;Parlare poco;Lavarsi bene
+2|Che cosa significa “chiudere un occhio”?|Far finta di non vedere|Portare gli occhiali;Fare un pisolino;Fissare qualcuno
+2|Che cosa significa “essere al verde”?|Non avere soldi|Essere in un prato;Essere invidiosi;Essere giovani
+2|Che cosa significa “acqua in bocca”?|Non dirlo a nessuno|Bevi piano;Lavati i denti;Impara a nuotare
+#Disney og animasjon
+1|Come si chiama il pupazzo di neve di Frozen?|Olaf|Sven;Kristoff;Hans
+1|Come si chiama il cane di Topolino?|Pluto|Pippo;Bolt;Max
+1|Chi è il padre di Simba?|Mufasa|Scar;Rafiki;Zazu
+1|Che cosa significa “Hakuna Matata”?|Senza pensieri|Buongiorno;Viva il re;A tavola
+1|Quale animale è Dumbo?|Un elefante|Un topo;Un orso;Un asino
+1|In quale film i protagonisti sono le emozioni?|Inside Out|Soul;Up;Coco
+1|Che cos’è Shrek?|Un orco|Un gigante;Un nano;Un drago
+1|Come si chiama lo zio ricco di Paperino?|Paperon de’ Paperoni|Rockerduck;Gastone;Archimede
+2|Qual è stato il primo lungometraggio animato Disney?|Biancaneve e i sette nani|Pinocchio;Cenerentola;Bambi
+2|Quale studio ha fatto Il mio vicino Totoro?|Studio Ghibli|Pixar;Aardman;DreamWorks
+2|Di che colore sono i Minion?|Gialli|Blu;Verdi;Arancioni
+2|In quale Paese si svolge il film Pixar Luca?|Italia|Francia;Spagna;Grecia
+#Slagord og logoer
+1|Quali colori ha il logo di Google?|Blu, rosso, giallo e verde|Blu e bianco;Rosso e giallo;Nero e arancione
+2|Che cosa nasconde il logo FedEx tra la E e la x?|Una freccia|Una stella;Un cuore;Un aereo
+2|Da quale lettera a quale lettera va il sorriso del logo Amazon?|Dalla A alla Z|Dalla M alla N;Dalla O alla N;Dalla A alla N
+2|Quale marca di pasta dice “Dove c’è …, c’è casa”?|Barilla|De Cecco;Buitoni;Voiello
+2|Quale crema si chiede “Che mondo sarebbe senza …?”|Nutella|Philadelphia;Pan di Stelle;Nivea
+2|Quale animale a sei zampe è il simbolo di Eni?|Un cane|Un drago;Un leone;Un cavallo
+#Eurovision
+1|Qual è il punteggio più alto che può dare una giuria?|Dodici|Dieci;Otto;Quindici
+2|Quale Paese dall’altra parte del mondo partecipa dal 2015?|Australia|Nuova Zelanda;Giappone;Brasile
+2|Chi vinse per l’Italia nel 1964 con “Non ho l’età”?|Gigliola Cinquetti|Mina;Milva;Rita Pavone
+2|Chi vinse per l’Italia nel 1990 con “Insieme: 1992”?|Toto Cutugno|Al Bano;Umberto Tozzi;Raf
+2|Chi vinse per l’Italia nel 2021?|Måneskin|Mahmood;Diodato;Il Volo
+2|In quale città si è tenuto l’Eurovision 2022?|A Torino|A Roma;A Milano;A Napoli
+2|Con quale canzone Mahmood arrivò secondo nel 2019?|Soldi|Brividi;Rapide;Inuyasha
+2|Con quale animale ballò Francesco Gabbani sul palco?|Con un gorilla|Con un orso;Con una zebra;Con un pinguino
+2|Quale gruppo di mostri vinse per la Finlandia?|Lordi|The Rasmus;Käärijä;Nightwish
+2|Chi vinse per l’Austria nel 2014 con “Rise Like a Phoenix”?|Conchita Wurst|Udo Jürgens;JJ;Cesár Sampson
+2|Quale stella vinse per la Svizzera nel 1988?|Céline Dion|Shakira;Kylie Minogue;Cher
+2|In quale città inglese vinsero gli ABBA?|A Brighton|A Londra;A Harrogate;A Birmingham
+3|Chi era, prima del 2023, l’unico ad aver vinto due volte come cantante?|Johnny Logan|Loreen;Cliff Richard;Dana
+#Nynorsk
+1|Che cosa significa la parola portoghese “obrigado”?|Grazie|Scusa;Ciao;Obbligatorio
+1|Che cosa significa l’espressione portoghese “bom dia”?|Buongiorno|Buonanotte;Arrivederci;Buon viaggio
+2|Che cosa significa la parola portoghese “esquisito”?|Strano|Squisito;Ricco;Elegante
+2|Che cosa significa la parola portoghese “saudade”?|Una specie di nostalgia|Salute;Un ballo;Un’insalata
+2|Che cosa significa la parola portoghese “cadeira”?|Sedia|Caduta;Catena;Cadetto
+2|Come si chiama il canto malinconico di Lisbona?|Fado|Flamenco;Samba;Tango
+#Spansk
+1|Che cosa significa l’espressione spagnola “buenos días”?|Buongiorno|Buonanotte;Buon appetito;Buon anno
+2|Che cosa significa la parola spagnola “burro”?|Asino|Burro;Formaggio;Pane
+2|Che cosa significa la parola spagnola “salir”?|Uscire|Salire;Salare;Saltare
+2|Che cosa significa la parola spagnola “aceite”?|Olio|Aceto;Accetta;Acciuga
+2|Che cosa significa la parola spagnola “embarazada”?|Incinta|Imbarazzata;Impegnata;Arrabbiata
+2|Che cosa significa la parola spagnola “caldo”?|Brodo|Caldo;Freddo;Castagna
+2|Che cosa significa la parola spagnola “largo”?|Lungo|Largo;Grasso;Lento
+2|Che cosa significa la parola spagnola “guardar”?|Conservare|Guardare;Guidare;Correre
+#Visste du?
+2|Perché il cappuccio di una penna Bic ha un buco?|Per far passare l’aria se qualcuno lo ingoia|Per risparmiare plastica;Per far uscire l’inchiostro;Per infilarci un laccio
+2|Di che colore è il tramonto su Marte?|Blu|Verde;Rosso;Viola
+2|Come si chiama lo scatto del corpo poco prima di addormentarsi?|Spasmo ipnico|Sonnambulismo;Russamento;Letargo
+#Dårlig forklart
+1|Quale fiaba è? Due bambini mangiano la casa di una sconosciuta, che poi vuole mangiare loro|Hänsel e Gretel|Cenerentola;Raperonzolo;Biancaneve
+2|Quale sport è? 22 persone corrono dietro a una palla e si lamentano con uno che ha un fischietto|Il calcio|Il golf;Il tennis;Il curling
+2|Quale sport è? Si cammina tantissimo per mettere una pallina in un buchino|Il golf|Il croquet;L’hockey;Il biliardo
+2|Quale gioco è? Una famiglia litiga quattro ore per affitti che non esistono|Il Monopoly|Il Cluedo;Il Risiko;Lo Scrabble
+2|Quale notte è? Una vecchietta entra dal camino e riempie i calzini degli altri|L’Epifania|Halloween;Ferragosto;Capodanno
+2|Quale evento è? Un Paese intero sta sveglio fino alle due per discutere di canzoni e vestiti|Il Festival di Sanremo|Il Giro d’Italia;Miss Italia;Il Palio di Siena
+2|Quale invenzione è? Una scatola che suona e lascia gelato il centro del piatto|Il microonde|Il frigorifero;Il tostapane;La lavastoviglie
+2|Quale corsa è? Dei fantini senza sella girano tre volte in piazza e può vincere anche il cavallo da solo|Il Palio di Siena|Il Gran Premio di Monza;Il Giro d’Italia;La Mille Miglia
+#Engelsk
+2|Che cosa significa la parola inglese “actually”?|In realtà|Attualmente;Presto;Attivamente
+2|Che cosa significa la parola inglese “library”?|Biblioteca|Libreria;Libertà;Libretto
+2|Che cosa significa la parola inglese “parents”?|Genitori|Parenti;Pareti;Pazienti
+2|Che cosa significa la parola inglese “factory”?|Fabbrica|Fattoria;Fattura;Fatto
+2|Che cosa significa la parola inglese “cold”?|Freddo|Caldo;Colto;Colla
+2|Che cosa significa la parola inglese “pretend”?|Fare finta|Pretendere;Prendere;Prestare
+2|Che cosa significa la parola inglese “sensible”?|Ragionevole|Sensibile;Fragile;Sensuale
+2|Che cosa significa la parola inglese “eventually”?|Alla fine|Eventualmente;Ogni sera;Subito
+2|Che cosa significa la parola inglese “morbid”?|Morboso|Morbido;Mortale;Molle
+2|Che cosa significa l’espressione inglese “a piece of cake”?|Un gioco da ragazzi|Un compleanno;Una mazzetta;Una piccola porzione
+2|Che cosa significa l’espressione inglese “to kick the bucket”?|Tirare le cuoia|Giocare a calcio;Arrabbiarsi;Pulire
+2|Che cosa significa l’espressione inglese “once in a blue moon”?|Una volta ogni tanto|Di notte;Ogni mese;Quando fa freddo
+3|Che cosa significa la parola inglese “queue”?|Coda|Quiete;Regina;Chiave
+3|Che cosa significa la parola inglese “thorough”?|Accurato|Attraverso;Sebbene;Duro
+>MAL
+sang|Chi ha avuto successo con “{}”?
+regi|Chi ha diretto “{}”?
+skuespiller|Chi interpretava {}?
+serie|In quale serie c’è {}?
+maske|Chi è {} senza maschera?
+erkefiende|Chi è il peggior nemico di {}?
+emojifilm|Quale film o serie è? {}
+emojiby|Quale città è? {}
+idrett|Per quale sport è noto questo nome: {}?
+ol|In quale città si sono tenute le Olimpiadi estive del {}?
+vinterol|In quale città si sono tenute le Olimpiadi invernali del {}?
+klubb|Di quale Paese è questa squadra di calcio: {}?
+vm|Quale Paese ha vinto il Mondiale maschile di calcio del {}?
+stadion|Quale squadra gioca in questo stadio: {}?
+landslag|In quale nazionale gioca o giocava {}?
+merke|Di quale Paese è questo marchio: {}?
+grunnlegger|Chi ha fondato {}?
+slagord|Quale marca usa o usava lo slogan “{}”?
+by|In quale Paese si trova questa città: {}?
+delstat|Qual è la capitale di questo stato americano: {}?
+norden|In quale Paese si trova: {}?
+nordboer|Da quale Paese viene {}?
+symbol|Quale elemento ha il simbolo {}?|Quale simbolo ha questo elemento: {}?
+spillfigur|Di quale gioco o saga fa parte {}?
+spillselskap|Quale azienda ha creato questo gioco: {}?
+bil|Quale marca produce o produceva questo modello di auto: {}?
+kjendisland|Da quale Paese viene {}?
+fodtnavn|Quale celebrità si chiama in realtà {}?
+animert|Di quale film fa parte {}?
+nettadresse|In quale Paese i siti finiscono in {}?
+landskode|Quale Paese ha il prefisso telefonico {}?
+valutakode|Quale Paese ha il codice valuta {}?
+forkortelse|Che cosa significa {}?
+chat|Che cosa significa {} in una chat?
+escland|Quale Paese ha vinto l’Eurovision nel {}?
+escsang|Con quale canzone ha vinto l’Eurovision {}?
+laanord|Da quale lingua viene la parola “{}”?
+takk|In quale lingua si dice “{}” per ringraziare?
+skaal|In quale lingua si dice “{}” quando si brinda?
+hei|In quale lingua si saluta con “{}”?
+>ORD
+Engelsk|en|Che cosa significa la parola inglese “{}”?
+Tysk|de|Che cosa significa la parola tedesca “{}”?
+Fransk|fr|Che cosa significa la parola francese “{}”?
+Spansk|es|Che cosa significa la parola spagnola “{}”?
+Nynorsk|pt|Che cosa significa la parola portoghese “{}”?
+>TABELLER
+Bøker|2|Chi ha scritto “{}”?
+Orgoglio e pregiudizio=Jane Austen;Oliver Twist=Charles Dickens;Amleto=William Shakespeare;Romeo e Giulietta=William Shakespeare;1984=George Orwell;La fattoria degli animali=George Orwell;Lo Hobbit=J. R. R. Tolkien;Matilde=Roald Dahl;Frankenstein=Mary Shelley;Dracula=Bram Stoker;L’isola del tesoro=Robert Louis Stevenson;Alice nel Paese delle Meraviglie=Lewis Carroll;Assassinio sull’Orient Express=Agatha Christie;Il codice da Vinci=Dan Brown;Shining=Stephen King;Hunger Games=Suzanne Collins;Il vecchio e il mare=Ernest Hemingway;Guerra e pace=Lev Tolstoj;Delitto e castigo=Fëdor Dostoevskij;Il mondo di Sofia=Jostein Gaarder;Faust=Johann Wolfgang von Goethe;I miserabili=Victor Hugo;I tre moschettieri=Alexandre Dumas;Il giro del mondo in 80 giorni=Jules Verne;Il piccolo principe=Antoine de Saint-Exupéry;La metamorfosi=Franz Kafka;Don Chisciotte della Mancia=Miguel de Cervantes;Cent’anni di solitudine=Gabriel García Márquez;La Divina Commedia=Dante Alighieri;I promessi sposi=Alessandro Manzoni;Decameron=Giovanni Boccaccio;Il Principe=Niccolò Machiavelli;Pinocchio=Carlo Collodi;Cuore=Edmondo De Amicis;Il nome della rosa=Umberto Eco;Il barone rampante=Italo Calvino;Se questo è un uomo=Primo Levi;Il Gattopardo=Giuseppe Tomasi di Lampedusa;I Malavoglia=Giovanni Verga;Il fu Mattia Pascal=Luigi Pirandello;La coscienza di Zeno=Italo Svevo;L’amica geniale=Elena Ferrante;Gomorra=Roberto Saviano;La forma dell’acqua (Montalbano)=Andrea Camilleri;Orlando furioso=Ludovico Ariosto;Favole al telefono=Gianni Rodari;Io non ho paura=Niccolò Ammaniti;Canne al vento=Grazia Deledda
+Slagord og logoer|1|Quale marca si riconosce da questo: {}?
+una mela morsicata=Apple;tre strisce=Adidas;un coccodrillo verde=Lacoste;un cavallino nero su fondo giallo=Ferrari;una sirena con due code=Starbucks;degli archi gialli=McDonald’s;quattro anelli in fila=Audi;una freccia a forma di sorriso=Amazon;un panda=WWF;un fantasmino bianco=Snapchat;un grande felino che salta=Puma;una stella a tre punte=Mercedes-Benz;una conchiglia gialla=Shell;due tori rossi davanti a un sole=Red Bull;un gufo verde=Duolingo;due C incrociate=Chanel;una gattina bianca con il fiocco rosso=Hello Kitty;un uomo con il pizzetto bianco=KFC;un omino fatto di pneumatici=Michelin;un robot verde=Android;una mucca viola=Milka;un orsetto dorato con il fiocco rosso=Haribo;un rombo=Renault;un leone=Peugeot;un cane a sei zampe=Eni;un tridente=Maserati;un omino con i baffi e la moka=Bialetti;un biscione e una croce rossa=Alfa Romeo
+Mat og drikke|2|Di quale Paese è tipico: {}?
+carbonara=@IT;tiramisù=@IT;sushi=@JP;ramen=@JP;paella=@ES;gazpacho=@ES;tacos=@MX;guacamole=@MX;boeuf bourguignon=@FR;ratatouille=@FR;moussaka=@GR;tzatziki=@GR;gulasch=@HU;haggis=#skottland;pierogi=@PL;currywurst=@DE;kimchi=@KR;bibimbap=@KR;pho=@VN;pad thai=@TH;butter chicken=@IN;poutine=@CA;feijoada=@BR;borsch=@UA;rösti=@CH;Wiener Schnitzel=@AT;torta Sacher=@AT;polpette con mirtilli rossi=@SE;brunost=@NO;smørrebrød=@DK;pastéis de nata=@PT;fish and chips=#england;ceviche=@PE;asado con chimichurri=@AR;anatra alla pechinese=@CN;stroopwafel=@NL;rendang=@ID;tajine=@MA;pastizzi=@MT;ćevapi=@BA
+Mat og drikke|2|Qual è l’ingrediente principale di questo: {}?
+pesto alla genovese=Basilico;tzatziki=Yogurt;falafel=Ceci;tahina=Sesamo;sake=Riso;polenta=Mais;guacamole=Avocado;marzapane=Mandorle;crauti=Cavolo;baba ganoush=Melanzane;tofu=Soia;sidro=Mele;dal=Lenticchie;farinata=Farina di ceci;caponata=Melanzane;ribollita=Pane e cavolo nero;gianduia=Cioccolato e nocciole;baccalà mantecato=Stoccafisso;cassata siciliana=Ricotta;castagnaccio=Farina di castagne;risi e bisi=Riso e piselli;pappa al pomodoro=Pane e pomodoro;vitello tonnato=Vitello e tonno
+Geografi|2|In quale città si trova: {}?
+Colosseo=%IT;Big Ben=%GB;statua della Libertà=$newyork;Sagrada Família=$barcelona;Acropoli=%GR;Sirenetta=%DK;Piazza Rossa=%RU;Burj Khalifa=$dubai;teatro dell’opera a vele bianche=$sydney;Golden Gate=$sanfrancisco;Moschea Blu=$istanbul;Ponte Carlo=%CZ;Rijksmuseum=%NL;castello di Schönbrunn=%AT;Atomium=%BE;scritta Hollywood=$losangeles;Casa Bianca=%US;Città Proibita=%CN;Marina Bay Sands=%SG;Galleria degli Uffizi=$firenze;Piazza San Marco=$venezia;museo Vasa=%SE;Porta di Brandeburgo=%DE;Museo del Prado=%ES;Mole Antonelliana=$torino;Teatro alla Scala=$milano;Maschio Angioino=$napoli;Fontana di Trevi=%IT;Arena dell’opera=Verona;balcone di Giulietta=Verona;Torre degli Asinelli=Bologna;Sassi=Matera;Basilica di San Francesco=Assisi;Piazza del Campo=Siena;Lanterna e grande acquario=Genova;Castello di Miramare=Trieste;Teatro Massimo e Cappella Palatina=Palermo;Basilica di San Nicola=Bari;Bronzi=Reggio Calabria;Mausoleo di Galla Placidia=Ravenna
+Steder og severdigheter|2|In quale Paese si trova: {}?
+Machu Picchu=@PE;Petra=@JO;Angkor Wat=@KH;Chichén Itzá=@MX;Stonehenge=#england;Taj Mahal=@IN;piramide di Cheope=@EG;Alhambra=@ES;castello di Neuschwanstein=@DE;torre di Pisa=@IT;monte Fuji=@JP;Blue Lagoon=@IS;Uluru=@AU;Loch Ness=#skottland;Mont-Saint-Michel=@FR;Santa Sofia=@TR;esercito di terracotta=@CN;Preikestolen=@NO;Isola di Pasqua=@CL;castello di Bran, quello di Dracula=@RO;Serengeti=@TZ;laghi di Plitvice=@HR;hotel di ghiaccio di Jukkasjärvi=@SE;villaggio di Babbo Natale a Rovaniemi=@FI;castelli di Bellinzona=@CH;mulini di Kinderdijk=@NL;Salar de Uyuni=@BO;isole Galápagos=@EC;ghiacciaio Perito Moreno=@AR;Borobudur=@ID
+Naturfag|2|Che cosa si misura con questo strumento: {}?
+barometro=La pressione dell’aria;igrometro=L’umidità;sismografo=I terremoti;termometro=La temperatura;tachimetro=La velocità;goniometro=Gli angoli;metro a nastro=La lunghezza;contatore Geiger=La radioattività;cronometro=Il tempo
+Naturfag|3|Di che cosa è unità di misura: {}?
+newton=Forza;watt=Potenza;joule=Energia;ampere=Corrente elettrica;volt=Tensione;ohm=Resistenza;pascal=Pressione;hertz=Frequenza;kelvin=Temperatura;anno luce=Distanza;decibel=Livello del suono
+Naturfag|3|Quale sostanza ha la formula {}?
+CO₂=Anidride carbonica;NaCl=Sale da cucina;O₃=Ozono;CH₄=Metano;NH₃=Ammoniaca;H₂SO₄=Acido solforico;H₂O₂=Acqua ossigenata;N₂O=Gas esilarante;CO=Monossido di carbonio;H₂O=Acqua
+Naturfag|2|Che cosa studia questa scienza: {}?
+meteorologia=Il tempo che fa;geologia=Le rocce e la Terra;zoologia=Gli animali;botanica=Le piante;archeologia=I resti di civiltà antiche;ornitologia=Gli uccelli;entomologia=Gli insetti;cardiologia=Il cuore;dermatologia=La pelle;neurologia=Il sistema nervoso;astronomia=Lo spazio;paleontologia=I fossili;micologia=I funghi;etimologia=L’origine delle parole;genetica=L’ereditarietà e i geni;psicologia=La mente e il comportamento
+Dyr|2|A quale gruppo di animali appartiene {}?
+il delfino=Mammiferi;il pinguino=Uccelli;il coccodrillo=Rettili;la rana=Anfibi;lo squalo=Pesci;il pipistrello=Mammiferi;lo struzzo=Uccelli;la tartaruga=Rettili;il cavalluccio marino=Pesci;la coccinella=Insetti;la formica=Insetti;la balena=Mammiferi;l’ornitorinco=Mammiferi;il geco=Rettili;la salamandra=Anfibi;l’anguilla=Pesci;la pulcinella di mare=Uccelli;il riccio=Mammiferi;la vipera=Rettili;la falena=Insetti
+Dyr|1|Come si chiama il piccolo di questo animale: {}?
+mucca=Vitello;pecora=Agnello;cavalla=Puledro;cane=Cucciolo;gatta=Gattino;rana=Girino;scrofa=Maialino;gallina=Pulcino;capra=Capretto;cerva=Cerbiatto;leonessa=Leoncino;lupa=Lupacchiotto;orsa=Orsacchiotto;lepre=Leprotto
+Dyr|2|Quale animale {}?
+barrisce=L’elefante;nitrisce=Il cavallo;chioccia=La gallina;bela=La pecora;gracida=La rana;gracchia=Il corvo;tuba=Il piccione;bubola=Il gufo;raglia=L’asino;ruggisce=Il leone;miagola=Il gatto;muggisce=La mucca;ulula=Il lupo;bramisce in autunno=Il cervo;frinisce=La cicala;grugnisce=Il maiale
+Kroppen|2|In quale parte del corpo si trova {}?
+la staffa=Nell’orecchio;la scapola=Nella parte alta della schiena;il tendine d’Achille=Vicino al tallone;la retina=Nell’occhio;il coccige=In fondo alla colonna;il bicipite=Nel braccio;la rotula=Davanti al ginocchio;il femore=Nella coscia;il dente del giudizio=In bocca;la clavicola=Tra il collo e la spalla;il pomo d’Adamo=Nel collo;il gastrocnemio=Nel polpaccio
+Historie|2|Quale Paese ha guidato {}?
+Winston Churchill=@GB;Margaret Thatcher=@GB;Nelson Mandela=@ZA;John F. Kennedy=@US;Abraham Lincoln=@US;Francisco Franco=@ES;Charles de Gaulle=@FR;Iosif Stalin=Unione Sovietica;Michail Gorbačëv=Unione Sovietica;Fidel Castro=@CU;Mao Zedong=@CN;Konrad Adenauer=@DE;Helmut Kohl=@DE;Indira Gandhi=@IN;Golda Meir=@IL;Ho Chi Minh=@VN;Kemal Atatürk=@TR;Olof Palme=@SE;Juan Domingo Perón=@AR;Salvador Allende=@CL;António de Oliveira Salazar=@PT;Alcide De Gasperi=@IT;Aldo Moro=@IT;Giulio Andreotti=@IT;Josip Broz Tito=Jugoslavia
+Historie|2|A chi si associa questo: {}?
+il primo brevetto del telefono=Alexander Graham Bell;la stampa a caratteri mobili in Europa=Johannes Gutenberg;la teoria della relatività=Albert Einstein;la teoria dell’evoluzione=Charles Darwin;la legge di gravità=Isaac Newton;la scoperta della penicillina=Alexander Fleming;i primi passi sulla Luna=Neil Armstrong;il viaggio in America del 1492=Cristoforo Colombo;l’indipendenza dell’India senza violenza=Gandhi;il discorso “I have a dream”=Martin Luther King;la cura dei feriti in Crimea=Florence Nightingale;il radio e il polonio=Marie Curie;il codice Enigma=Alan Turing;un diario scritto in un nascondiglio ad Amsterdam=Anna Frank;il posto sull’autobus mai ceduto=Rosa Parks;il primo vaccino contro il vaiolo=Edward Jenner;l’arrivo al Polo Sud=Roald Amundsen;le 95 tesi=Martin Lutero;la spedizione dei Mille=Giuseppe Garibaldi;la Giovine Italia=Giuseppe Mazzini;il primo governo del Regno d’Italia=Camillo Cavour;le parole dell’inno italiano=Goffredo Mameli;il viaggio in Cina raccontato nel Milione=Marco Polo;“Eppur si muove”=Galileo Galilei;la prima pila atomica di Chicago=Enrico Fermi;il metodo educativo per l’infanzia=Maria Montessori
+Kunst|2|Di chi è quest’opera: {}?
+L’urlo=Edvard Munch;la Gioconda=Leonardo da Vinci;l’Ultima cena di Milano=Leonardo da Vinci;Notte stellata=Vincent van Gogh;I girasoli=Vincent van Gogh;Guernica=Pablo Picasso;gli orologi molli=Salvador Dalí;Le ninfee=Claude Monet;La ragazza con l’orecchino di perla=Johannes Vermeer;La ronda di notte=Rembrandt;Il bacio dorato=Gustav Klimt;il David di Firenze=Michelangelo;la Pietà di San Pietro=Michelangelo;Il pensatore=Auguste Rodin;La nascita di Venere=Sandro Botticelli;La primavera=Sandro Botticelli;le lattine di zuppa Campbell=Andy Warhol;La grande onda=Hokusai;Bambina con palloncino=Banksy;l’uomo con una mela davanti al viso=René Magritte;Nighthawks=Edward Hopper;La libertà che guida il popolo=Eugène Delacroix;Las Meninas=Diego Velázquez;La scuola di Atene=Raffaello;Vocazione di san Matteo=Caravaggio;Medusa su uno scudo=Caravaggio;Apollo e Dafne=Gian Lorenzo Bernini;Amore e Psiche=Antonio Canova;Il bacio di Milano=Francesco Hayez;Il Quarto Stato=Giuseppe Pellizza da Volpedo;le piazze vuote con lunghe ombre=Giorgio de Chirico;le tele tagliate=Lucio Fontana
+Ordtak|1|Come finisce il proverbio? {} …
+Chi dorme=non piglia pesci;Meglio un uovo oggi=che una gallina domani;Tale padre,=tale figlio;Quando il gatto non c’è,=i topi ballano;Can che abbaia=non morde;Non è tutto oro=quel che luccica;Meglio tardi=che mai;A caval donato=non si guarda in bocca;Ride bene=chi ride ultimo;Dimmi con chi vai=e ti dirò chi sei;Lontano dagli occhi,=lontano dal cuore;Chi troppo vuole=nulla stringe;Tutte le strade=portano a Roma;Chi semina vento=raccoglie tempesta;Una rondine=non fa primavera;Meglio prevenire=che curare;L’abito=non fa il monaco;Chi va piano=va sano e va lontano;Il lupo perde il pelo=ma non il vizio;Chi trova un amico=trova un tesoro;Rosso di sera,=bel tempo si spera;Tra moglie e marito=non mettere il dito;Moglie e buoi=dei paesi tuoi;L’ospite è come il pesce:=dopo tre giorni puzza;Chi la fa=l’aspetti;La gatta frettolosa=ha fatto i gattini ciechi;Tanto va la gatta al lardo=che ci lascia lo zampino;Natale con i tuoi,=Pasqua con chi vuoi;Occhio non vede,=cuore non duole;Non dire gatto=se non ce l’hai nel sacco;Il mattino=ha l’oro in bocca;Chi fa da sé=fa per tre;Le bugie=hanno le gambe corte;Una mela al giorno=toglie il medico di torno;L’erba del vicino=è sempre più verde;Roma non fu fatta=in un giorno;Sposa bagnata,=sposa fortunata;Volere=è potere;Paese che vai,=usanza che trovi;Aprile,=dolce dormire;L’appetito=vien mangiando;Tra il dire e il fare=c’è di mezzo il mare;Chi tardi arriva=male alloggia;Chi tace=acconsente;Gallina vecchia=fa buon brodo
+Rart|2|Di che cosa si ha paura con questa fobia: {}?
+claustrofobia=Degli spazi chiusi;acrofobia=Delle altezze;ofidiofobia=Dei serpenti;coulrofobia=Dei pagliacci;cinofobia=Dei cani;aracnofobia=Dei ragni;aerofobia=Di volare;triscaidecafobia=Del numero 13;eptacaidecafobia=Del numero 17;nictofobia=Del buio;tripanofobia=Degli aghi;nomofobia=Di restare senza telefono;astrafobia=Dei temporali
+Jul|1|In quale Paese c’è questa tradizione natalizia: {}?
+mangiare KFC alla vigilia=@JP;tirare i cracker e mettersi corone di carta=@GB;guardare Paperino alle tre=@SE;mangiare la carpa e tenere una squama nel portafoglio=@CZ;la Befana a gennaio=@IT;la grande lotteria El Gordo=@ES;il barbecue in spiaggia=@AU;dodici piatti alla vigilia=@PL;andare a messa sui pattini=@VE;tredici folletti, uno per notte=@IS;la sauna della vigilia=@FI;ballare intorno all’albero con candele vere=@DK;le posadas con le piñatas=@MX
+Norsk TV|2|Quale serie parla di questo: {}?
+una famiglia ricca e i suoi domestici in una grande villa=Downton Abbey;la vita di Elisabetta II=The Crown;un professore di chimica che produce droga=Breaking Bad;sei amici a New York e il loro bar=*friends;un alieno in una cabina blu della polizia=Doctor Who;una banda di Birmingham dopo la Prima guerra mondiale=Peaky Blinders;giochi per bambini mortali in Corea=Squid Game;una famiglia gialla a Springfield=*simpsons;i sopravvissuti di un aereo su un’isola misteriosa=Lost;dei ragazzi di Hawkins e un’altra dimensione=Stranger Things;un allenatore americano nel calcio inglese=Ted Lasso;una famiglia che litiga per un impero dei media=Succession;zombie e sopravvissuti ad Atlanta=The Walking Dead;balli e pettegolezzi nella Londra dell’Ottocento=Bridgerton;una cagnolina blu in Australia=Bluey;un omicidio sul ponte tra Danimarca e Svezia=The Bridge;rapinatori in rosso con la maschera di Dalí=La casa di carta;un commissario siciliano che nuota e mangia benissimo=Il commissario Montalbano;un prete in bicicletta che risolve delitti=Don Matteo;la famiglia Savastano a Secondigliano=Gomorra - La serie;due amiche in un rione di Napoli negli anni ’50=L’amica geniale;ragazzi in un carcere minorile davanti al mare di Napoli=Mare fuori;una troupe che gira una fiction terribile=Boris;un vicequestore romano in loden ad Aosta=Rocco Schiavone;un ispettore distratto e il suo impermeabile=Colombo
+Verdensrommet|2|Quale pianeta {}?
+è il più vicino al Sole=Mercurio;è il più grande del sistema solare=Giove;è noto come il pianeta rosso=Marte;è il più caldo=Venere;ha gli anelli più famosi=Saturno;ruota quasi sdraiato=Urano;è il più lontano dal Sole=Nettuno;ha la Grande Macchia Rossa=Giove;ha il vulcano Olympus Mons=Marte;è l’unico con vita conosciuta=Terra;ha la luna Titano=Saturno;ha la luna Europa=Giove;è anche la stella del mattino=Venere
+Myter og sagn|2|Di che cosa era dio o dea {} per i Greci?
+Zeus=Del cielo e del fulmine;Poseidone=Del mare;Ade=Degli inferi;Afrodite=Dell’amore;Atena=Della sapienza;Ares=Della guerra;Dioniso=Del vino e della festa;Artemide=Della caccia;Demetra=Dei raccolti;Efesto=Del fuoco e della forgia;Nike=Della vittoria;Ipno=Del sonno
+Myter og sagn|3|Come chiamavano i Greci il dio o la dea {}?
+Giove=Zeus;Nettuno=Poseidone;Marte=Ares;Venere=Afrodite;Mercurio=Ermes;Diana=Artemide;Vulcano=Efesto;Minerva=Atena;Giunone=Era;Bacco=Dioniso;Plutone=Ade;Cupido=Eros
+Myter og sagn|2|Chi {} nella mitologia nordica?
+ha il martello Mjölnir=Thor;ha dato un occhio in cambio della saggezza=Odino;viaggia su un carro tirato da gatti=Freyja;è famoso per gli inganni e le trasformazioni=Loki;muore per un rametto di vischio=Balder;fa la guardia al ponte arcobaleno=Heimdall;perde una mano per il lupo Fenrir=Tyr;ha i capelli d’oro=Sif;custodisce le mele della giovinezza=Idunn
+Oppfinnelser|2|In quale Paese è nata questa invenzione: {}?
+l’affettaformaggio=@NO;il Lego=@DK;la polvere da sparo=@CN;la carta=@CN;il Tetris=Unione Sovietica;la dinamite=@SE;la cintura di sicurezza a tre punti=@SE;il cubo di Rubik=@HU;il velcro=@CH;il codice QR=@JP;il karaoke=@JP;la mongolfiera=@FR;il braille=@FR;il Chupa Chups=@ES;la locomotiva a vapore=@GB;la pallacanestro=@US;la musicassetta=@NL;l’aspirina=@DE;l’auto a benzina di Carl Benz=@DE;la pila di Volta=@IT;la moka=@IT;il pianoforte=@IT;la Vespa=@IT;il sassofono=@BE;la penna a sfera di László Bíró=@AR
+Eventyr|1|Quale fiaba parla di questo: {}?
+una ragazza che perde una scarpetta=Cenerentola;un lupo travestito da nonna=Cappuccetto Rosso;una casa di marzapane=Hänsel e Gretel;una ragazza dai capelli lunghissimi in una torre=Raperonzolo;una principessa che dorme cent’anni=La bella addormentata;sette nani e una mela avvelenata=Biancaneve;un lupo che soffia sulle case=I tre porcellini;un re senza vestiti=I vestiti nuovi dell’imperatore;un cigno che nessuno riconosce=Il brutto anatroccolo;una principessa disturbata da un legume=La principessa sul pisello;un musicista che porta via i topi=Il pifferaio di Hamelin;un burattino a cui cresce il naso=Pinocchio;un soldato con una gamba sola=Il soldatino di stagno;un omino con un nome segreto=Tremotino;un animale con gli stivali e molto furbo=Il gatto con gli stivali;un marito che vieta di aprire una porta=Barbablù;un bambino minuscolo che trova la strada con i sassolini=Pollicino;una sorellina che cerca il fratello nel gelo=La regina delle nevi;l’amore per un mostro dal cuore buono=La bella e la bestia
+Dårlig forklart|2|Quale film è, spiegato male? {}
+Una ricca e un povero hanno un problema con un iceberg=*titanic;Un bambino dimenticato ferisce due ladri=*hjemme;Un padre chiede la strada a un pesce senza memoria=*nemo;Un gruppo cammina per tre film per buttare via un gioiello=*ringene;Una donna va a vivere con un maleducato per la sua biblioteca=*udyret;Dei dinosauri rovinano una giornata al parco carissima=*jurassic;Una ragazza scappa a mezzanotte e perde una scarpa=*askepott;Un topo trova lavoro tirando i capelli a qualcuno=*ratatouille;Un anziano trasloca senza fare gli scatoloni=*oppe;Un alieno vuole solo telefonare=*et;Un giocattolo è geloso di uno più nuovo=*toystory;Una donna rovina il tempo quando perde i guanti=*frost;Uno squalo rovina la stagione balneare=*haisommer;Uno zio uccide per il trono e il nipote mangia insetti=*lovenes;Un uomo su una panchina racconta a sconosciuti di aver corso molto=*forrest;Un impiegato accetta una pillola rossa da uno sconosciuto=*matrix;Una ragazza schiaccia una donna con una casa e si tiene le sue scarpe=*oz;Un orso del Perù allaga un bagno a Londra=*paddington;Una bambinaia arriva con l’ombrello e dà zucchero con la medicina=*poppins;Un orco rivuole la sua palude e finisce sposato=*shrek;Una bambola esce di casa e scopre il patriarcato=*barbie;Una ragazza cerca suo padre tra tre uomini prima delle nozze=*mamma;Un impiegato sfortunato va in vacanza con la nuvola sopra la testa=Fantozzi;Un direttore delle poste del Nord viene mandato in Campania e non vuole più andarsene=Benvenuti al Sud;Sette amici mettono i telefoni sul tavolo e rovinano una cena=Perfetti sconosciuti;Un impiegato farebbe di tutto per non perdere il posto fisso=Quo vado?;Due bidelli finiscono nel 1492 e cercano di fermare Colombo=Non ci resta che piangere;Un padre racconta al figlio che la prigionia è un gioco a punti=La vita è bella
+Gått ut på dato|2|A che cosa serviva questo: {}?
+elenco telefonico=A cercare i numeri di telefono;floppy disk=A salvare file;fax=A mandare fogli per telefono;penna infilata in una cassetta=A riavvolgere il nastro;walkman=Ad ascoltare musica camminando;cercapersone=A sapere che dovevi telefonare;macchina da scrivere=A scrivere lettere a macchina;carta carbone=A fare una copia mentre si scrive;videoregistratore VHS=A registrare programmi;camera oscura=A sviluppare le foto;calamaio=A tenere l’inchiostro per la penna;regolo calcolatore=A fare calcoli;zangola=A fare il burro;asse per lavare=A strofinare i panni;meridiana=A sapere l’ora;lavagna luminosa=A mostrare lucidi in classe;scaldaletto con le braci=A scaldare le lenzuola;gettone telefonico=A telefonare dalla cabina
+Penger|2|Quale Paese ha o aveva questa moneta: {}?
+rublo=@RU;yen=@JP;yuan=@CN;rupia con Gandhi sulla banconota=@IN;złoty=@PL;baht=@TH;rand=@ZA;won=@KR;fiorino ungherese=@HU;grivnia=@UA;real=@BR;dracma prima dell’euro=@GR;lira prima dell’euro=@IT;peseta prima dell’euro=@ES;escudo prima dell’euro=@PT;fiorino prima dell’euro=@NL;scellino prima dell’euro=@AT;marco prima dell’euro=@DE;franco con Il piccolo principe sulla banconota=@FR;nuovo siclo=@IL;sol=@PE;quetzal=@GT;tallero prima dell’euro=@SI;lek=@AL
+Hjemme|2|Che cosa indica questo simbolo sull’etichetta dei vestiti: {}?
+una vaschetta con l’acqua=Si può lavare;un triangolo=Riguarda la candeggina;un ferro da stiro=Si può stirare;un cerchio in un quadrato=Riguarda l’asciugatrice;una mano in una vaschetta=Lavare a mano;un cerchio da solo=Riguarda il lavaggio a secco
+Barndom|1|Quale personaggio {}?
+è la bambina più forte del mondo=Pippi Calzelunghe;vive in un ananas in fondo al mare=SpongeBob;ha uno zio che nuota nei soldi=Paperino;è una coniglietta bianca molto semplice dei Paesi Bassi=Miffy;cambia forma ed è rosa=Barbapapà;è un reporter con il ciuffo=Tintin;spara più veloce della sua ombra=Lucky Luke;porta menhir e adora i cinghiali=Obelix;è una maialina che salta nelle pozzanghere=Peppa Pig;è un orso peruviano con il montgomery blu=Paddington;è una bambina argentina che odia la minestra=Mafalda;è un’ape che vive in un prato fiorito=L’ape Maia;è una bambina delle Alpi che vive con il nonno=Heidi;è un gatto blu con una tasca magica=Doraemon;è una cagnolina bianca a pois rossi=La Pimpa;è un omino nervoso fatto di una sola riga=La Linea;è un pulcino nero con mezzo guscio in testa=Calimero
+Matte|2|Come si chiama {}?
+il risultato di un’addizione=Somma;il risultato di una sottrazione=Differenza;il risultato di una moltiplicazione=Prodotto;il risultato di una divisione=Quoziente;un numero divisibile solo per uno e per se stesso=Numero primo;un triangolo con tre lati uguali=Triangolo equilatero;la linea che attraversa un cerchio passando per il centro=Diametro;la lunghezza del bordo di un cerchio=Circonferenza

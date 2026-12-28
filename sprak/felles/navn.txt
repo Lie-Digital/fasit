@@ -1,0 +1,80 @@
+# Navn og ord som er svar i de felles tabellene. id|en|sv|da|fi|nl|de|fr|es|it|pl|el|tr
+fotball|Football|Fotboll|Fodbold|Jalkapallo|Voetbal|Fußball|Football|Fútbol|Calcio|Piłka nożna|Ποδόσφαιρο|Futbol
+tennis|Tennis|Tennis|Tennis|Tennis|Tennis|Tennis|Tennis|Tenis|Tennis|Tenis|Τένις|Tenis
+golf|Golf|Golf|Golf|Golf|Golf|Golf|Golf|Golf|Golf|Golf|Γκολφ|Golf
+basket|Basketball|Basket|Basketball|Koripallo|Basketbal|Basketball|Basket|Baloncesto|Basket|Koszykówka|Μπάσκετ|Basketbol
+friidrett|Athletics|Friidrott|Atletik|Yleisurheilu|Atletiek|Leichtathletik|Athlétisme|Atletismo|Atletica|Lekkoatletyka|Στίβος|Atletizm
+svomming|Swimming|Simning|Svømning|Uinti|Zwemmen|Schwimmen|Natation|Natación|Nuoto|Pływanie|Κολύμβηση|Yüzme
+boksing|Boxing|Boxning|Boksning|Nyrkkeily|Boksen|Boxen|Boxe|Boxeo|Pugilato|Boks|Πυγμαχία|Boks
+turn|Gymnastics|Gymnastik|Gymnastik|Voimistelu|Turnen|Turnen|Gymnastique|Gimnasia|Ginnastica|Gimnastyka|Ενόργανη γυμναστική|Jimnastik
+f1|Formula 1|Formel 1|Formel 1|Formula 1|Formule 1|Formel 1|Formule 1|Fórmula 1|Formula 1|Formuła 1|Φόρμουλα 1|Formula 1
+skate|Skateboarding|Skateboard|Skateboarding|Skeittaus|Skateboarden|Skateboarden|Skateboard|Skateboard|Skateboard|Skateboarding|Σκέιτμπορντ|Kaykay
+sykling|Cycling|Cykling|Cykling|Pyöräily|Wielrennen|Radsport|Cyclisme|Ciclismo|Ciclismo|Kolarstwo|Ποδηλασία|Bisiklet
+hockey|Ice hockey|Ishockey|Ishockey|Jääkiekko|IJshockey|Eishockey|Hockey sur glace|Hockey sobre hielo|Hockey su ghiaccio|Hokej na lodzie|Χόκεϊ επί πάγου|Buz hokeyi
+sjakk|Chess|Schack|Skak|Shakki|Schaken|Schach|Échecs|Ajedrez|Scacchi|Szachy|Σκάκι|Satranç
+alpint|Alpine skiing|Alpin skidsport|Alpint|Alppihiihto|Alpineskiën|Ski alpin|Ski alpin|Esquí alpino|Sci alpino|Narciarstwo alpejskie|Αλπικό σκι|Alp disiplini kayağı
+langrenn|Cross-country skiing|Längdskidåkning|Langrend|Maastohiihto|Langlaufen|Skilanglauf|Ski de fond|Esquí de fondo|Sci di fondo|Biegi narciarskie|Σκι αντοχής|Kayaklı koşu
+handball|Handball|Handboll|Håndbold|Käsipallo|Handbal|Handball|Handball|Balonmano|Pallamano|Piłka ręczna|Χάντμπολ|Hentbol
+amfotball|American football|Amerikansk fotboll|Amerikansk fodbold|Amerikkalainen jalkapallo|American football|American Football|Football américain|Fútbol americano|Football americano|Futbol amerykański|Αμερικανικό ποδόσφαιρο|Amerikan futbolu
+baseball|Baseball|Baseboll|Baseball|Baseball|Honkbal|Baseball|Baseball|Béisbol|Baseball|Baseball|Μπέιζμπολ|Beyzbol
+surfing|Surfing|Surfing|Surfing|Lainelautailu|Surfen|Surfen|Surf|Surf|Surf|Surfing|Σέρφινγκ|Sörf
+dart|Darts|Dart|Dart|Tikanheitto|Darts|Darts|Fléchettes|Dardos|Freccette|Dart|Βελάκια|Dart
+gull|Gold|Guld|Guld|Kulta|Goud|Gold|Or|Oro|Oro|Złoto|Χρυσός|Altın
+solv|Silver|Silver|Sølv|Hopea|Zilver|Silber|Argent|Plata|Argento|Srebro|Άργυρος|Gümüş
+jern|Iron|Järn|Jern|Rauta|IJzer|Eisen|Fer|Hierro|Ferro|Żelazo|Σίδηρος|Demir
+kobber|Copper|Koppar|Kobber|Kupari|Koper|Kupfer|Cuivre|Cobre|Rame|Miedź|Χαλκός|Bakır
+bly|Lead|Bly|Bly|Lyijy|Lood|Blei|Plomb|Plomo|Piombo|Ołów|Μόλυβδος|Kurşun
+tinn|Tin|Tenn|Tin|Tina|Tin|Zinn|Étain|Estaño|Stagno|Cyna|Κασσίτερος|Kalay
+kvikksolv|Mercury|Kvicksilver|Kviksølv|Elohopea|Kwik|Quecksilber|Mercure|Mercurio|Mercurio|Rtęć|Υδράργυρος|Cıva
+natrium|Sodium|Natrium|Natrium|Natrium|Natrium|Natrium|Sodium|Sodio|Sodio|Sód|Νάτριο|Sodyum
+kalium|Potassium|Kalium|Kalium|Kalium|Kalium|Kalium|Potassium|Potasio|Potassio|Potas|Κάλιο|Potasyum
+wolfram|Tungsten|Volfram|Wolfram|Volframi|Wolfraam|Wolfram|Tungstène|Wolframio|Tungsteno|Wolfram|Βολφράμιο|Tungsten
+hydrogen|Hydrogen|Väte|Brint|Vety|Waterstof|Wasserstoff|Hydrogène|Hidrógeno|Idrogeno|Wodór|Υδρογόνο|Hidrojen
+oksygen|Oxygen|Syre|Ilt|Happi|Zuurstof|Sauerstoff|Oxygène|Oxígeno|Ossigeno|Tlen|Οξυγόνο|Oksijen
+nitrogen|Nitrogen|Kväve|Kvælstof|Typpi|Stikstof|Stickstoff|Azote|Nitrógeno|Azoto|Azot|Άζωτο|Azot
+karbon|Carbon|Kol|Kulstof|Hiili|Koolstof|Kohlenstoff|Carbone|Carbono|Carbonio|Węgiel|Άνθρακας|Karbon
+helium|Helium|Helium|Helium|Helium|Helium|Helium|Hélium|Helio|Elio|Hel|Ήλιο|Helyum
+litium|Lithium|Litium|Lithium|Litium|Lithium|Lithium|Lithium|Litio|Litio|Lit|Λίθιο|Lityum
+fluor|Fluorine|Fluor|Fluor|Fluori|Fluor|Fluor|Fluor|Flúor|Fluoro|Fluor|Φθόριο|Flor
+neon|Neon|Neon|Neon|Neon|Neon|Neon|Néon|Neón|Neon|Neon|Νέον|Neon
+magnesium|Magnesium|Magnesium|Magnesium|Magnesium|Magnesium|Magnesium|Magnésium|Magnesio|Magnesio|Magnez|Μαγνήσιο|Magnezyum
+aluminium|Aluminium|Aluminium|Aluminium|Alumiini|Aluminium|Aluminium|Aluminium|Aluminio|Alluminio|Glin|Αργίλιο|Alüminyum
+silisium|Silicon|Kisel|Silicium|Pii|Silicium|Silizium|Silicium|Silicio|Silicio|Krzem|Πυρίτιο|Silisyum
+fosfor|Phosphorus|Fosfor|Fosfor|Fosfori|Fosfor|Phosphor|Phosphore|Fósforo|Fosforo|Fosfor|Φώσφορος|Fosfor
+svovel|Sulphur|Svavel|Svovl|Rikki|Zwavel|Schwefel|Soufre|Azufre|Zolfo|Siarka|Θείο|Kükürt
+klor|Chlorine|Klor|Klor|Kloori|Chloor|Chlor|Chlore|Cloro|Cloro|Chlor|Χλώριο|Klor
+kalsium|Calcium|Kalcium|Calcium|Kalsium|Calcium|Kalzium|Calcium|Calcio|Calcio|Wapń|Ασβέστιο|Kalsiyum
+titan|Titanium|Titan|Titan|Titaani|Titanium|Titan|Titane|Titanio|Titanio|Tytan|Τιτάνιο|Titanyum
+krom|Chromium|Krom|Krom|Kromi|Chroom|Chrom|Chrome|Cromo|Cromo|Chrom|Χρώμιο|Krom
+nikkel|Nickel|Nickel|Nikkel|Nikkeli|Nikkel|Nickel|Nickel|Níquel|Nichel|Nikiel|Νικέλιο|Nikel
+sink|Zinc|Zink|Zink|Sinkki|Zink|Zink|Zinc|Zinc|Zinco|Cynk|Ψευδάργυρος|Çinko
+arsen|Arsenic|Arsenik|Arsen|Arseeni|Arseen|Arsen|Arsenic|Arsénico|Arsenico|Arsen|Αρσενικό|Arsenik
+jod|Iodine|Jod|Jod|Jodi|Jodium|Jod|Iode|Yodo|Iodio|Jod|Ιώδιο|İyot
+platina|Platinum|Platina|Platin|Platina|Platina|Platin|Platine|Platino|Platino|Platyna|Λευκόχρυσος|Platin
+uran|Uranium|Uran|Uran|Uraani|Uranium|Uran|Uranium|Uranio|Uranio|Uran|Ουράνιο|Uranyum
+plutonium|Plutonium|Plutonium|Plutonium|Plutonium|Plutonium|Plutonium|Plutonium|Plutonio|Plutonio|Pluton|Πλουτώνιο|Plütonyum
+radium|Radium|Radium|Radium|Radium|Radium|Radium|Radium|Radio|Radio|Rad|Ράδιο|Radyum
+munchen|Munich|München|München|München|München|München|Munich|Múnich|Monaco di Baviera|Monachium|Μόναχο|Münih
+milano|Milan|Milano|Milano|Milano|Milaan|Mailand|Milan|Milán|Milano|Mediolan|Μιλάνο|Milano
+venezia|Venice|Venedig|Venedig|Venetsia|Venetië|Venedig|Venise|Venecia|Venezia|Wenecja|Βενετία|Venedik
+firenze|Florence|Florens|Firenze|Firenze|Florence|Florenz|Florence|Florencia|Firenze|Florencja|Φλωρεντία|Floransa
+napoli|Naples|Neapel|Napoli|Napoli|Napels|Neapel|Naples|Nápoles|Napoli|Neapol|Νάπολη|Napoli
+istanbul|Istanbul|Istanbul|Istanbul|Istanbul|Istanbul|Istanbul|Istanbul|Estambul|Istanbul|Stambuł|Κωνσταντινούπολη|İstanbul
+barcelona|Barcelona|Barcelona|Barcelona|Barcelona|Barcelona|Barcelona|Barcelone|Barcelona|Barcellona|Barcelona|Βαρκελώνη|Barselona
+newyork|New York|New York|New York|New York|New York|New York|New York|Nueva York|New York|Nowy Jork|Νέα Υόρκη|New York
+rio|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Rio de Janeiro|Río de Janeiro|Rio de Janeiro|Rio de Janeiro|Ρίο ντε Τζανέιρο|Rio de Janeiro
+sydney|Sydney|Sydney|Sydney|Sydney|Sydney|Sydney|Sydney|Sídney|Sydney|Sydney|Σίδνεϊ|Sidney
+sanfrancisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|San Francisco|Σαν Φρανσίσκο|San Francisco
+losangeles|Los Angeles|Los Angeles|Los Angeles|Los Angeles|Los Angeles|Los Angeles|Los Angeles|Los Ángeles|Los Angeles|Los Angeles|Λος Άντζελες|Los Angeles
+lasvegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Las Vegas|Λας Βέγκας|Las Vegas
+dubai|Dubai|Dubai|Dubai|Dubai|Dubai|Dubai|Dubaï|Dubái|Dubai|Dubaj|Ντουμπάι|Dubai
+capetown|Cape Town|Kapstaden|Cape Town|Kapkaupunki|Kaapstad|Kapstadt|Le Cap|Ciudad del Cabo|Città del Capo|Kapsztad|Κέιπ Τάουν|Cape Town
+geneve|Geneva|Genève|Genève|Geneve|Genève|Genf|Genève|Ginebra|Ginevra|Genewa|Γενεύη|Cenevre
+krakow|Kraków|Kraków|Kraków|Krakova|Krakau|Krakau|Cracovie|Cracovia|Cracovia|Kraków|Κρακοβία|Krakov
+antwerpen|Antwerp|Antwerpen|Antwerpen|Antwerpen|Antwerpen|Antwerpen|Anvers|Amberes|Anversa|Antwerpia|Αμβέρσα|Anvers
+marseille|Marseille|Marseille|Marseille|Marseille|Marseille|Marseille|Marseille|Marsella|Marsiglia|Marsylia|Μασσαλία|Marsilya
+petersburg|Saint Petersburg|Sankt Petersburg|Sankt Petersborg|Pietari|Sint-Petersburg|Sankt Petersburg|Saint-Pétersbourg|San Petersburgo|San Pietroburgo|Petersburg|Αγία Πετρούπολη|Sankt Petersburg
+thessaloniki|Thessaloniki|Thessaloniki|Thessaloniki|Thessaloniki|Thessaloniki|Thessaloniki|Thessalonique|Salónica|Salonicco|Saloniki|Θεσσαλονίκη|Selanik
+alexandria|Alexandria|Alexandria|Alexandria|Aleksandria|Alexandrië|Alexandria|Alexandrie|Alejandría|Alessandria d’Egitto|Aleksandria|Αλεξάνδρεια|İskenderiye
+torino|Turin|Turin|Torino|Torino|Turijn|Turin|Turin|Turín|Torino|Turyn|Τορίνο|Torino
+montreal|Montreal|Montréal|Montreal|Montreal|Montreal|Montreal|Montréal|Montreal|Montréal|Montreal|Μόντρεαλ|Montreal

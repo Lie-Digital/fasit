@@ -1,0 +1,4 @@
+/* Det iOS spør om når spillet trenger noe */
+"NSCameraUsageDescription" = "Fasit, oyunda profil fotoğrafı ve sabıka fotoğrafı çektiğinizde kamerayı kullanır.";
+"NSLocalNetworkUsageDescription" = "Fasit aynı odadaki telefonları bulur.";
+"NSPhotoLibraryAddUsageDescription" = "Fasit, siz istediğinizde kararın resmini kaydeder.";

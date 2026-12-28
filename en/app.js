@@ -1667,6 +1667,12 @@ function passKnapp(s) {
   const inni = () => { const b = s.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, rad = b.width / 2 * .93; return [...o.getClientRects()].every(l => { const h = l.height * .32, m = l.top + l.height / 2; return [l.left, l.right].every(k => [m - h, m + h].every(j => Math.hypot(k - x, j - y) <= rad)); }); };
   for (let k = 1; k > .5 && !inni(); k -= .04) s.style.fontSize = px * k + 'px';
 }
+// Et ord som er bredere enn svarknappen, får først smalere marg, så mindre skrift. Holder ikke det, kan det deles
+function passOrd(e) {
+  const b = e.parentElement; b.classList.remove('smal', 'del'); e.style.fontSize = ''; const bred = () => e.scrollWidth > e.clientWidth; if (!bred()) return;
+  b.classList.add('smal'); const px = parseFloat(getComputedStyle(e).fontSize); for (let k = px; bred() && k > 12.5; k -= .5) e.style.fontSize = k - .5 + 'px';
+  if (bred()) { e.style.fontSize = '13px'; b.classList.add('del'); }
+}
 // Alle svarene skal synes uten å bla. Får de ikke plass, krympes spørsmålet, luften og svarknappene litt etter litt. Holder ikke det, blir alt på skjermen lavere
 function pass() {
   if (K.rolle === 'tv') return;
@@ -1679,13 +1685,13 @@ function pass() {
     return;
   }
   s.classList.remove('lav'); m.classList.remove('tett'); if (!m.querySelector('.brikker,.tommel,.stt')) return;
-  const h = m.querySelector('h1'), b = m.querySelector('.brikke'), t = m.querySelector('.tommel'), nok = () => m.scrollHeight <= m.clientHeight + 1, sett = k => m.style.setProperty('--t', k);
+  const h = m.querySelector('h1'), b = m.querySelector('.brikke'), t = m.querySelector('.tommel'), nok = () => { m.querySelectorAll('.brikke .tx').forEach(passOrd); return m.scrollHeight <= m.clientHeight + 1; }, sett = k => m.style.setProperty('--t', k);
   if (nok()) return;
   if (h) m.style.setProperty('--f', getComputedStyle(h).fontSize); if (b) m.style.setProperty('--b0', getComputedStyle(b).minHeight); if (t) m.style.setProperty('--t0', t.offsetWidth + 'px');
   m.classList.add('tett'); sett(0);
-  if (!nok()) { if (m.querySelector('.rett,.fikk')) { sett(.5); return; } s.classList.add('lav'); if (!nok()) return; }
+  if (!nok()) { if (m.querySelector('.rett,.fikk')) { sett(.5); nok(); return; } s.classList.add('lav'); if (!nok()) return; }
   let lav = 0, hoy = 1; for (let i = 0; i < 5; i++) { const k = (lav + hoy) / 2; sett(k); if (nok()) lav = k; else hoy = k; }
-  sett(lav);
+  sett(lav); nok();
 }
 document.fonts?.addEventListener?.('loadingdone', () => pass());
 

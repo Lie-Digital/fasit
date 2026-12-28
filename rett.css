@@ -264,5 +264,8 @@ main:not(.tvs) .topp{margin-top:max(4px,env(safe-area-inset-top,0px));min-height
 /* Små telefoner: tommelen blir to knapper ved siden av hverandre, og topp og bunn tar mindre plass */
 .lav>.midt .tommel{width:100%!important;max-width:none;aspect-ratio:auto;height:76px;border-radius:44px;background:var(--metall);grid-template:1fr/1fr 1fr;padding:7px}
 .lav>.midt .tommel .opp{border-radius:40px 0 0 40px}.lav>.midt .tommel .ned{border-radius:0 40px 40px 0}.lav>.midt .tommel button{padding:0 8px;font-size:18px;gap:6px}.lav>.midt .tommel svg{width:30px}
-.lav .prikk{display:none}.lav .stand{padding-block:0}.lav>.midt .qtopp{font-size:13px}.lav>.midt .brikke .tx{font-size:14px;line-height:1.12}.lav>.midt .brikker{gap:6px}.lav>.midt .brikke{padding-block:6px!important}
+.lav .prikk{display:none}.lav .stand{padding-block:0}.lav>.midt .qtopp{font-size:13px}.lav>.midt .brikke .tx{font-size:14px;line-height:1.12}.lav>.midt .brikker{gap:6px}.lav>.midt .brikke{padding-block:5px!important}main.lav>.midt.tett{padding-bottom:3px}
 .lav>.fot{padding-top:28px;margin-top:0;padding-bottom:max(8px,env(safe-area-inset-bottom,0px));gap:4px}.lav .svl{padding:0}.lav .svl .segl{width:30px!important;height:30px!important}.lav>.fot>.k{min-height:44px}.lav .svl>.b{margin-bottom:0;font-size:15px}.lav .svr button{padding-block:3px 2px;gap:2px}
+/* Ord på svarknappene deles bare når de ikke får plass ellers, se passOrd() i app.js */
+main:not(.tvs) .brikke .tx{max-width:100%;hyphens:manual;overflow-wrap:normal}
+main:not(.tvs) .brikke.smal{padding-inline:9px!important}main:not(.tvs) .brikke.del .tx{hyphens:auto;overflow-wrap:anywhere}
